@@ -1,0 +1,14 @@
+{
+  "nome": "Cruzeiro do Sul Virtual — Polo Jaguariúna",
+  "slug": "cruzeiro-virtual",
+  "dominio_atual": "https://cruzeiroeadvirtual.com.br (Builderall Cheetah)",
+  "objetivo": "Captar interessados em graduação e pós EAD, levá-los ao WhatsApp da equipe e às listas do Builderall para o funil de e-mail",
+  "acao_principal": "Formulário (nome, WhatsApp, e-mail, nível, curso) + WhatsApp",
+  "whatsapp": "5519992876486",
+  "email": "contato@cruzeiroeadvirtual.com.br",
+  "gtm": "GTM-KC796WX",
+  "builderall_listas_existentes": {"inscricao_vestibular_2023": "646eb241d73d2", "form_ofertas": "68374847017d2", "bot": "vb058he3v7940"},
+  "planilha_cursos": "https://docs.google.com/spreadsheets/d/1wYxSrAVQasHEwDoYdC5-Di6dpjhBUXxjpxNf3XJ19vo",
+  "skills": ["site-briefing", "site-copy", "site-direcao-de-arte", "site-responsivo", "site-auditoria", "site-publicacao"],
+  "criado_em": "2026-12-16"
+}

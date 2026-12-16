@@ -1,0 +1,2075 @@
+{
+ "Graduação": [
+  {
+   "A": "CURSO",
+   "B": "Modalidade",
+   "C": "Obsrvação"
+  },
+  {
+   "A": "ADMINISTRAÇÃO (BACH P/ EGRESSO CONT GEST GTI STR)",
+   "B": "EAD"
+  },
+  {
+   "A": "ADMINISTRAÇÃO (BACH P/ EGRESSO CONTAB GESTAO GTI SEG TR)",
+   "B": "EAD"
+  },
+  {
+   "A": "ADMINISTRAÇÃO (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "ADMINISTRAÇÃO PÚBLICA (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "AGRONOMIA (BACHARELADO)",
+   "B": "SEDES"
+  },
+  {
+   "A": "ARQUITETURA E URBANISMO (BACHARELADO)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ARTES VISUAIS (LICENCIADOS EM FILOSOFIA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "ARTES VISUAIS (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "BIOMEDICINA (BACHARELADO)",
+   "B": "SAÚDE, BIOQUÍMICA E NUTRIÇÃO"
+  },
+  {
+   "A": "CIÊNCIA DA COMPUTAÇÃO (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "CIÊNCIA POLÍTICA (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "CIÊNCIAS BIOLÓGICAS (BACHARELADO)",
+   "B": "SAÚDE, BIOQUÍMICA E NUTRIÇÃO"
+  },
+  {
+   "A": "CIÊNCIAS BIOLÓGICAS (LIC. EM FÍSICA E QUÍMICA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "CIÊNCIAS BIOLÓGICAS (LICENCIADOS EM FÍSICA E QUÍMICA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "CIÊNCIAS BIOLÓGICAS (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "CIÊNCIAS CONTÁBEIS (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "CIÊNCIAS CONTÁBEIS (P/ BACH ADM, ECON, ATUARIAIS)",
+   "B": "EAD"
+  },
+  {
+   "A": "CIÊNCIAS CONTÁBEIS (PARA BACH ADM, ECON, ATUARIAIS",
+   "B": "EAD"
+  },
+  {
+   "A": "CIÊNCIAS ECONÔMICAS (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "CIÊNCIAS ECONÔMICAS (P/ EGRESSO ADMINISTRACAO)",
+   "B": "EAD"
+  },
+  {
+   "A": "CIÊNCIAS SOCIAIS (LIC. EM GEO, FILOS E HIST)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "CIÊNCIAS SOCIAIS (LICENCIADOS EM GEO, FILOS E HIST)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "CIÊNCIAS SOCIAIS (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "CST EM ANÁLISE DE DADOS DE ALTA PERFORMANCE",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM ANÁLISE E DESENVOLVIMENTO DE SISTEMAS",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM BANCO DE DADOS",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM CIBERSEGURANÇA",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM CIÊNCIA DE DADOS",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM COACHING E MENTORING",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM CODING",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM COMÉRCIO EXTERIOR",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM COMPUTAÇÃO EM NUVEM",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM CONCILIAÇÃO, MEDIAÇÃO E ARBITRAGEM",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM CRIMINOLOGIA",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM DESENVOLVIMENTO BACK-END",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM DESENVOLVIMENTO FULL STACK",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM DESENVOLVIMENTO MOBILE",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM DESIGN DE ANIMAÇÃO",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM DESIGN DE EXPERIÊNCIA",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM DESIGN DE INTERIORES",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM DESIGN DE MODA",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM DESIGN DE PRODUTO",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM DESIGN GRÁFICO",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM EMPREENDEDORISMO",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM ESTÉTICA E COSMÉTICA",
+   "B": "SAÚDE E BEM-ESTAR"
+  },
+  {
+   "A": "CST EM EVENTOS",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM FOTOGRAFIA",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GASTRONOMIA",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GERONTOLOGIA",
+   "B": "SAÚDE E BEM-ESTAR"
+  },
+  {
+   "A": "CST EM GESTÃO AMBIENTAL",
+   "B": "MAKER"
+  },
+  {
+   "A": "CST EM GESTÃO COMERCIAL",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GESTÃO DA PRODUÇÃO INDUSTRIAL",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GESTÃO DA QUALIDADE",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GESTÃO DA SAÚDE PÚBLICA",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GESTÃO DA TECNOLOGIA DA INFORMAÇÃO",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GESTÃO DAS ORGANIZAÇÕES DO TERCEIRO SETOR",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GESTÃO DE COOPERATIVAS",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GESTÃO DE NEGÓCIOS IMOBILIÁRIOS",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GESTÃO DE RECURSOS HUMANOS",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GESTÃO DE SEGURANÇA PRIVADA",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GESTÃO DE TURISMO",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GESTÃO DESPORTIVA E DE LAZER",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GESTÃO DO AGRONEGÓCIO",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GESTÃO FINANCEIRA",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM GESTÃO HOSPITALAR",
+   "B": "SAÚDE, BIOQUÍMICA E NUTRIÇÃO"
+  },
+  {
+   "A": "CST EM GESTÃO PÚBLICA",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM INFLUENCIADOR DIGITAL",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM INTERNET DAS COISAS",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM JOGOS DIGITAIS",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM LOGÍSTICA",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM MARKETING",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM MARKETING DIGITAL",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM PERÍCIA JUDICIAL E EXTRAJUDICIAL",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM PODOLOGIA",
+   "B": "SAÚDE E BEM-ESTAR"
+  },
+  {
+   "A": "CST EM PROCESSOS GERENCIAIS",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM PRODUÇÃO AUDIOVISUAL",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM PRODUÇÃO CULTURAL",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM PRODUÇÃO MIDIÁTICA",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM REDES DE COMPUTADORES",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM SECRETARIADO",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM SEGURANÇA DA INFORMAÇÃO",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM SEGURANÇA NO TRABALHO",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM SEGURANÇA NO TRÂNSITO",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM SEGURANÇA PÚBLICA",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM SERVIÇOS JURÍDICOS E NOTARIAIS",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM SERVIÇOS PENAIS",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM SISTEMAS PARA INTERNET",
+   "B": "EAD"
+  },
+  {
+   "A": "CST EM TERAPIAS INTEGRATIVAS E COMPLEMENTARES",
+   "B": "SAÚDE E BEM-ESTAR"
+  },
+  {
+   "A": "EDUCAÇÃO ESPECIAL (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "EDUCAÇÃO FÍSICA (ÁREA BÁSICA DE INGRESSO)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "EDUCAÇÃO FÍSICA (BACH) (P/ EGRESSO ED FÍSICA LIC)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "EDUCAÇÃO FÍSICA (BACHARELADO)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "EDUCAÇÃO FÍSICA (BACHARELADO) (P/ EGRESSO ED FÍSICA LIC)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "EDUCAÇÃO FÍSICA (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "EDUCAÇÃO FÍSICA (P/ EGRESSO EDUCAÇÃO FÍSICA LIC)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "ENGENHARIA AMBIENTAL (BACHARELADO)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ENGENHARIA AMBIENTAL (P/ EGRESSO DE GESTÃO AMBIENTAL)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ENGENHARIA AMBIENTAL (P/ EGRESSO ENG CIVIL)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ENGENHARIA AMBIENTAL (P/ EGRESSO ENG PROD ELÉTRICA MECÃNICA)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ENGENHARIA CIVIL (BACHARELADO)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ENGENHARIA CIVIL (PARA OFICIAIS BOMBEIROS)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ENGENHARIA DE COMPUTAÇÃO (BACHARELADO)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ENGENHARIA DE PRODUÇÃO (BACHARELADO)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ENGENHARIA DE PRODUÇÃO (P/ EGRESSO CIVIL, ELÉTRICA MECÂNICA)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ENGENHARIA DE PRODUÇÃO (P/ EGRESSO CST EM GPI)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ENGENHARIA DE PRODUÇÃO (P/ EGRESSO ENG AMBIENTAL)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ENGENHARIA DE SOFTWARE (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "ENGENHARIA ELÉTRICA (BACHARELADO)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ENGENHARIA MECÂNICA (BACHARELADO)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ENGENHARIA MECATRÔNICA (BACHARELADO)",
+   "B": "MAKER"
+  },
+  {
+   "A": "ESTUDOS TEÓRICOS PSICANALÍTICOS E SOCIAIS (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "FARMÁCIA (BACHARELADO)",
+   "B": "SAÚDE, BIOQUÍMICA E NUTRIÇÃO"
+  },
+  {
+   "A": "FILOSOFIA (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "FILOSOFIA (LIC. EM HIS, GEO, SOCIAIS E ARTES)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FILOSOFIA (LICENCIADOS EM HIS, GEO, SOCIAIS E ARTES)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FILOSOFIA (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FÍSICA (BACHARELADO)",
+   "B": "MAKER"
+  },
+  {
+   "A": "FÍSICA (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FISIOTERAPIA (BACHARELADO)",
+   "B": "SAÚDE E BEM-ESTAR"
+  },
+  {
+   "A": "FONOAUDIOLOGIA (BACHARELADO)",
+   "B": "SEDES"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - ARTES VISUAIS",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - BIOLOGIA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - BIOLOGIA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - BIOLOGIA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NAO LICENCIADOS - FILOSOFIA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NAO LICENCIADOS - FILOSOFIA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - FÍSICA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - FÍSICA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - GEOGRAFIA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - GEOGRAFIA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - HISTÓRIA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - HISTÓRIA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - LETRAS - PORTUGUÊS E ESPANHOL (DIGITAL)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - LETRAS - PORTUGUÊS E ESPANHOL (EAD)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - LETRAS - PORTUGUÊS E INGLÊS (DIGITAL)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - LETRAS - PORTUGUÊS E INGLÊS (EAD)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - MATEMÁTICA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - MATEMÁTICA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - PORTUGUÊS",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - PORTUGUÊS",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - QUÍMICA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM. PED. GRAD. NÃO LICENCIADOS - QUÍMICA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORM.PED.GRAD. NÃO LICENCIADOS - LETRAS PORT E ING",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORMAÇÃO PEDAGÓGICA EM PEDAGOGIA - LICENCIATURA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "FORMAÇÃO PEDAGÓGICA EM QUÍMICA",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "GEOGRAFIA (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "GEOGRAFIA (LIC. EM HIST, FILOS E SOCIAIS)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "GEOGRAFIA (LICENCIADOS EM HIST, FILOS E SOCIAIS)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "GEOGRAFIA (LICENCIADOS EM HIST, FILOS E SOCIAIS)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "GEOGRAFIA (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "HISTÓRIA (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "HISTÓRIA (LICENCIADOS EM GEO, FILOS E SOCIAIS)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "HISTÓRIA (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "INTERDISCIPLINAR EM HUMANIDADES (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "JORNALISMO (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "LETRAS - LIBRAS (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "LETRAS - PORTUGUÊS (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "LETRAS - PORTUGUÊS E ESPANHOL (LIC. EM INGLÊS)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "LETRAS - PORTUGUÊS E ESPANHOL (LICENCIADOS EM INGLÊS)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "LETRAS - PORTUGUÊS E ESPANHOL (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "LETRAS - PORTUGUÊS E INGLÊS (LIC. EM ESPANHOL)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "LETRAS - PORTUGUÊS E INGLÊS (LICENCIADOS EM ESPANHOL)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "LETRAS - PORTUGUÊS E INGLÊS (LICENCIADOS EM ESPANHOL)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "LETRAS - PORTUGUÊS E INGLÊS (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "LETRAS - PORTUGUÊS E INGLÊS (LICENCIATURA) (4.0)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "LETRAS - PORTUGUÊS E JAPONÊS (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "MATEMÁTICA (BACHARELADO)",
+   "B": "MAKER"
+  },
+  {
+   "A": "MATEMÁTICA (LIC. EM FÍSICA E QUÍMICA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "MATEMÁTICA (LICENCIADOS EM FÍSICA E QUÍMICA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "MATEMÁTICA (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "NATUROLOGIA (BACHARELADO)",
+   "B": "SAÚDE E BEM-ESTAR"
+  },
+  {
+   "A": "NUTRIÇÃO (BACHARELADO)",
+   "B": "SAÚDE, BIOQUÍMICA E NUTRIÇÃO"
+  },
+  {
+   "A": "ÓPTICA E OPTOMETRIA (BACHARELADO)",
+   "B": "OPTOMETRIA"
+  },
+  {
+   "A": "PEDAGOGIA (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "PEDAGOGIA PARA LICENCIADOS (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "PEDAGOGIA PARA LICENCIADOS (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "PROG.ESP.FOR.PED.DOCENTES - BIOLOGIA (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "PROG.ESP.FOR.PED.DOCENTES - FÍSICA (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "PROG.ESP.FOR.PED.DOCENTES-ESPANHOL (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "PROG.ESP.FOR.PED.DOCENTES-GEOGRAFIA (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "PROG.ESP.FOR.PED.DOCENTES-HISTÓRIA (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "PROG.ESP.FOR.PED.DOCENTES-MATEMÁTICA (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "PROG.ESP.FOR.PED.DOCENTES-PORTUGUÊS-(LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "PROG.ESP.FOR.PED.DOCENTES-QUÍMICA-(LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "PSICOPEDAGOGIA (BACHARELADO)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "PUBLICIDADE E PROPAGANDA (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "QUÍMICA (BACHARELADO)",
+   "B": "SAÚDE, BIOQUÍMICA E NUTRIÇÃO"
+  },
+  {
+   "A": "QUÍMICA (LICENCIATURA)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "RELAÇÕES INTERNACIONAIS (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "RELAÇÕES PÚBLICAS (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "SERVIÇO SOCIAL (BACHARELADO)",
+   "B": "LICENCIATURAS"
+  },
+  {
+   "A": "SISTEMAS DE INFORMAÇÃO (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "TEOLOGIA (BACHARELADO)",
+   "B": "EAD"
+  },
+  {
+   "A": "TERAPIA OCUPACIONAL (BACHARELADO)",
+   "B": "SAÚDE E BEM-ESTAR"
+  }
+ ],
+ "Pós-Graduação": [
+  {
+   "A": "ÁREA DE ATUAÇÃO",
+   "B": "CURSOS"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Auditoria E Controladoria Governamental"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Ciencias Juridicas"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Compliance, Governanca Corporativa E Auditoria"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Conciliacao, Mediacao E Arbitragem"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Defesa Civil: Gestao De Riscos E Desastres"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Administrativo"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Administrativo E Gestao Publica"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Ambiental"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Com Enfase Em Ia"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Constitucional"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Contratual Para Gestao De Negocios"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito De Familia E Sucessoes"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Digital"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Digital E Lei Geral De Protecao De Dados"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Do Trabalho"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito E Processo Penal"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Empresarial"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Imobiliario E Condominial"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Internacional"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Medico E Hospitalar"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Militar"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Penal"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Previdenciario"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Processual Civil"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Publico"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Direito Tributario"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Etica Digital E Direito Aplicado"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Etica, Cidadania E Direitos Humanos"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Governanca Juridica No Ciberespaco"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Mba Em Direito Com Enfase Em Gestao De Financas E Ia"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Seguranca Publica E Cidadania"
+  },
+  {
+   "A": "DIREITO",
+   "B": "Seguranca Publica E Criminologia"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Alfabetizacao E Letramento"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Atendimento Educacional Especializado"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Ciencias Da Educacao"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Coordenacao Pedagogica"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Design Instrucional E Pedagogia Do E-Learning"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Docencia No Ensino Superior"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao A Distancia E Ambientes Virtuais"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao A Distancia: Elaboracao Material"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Ambiental"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Bilingue"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Com Enfase Em Inteligencia Artificial"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Especial Com Enfase Em Braille"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Especial Com Enfase Em Deficiencia Auditiva E Surdo-Cegueira"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Especial Com Enfase Em Deficiencia Fisica"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Especial Com Enfase Em Deficiencia Intelectual"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Especial Com Enfase Em Deficiencia Visual, Orientacao E Mobilidade"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Especial Com Enfase Em Dislexia E Disturbios De Linguagem E Escrita"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Especial Com Enfase Em Educacao Fisica Adaptada"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Especial Com Enfase Em Tea (Transtorno Do Espectro Autista)"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Financeira"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Fisica Escolar"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Inclusiva"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Inclusiva E Saude Com Enfase Em Tecnologia"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Infantil"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Educacao Na Saude"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Eja - Educacao De Jovens E Adultos"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Ensino Ludico"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Gamificacao Na Educacao"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Gestao Da Educacao A Distancia"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Gestao Do Ensino Superior"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Gestao Escolar"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Lingua Brasileira De Sinais - Libras"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Literatura Infantil"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologia Do Ensino De Artes"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologia Do Ensino De Astronomia"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologia Do Ensino De Biologia"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologia Do Ensino De Educacao Fisica"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologia Do Ensino De Filosofia"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologia Do Ensino De Fisica"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologia Do Ensino De Geografia"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologia Do Ensino De Historia"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologia Do Ensino De Lingua Inglesa"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologia Do Ensino De Lingua Portuguesa"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologia Do Ensino De Matematica"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologia Do Ensino De Quimica"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologia Do Ensino De Sociologia"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologia Do Ensino Religioso"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Metodologias Ativas E Praticas Educacionais"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Motricidade E Desenvolvimento Motor Na Educacao Infantil"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Neurociencias Aplicada A Educacao"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Neuropsicopedagogia"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Pedagogia Empresarial E Educacao Corporativa"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Psicologia Educacional"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Psicomotricidade"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Psicomotricidade Na Educacao Infantil"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Psicopedagogia"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Psicopedagogia Com Enfase Em Educacao Especial"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Secretariado Escolar"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Supervisao E Orientacao Educacional"
+  },
+  {
+   "A": "EDUCAÇÃO",
+   "B": "Tecnologias Digitais E Inovacao Na Educacao"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Arquitetura, Sustentabilidade E Meio Ambiente"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Design De Interiores"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Engenharia Ambiental E Saneamento Basico"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Engenharia De Producao"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Engenharia De Seguranca Do Trabalho"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Engenharia De Soldagem"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Engenharia E Arquitetura Sustentavel"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Engenharia Economica E Financas Corporativas"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Geoprocessamento E Energias Renovaveis Em Engenharia"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Gestao Ambiental"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Gestao De Servicos 5.0"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Gestao E Tecnologias Em Energia"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Industria 5.0"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Saude E Seguranca Do Trabalho"
+  },
+  {
+   "A": "ENGENHARIA",
+   "B": "Sistemas De Gestao Integrados Em Qualidade, Seguranca Do Trabalho E Meio Ambiente"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Administracao De Recursos Humanos"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Administracao E Gestao De Projetos Sociais"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Administracao Hospitalar"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Administracao Para Engenheiros"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Administracao Patrimonial Em Organizacoes Publicas"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Administracao Publica"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Agromarketing, Tecnologia E Inovacao"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Auditoria, Compliance E Gestao De Riscos"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Comercio Exterior E Relacoes Internacionais"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Comunicacao Corporativa"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Contabilidade Publica"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Contabilidade, Auditoria E Controladoria"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Departamento De Pessoal E Legislacao Trabalhista"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Desenvolvimento E Sustentabilidade"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Economia Criativa, Cultura E Inovacao"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Economia E Gestao Em Saude"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Gerenciamento De Crises"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Gestao De Comunicacao Na Saude Publica"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Gestao De Contratos"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Gestao De Cooperativas"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Gestao De Custos E Formacao De Precos"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Gestao De Investimentos"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Gestao De Negocios Audiovisuais E Transmidias"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Gestao De Projetos Sociais Com Familias"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Gestao Do Agronegocio"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Gestao E Inovacao Em Servicos De Saude"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Gestao E Liderancas Em Saude"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Gestao Em Saude Com Enfase Em Governanca E Tecnologias"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Gestao Estrategica Em Tecnologia E Inovacao"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Gestao Financeira E Orcamentaria Em Organizacoes Publicas"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Jornalismo De Dados"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Jornalismo Digital"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Jornalismo Esportivo"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "MARKETING DIGITAL"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Marketing Digital Em Saude"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Marketing E Gestao De Clientes"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Marketing E Inovacao Para Pequenas E Medias Empresas"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Marketing E Varejo"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Matematica Financeira E Estatistica"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Auditoria E Financas"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Comercio Exterior"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Comunicação E Marketing"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Controladoria E Financas"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Educacao Corporativa, Desenvolvimento E Gestao Da Aprendizagem"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Empreendedorismo E Inovacao"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Esg E Gestao De Praticas Empresariais Sustentaveis"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Esg, Diversidade E Inclusao"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Executivo"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Financas Corporativas"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Gerenciamento De Projetos"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Gestao Comercial De Prod E Serv. De Inst. Financeiras"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Gestao Comercial E Vendas"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Gestao Da Inovacao Em Multicanais De Vendas"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Gestao Da Qualidade"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Gestao De Processos"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Gestao Empresarial"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Gestao Estrategica De Compras"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Gestao Estrategica De Pessoas"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Gestao Estrategica De Pessoas Com People Analytics"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Gestao Financeira"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Gestao Publica"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Inteligencia Financeira"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Lideranca E Coaching"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Negocios Digitais"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Relacoes Internacionais"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Supply Chain E Logistica Integrada"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Mba Em Sustentabilidade Empresarial E Governanca Corporativa"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Pericia Contabil"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Politicas E Gestao De Seguranca Publica"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Praticas De Metodologias Ageis"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Producao E Criacao Audiovisual E Transmidia"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Psicologia Organizacional"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Recursos Humanos - Rotinas E Calculos Trabalhistas"
+  },
+  {
+   "A": "GESTÃO E NEGÓCIOS",
+   "B": "Secretariado Executivo"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Analise E Interpretacao De Exames Complementares Oculares"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Analises Clinicas E Toxicologicas"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Aromaterapia Clinica"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Aspectos Clinicos E Fisiopatologicos Da Dor"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Assistencia Social E Saude Publica"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Avaliacao Clinica Da Visao Binocular"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Biomecanica E Cinesiologia Aplicada Ao Movimento Humano"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Contatologia Avancada"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "CUIDADOS PALIATIVOS"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Docencia No Ensino Superior Com Enfase Em Optometria"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Enfermagem Do Trabalho"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Enfermagem Em Centro Cirurgico E Central De Materiais"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Enfermagem Em Estomaterapia"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Enfermagem Em Nefrologia"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Enfermagem Em Oncologia"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Enfermagem Em Pediatria E Neonatologia"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Enfermagem Em Saude Da Familia"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Enfermagem Em Unidade De Terapia Intensiva"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Enfermagem Em Urgencia E Emergencia"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Enfermagem Ginecologica"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Estudos Em Ortopedia E Traumatologia"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Farmacia Clinica"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Farmacia Homeopatica"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Farmacia Hospitalar"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Fisiologia Do Exercicio"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Fisioterapia Dermatofuncional E Cosmetologia"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Fisioterapia Do Trabalho E Ergonomia"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Fisioterapia Em Terapia Intensiva"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Gestao De Laboratorio De Analises Clinicas"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Gestao E Marketing Em Esporte E Lazer"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Gestao Em Enfermagem"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Gestao Farmaceutica"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Gestao Industrial Farmaceutica"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Marketing Do Varejo Farmaceutico"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Marketing E Gestao De Negocios Para Opticas E Consultorios Optometricos"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Mba Em Executivo Em Gestao De Farmacias E Drogarias"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Mba Em Gestao Em Saude"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Naturopatia"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Neuropsicologia"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Nutricao Aplicada A Estetica"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Nutricao Esportiva"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Praticas Integrativas E Complementares Em Saude"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Protese Ocular"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Psicanalise"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Psicologia Hospitalar"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Psicologia Positiva"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Saude Coletiva Na Gestao De Servicos"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Saude Publica"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Saude Publica Com Enfase Em Saude Da Familia"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Servico Social E Assistencia Social Na Saude"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Servicos De Saude Com Enfase Em Direito"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Terapia Cognitivo-Comportamental"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Treinamento Funcional Para A Saude E Condicionamento"
+  },
+  {
+   "A": "SAÚDE E BEM-ESTAR",
+   "B": "Vigilancia Sanitaria E Qualidade De Alimentos"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Aprendizado De Maquina (Machine Learning)"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Aprendizagem Criativa E Pensamento Computacional"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Automacao Residencial"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Banco De Dados E Business Intelligence"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Ciencia De Dados"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Ciencia De Dados E Big Data Analitycs"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Ciencia De Dados E Saude Digital"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Cybersecurity"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Data Mastery"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Data Warehouse E Business Intelligence"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Desenvolvimento De Software Com Praticas Devops"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Digital Mastery: Gestao Da Tecnologia Em Negocios"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Engenharia De Inteligencia Artificial"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Engenharia De Redes De Computadores"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Engenharia De Requisitos De Software"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Engenharia De Software"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Engenharia De Software Com Metodos Ageis"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Game Design"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Gestao Da Tecnologia Da Informacao"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Gestao De Computacao Em Nuvem, Ciberseguranca E Redes"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Gestao De Novas Tecnologias, Transformacao Digital E Agilidade"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Gestao De Produtos E Growth Hacking"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Gestao De Tecnologia Da Informacao E Transformacao Digital"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Governanca De Dados"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Governanca Em Tecnologia Da Informacao"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Inovacao Em Negocios E Desenvolvimento De Iot"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Inteligencia Aplicada A Educacao E Gestao Do Conhecimento"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Inteligencia Artificial E Machine Learning"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Inteligencia Artificial, Processamento Em Linguagem Natural E Blockchain"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Inteligencia Para Treinamento E Desenvolvimento (T&D) Corporativo"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Marketing Digital E Transformacao Empresarial"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Analise De Dados Com Bi E Big Data"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Chief Data Officer (Cdo)"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Chief Information Officer (Cio)"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Ciencia De Dados Para Tomada De Decisoes"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Data Protection Officer (Dpo)"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Empreendedorismo E Negocios Digitais"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Estrategias De Negocios Com Big Data"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Gestao Avancada De Projetos E Agilidade"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Gestao Da Inovacao E Transformacao Digital"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Inteligencia Artificial E Analytics"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Inteligencia Artificial Para Automacao De Processos"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Inteligencia Digital E De Mercado"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Inteligencia E Gestao Agil De Projetos"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Marketing, Branding E Growth"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Projetos De Redes E Computacao Em Nuvem"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Seguranca Da Informacao"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Mba Em Tecnologia Da Informacao"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Pericia Forense Computacional"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Projeto E Desenvolvimento De Jogos Digitais"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Seguranca Da Informacao"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Tecnologias E Desenvolvimento Web E Mobile"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Tecnologias Educacionais Para Ensino Digital"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Tecnologias Emergentes Na Educacao"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Telecomunicacoes Com Enfase Em Redes - Sistemas De Informacao - Internet Das Coisas"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Testes De Software"
+  },
+  {
+   "A": "TECNOLOGIA",
+   "B": "Transformacao Digital Para Negocios"
+  }
+ ],
+ "Profissionalizantes": [
+  {
+   "A": "Curso"
+  },
+  {
+   "A": "GESTÃO DO TRANSPORTE E DISTRIBUIÇÃO DE CARGAS"
+  },
+  {
+   "A": "PROFISSIONALIZANTE DE AUXILIAR DE TECNOLOGIAS EDUCACIONAIS"
+  },
+  {
+   "A": "ATENDENTE DE FARMÁCIA"
+  },
+  {
+   "A": "AUXILIAR DE AGRONEGÓCIO"
+  },
+  {
+   "A": "PROFISSIONALIZANTE DE GESTÃO DE POLÍTICAS PÚBLICAS"
+  },
+  {
+   "A": "PROFISSIONALIZANTE DE GESTÃO EM E-COMMERCE"
+  },
+  {
+   "A": "PROFISSIONALIZANTE DE PLANEJAMENTO E GESTÃO DE CARREIRA"
+  },
+  {
+   "A": "ASSISTENTE DE CONTROLE DE QUALIDADE"
+  },
+  {
+   "A": "AUXILIAR ADMINISTRATIVO"
+  },
+  {
+   "A": "AUXILIAR DE CONTABILIDADE"
+  },
+  {
+   "A": "AUXILIAR DE GERENCIAMENTO DA QUALIDADE E MEIO AMBIENTE"
+  },
+  {
+   "A": "AUXILIAR DE GERENCIAMENTO IMOBILIÁRIO"
+  },
+  {
+   "A": "AUXILIAR DE GESTÃO DE MARKETING DIGITAL"
+  },
+  {
+   "A": "AUXILIAR DE GESTÃO ESCOLAR"
+  },
+  {
+   "A": "AUXILIAR DE LOGÍSTICA"
+  },
+  {
+   "A": "AUXILIAR DE MARKETING"
+  },
+  {
+   "A": "AUXILIAR DE PRÁTICAS PEDAGÓGICAS INOVADORAS"
+  },
+  {
+   "A": "AUXILIAR DE RECURSOS HUMANOS"
+  },
+  {
+   "A": "AUXILIAR JURÍDICO"
+  },
+  {
+   "A": "COMÉRCIO EXTERIOR"
+  },
+  {
+   "A": "CONTABILIDADE CORPORATIVA: GESTÃO E TOMADA DE DECISÕES"
+  },
+  {
+   "A": "EMPREENDEDORISMO"
+  },
+  {
+   "A": "FINANÇAS EMPRESARIAIS"
+  },
+  {
+   "A": "GASTRONOMIA"
+  },
+  {
+   "A": "GESTÃO DE PROCESSOS ADMINISTRATIVOS"
+  },
+  {
+   "A": "GESTÃO DO CLIMA ORGANIZACIONAL E CULTURA"
+  },
+  {
+   "A": "GESTÃO ESTRATÉGICA DA IMPORTAÇÃO E EXPORTAÇÃO"
+  },
+  {
+   "A": "INFRAESTRUTURA EM TI"
+  },
+  {
+   "A": "NOÇÕES BÁSICAS DE DESENVOLVIMENTO DE SISTEMA"
+  },
+  {
+   "A": "PESQUISA DE MERCADO E INSIGHTS DE CONSUMO"
+  },
+  {
+   "A": "PLANEJAMENTO E CONTROLE DE PRODUÇÃO"
+  },
+  {
+   "A": "PLANEJAMENTO FINANCEIRO PESSOAL"
+  },
+  {
+   "A": "PROJETOS COMERCIAIS"
+  },
+  {
+   "A": "SECRETARIADO EXECUTIVO"
+  },
+  {
+   "A": "AUXILIAR DE TREINAMENTO E DESENVOLVIMENTO DE PESSOAS"
+  },
+  {
+   "A": "AUXILIAR DE GESTÃO ESTRATÉGICA DE EMPRESAS"
+  },
+  {
+   "A": "GESTÃO DA QUALIDADE E PRODUTIVIDADE"
+  }
+ ]
+}

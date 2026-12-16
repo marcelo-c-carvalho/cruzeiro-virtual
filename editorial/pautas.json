@@ -1,0 +1,4140 @@
+[
+ {
+  "id": "grad-design-de-animacao-tecnologo",
+  "titulo_sugerido": "Design de Animação: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Design de Animação",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-auditoria-e-controladoria-governamental",
+  "titulo_sugerido": "Pós em Auditoria e Controladoria Governamental: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Auditoria e Controladoria Governamental",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-ciencia-politica-bacharelado",
+  "titulo_sugerido": "Ciência Política: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Direito e segurança",
+  "curso": "Ciência Política",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-alfabetizacao-e-letramento",
+  "titulo_sugerido": "Pós em Alfabetização e Letramento: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Alfabetização e Letramento",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "geral-segunda-graduacao-quando-vale-a-pena-e-como-aproveitar-o-que-voce-ja-estudou",
+  "titulo_sugerido": "Segunda graduação: quando vale a pena e como aproveitar o que você já estudou",
+  "categoria": "Graduação",
+  "foco": "segunda graduação, diplomados, aproveitamento de disciplinas",
+  "nivel": "graduacao"
+ },
+ {
+  "id": "pos-arquitetura-sustentabilidade-e-meio-ambiente",
+  "titulo_sugerido": "Pós em Arquitetura, Sustentabilidade e Meio Ambiente: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Arquitetura, Sustentabilidade e Meio Ambiente",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-artes-visuais-licenciatura",
+  "titulo_sugerido": "Artes Visuais: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Artes Visuais",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-administracao-de-recursos-humanos",
+  "titulo_sugerido": "Pós em Administração de Recursos Humanos: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Administração de Recursos Humanos",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-agronomia-bacharelado",
+  "titulo_sugerido": "Agronomia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Agronomia",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "geral-transferencia-de-faculdade-como-funciona-e-o-que-levar",
+  "titulo_sugerido": "Transferência de faculdade: como funciona e o que levar",
+  "categoria": "Graduação",
+  "foco": "transferência, histórico escolar, análise de disciplinas",
+  "nivel": "graduacao"
+ },
+ {
+  "id": "grad-administracao-bacharelado",
+  "titulo_sugerido": "Administração: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Administração",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-analise-e-interpretacao-de-exames-complementares-oculares",
+  "titulo_sugerido": "Pós em Análise e Interpretação de Exames Complementares Oculares: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Análise e Interpretação de Exames Complementares Oculares",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-estudos-teoricos-psicanaliticos-e-sociais-bacharelado",
+  "titulo_sugerido": "Estudos Teóricos Psicanalíticos e Sociais: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Humanidades",
+  "curso": "Estudos Teóricos Psicanalíticos e Sociais",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-aprendizado-de-maquina-machine-learning",
+  "titulo_sugerido": "Pós em Aprendizado de Máquina (Machine Learning): para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Aprendizado de Máquina (Machine Learning)",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "geral-como-organizar-a-rotina-para-estudar-ead-trabalhando",
+  "titulo_sugerido": "Como organizar a rotina para estudar EAD trabalhando",
+  "categoria": "Dicas para estudar EAD",
+  "foco": "rotina, tempo, trabalho e estudo",
+  "nivel": "graduacao"
+ },
+ {
+  "id": "pos-ciencias-juridicas",
+  "titulo_sugerido": "Pós em Ciências Jurídicas: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Ciências Jurídicas",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-biomedicina-bacharelado",
+  "titulo_sugerido": "Biomedicina: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Biomedicina",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-atendimento-educacional-especializado",
+  "titulo_sugerido": "Pós em Atendimento Educacional Especializado: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Atendimento Educacional Especializado",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-analise-de-dados-de-alta-performance-tecnologo",
+  "titulo_sugerido": "Análise de Dados de Alta Performance: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Análise de Dados de Alta Performance",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "geral-voltar-a-estudar-depois-dos-30-40-ou-50-anos",
+  "titulo_sugerido": "Voltar a estudar depois dos 30, 40 ou 50 anos",
+  "categoria": "Graduação",
+  "foco": "retorno aos estudos, adultos",
+  "nivel": "graduacao"
+ },
+ {
+  "id": "grad-design-de-experiencia-tecnologo",
+  "titulo_sugerido": "Design de Experiência: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Design de Experiência",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-design-de-interiores",
+  "titulo_sugerido": "Pós em Design de Interiores: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Design de Interiores",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-conciliacao-mediacao-e-arbitragem-tecnologo",
+  "titulo_sugerido": "Conciliação, Mediação e Arbitragem: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Direito e segurança",
+  "curso": "Conciliação, Mediação e Arbitragem",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-administracao-e-gestao-de-projetos-sociais",
+  "titulo_sugerido": "Pós em Administração e Gestão de Projetos Sociais: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Administração e Gestão de Projetos Sociais",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "geral-o-que-e-o-polo-de-apoio-presencial-e-como-ele-ajuda-o-aluno-ead",
+  "titulo_sugerido": "O que é o polo de apoio presencial e como ele ajuda o aluno EAD",
+  "categoria": "Dicas para estudar EAD",
+  "foco": "polo, atendimento, provas, apoio",
+  "nivel": "graduacao"
+ },
+ {
+  "id": "pos-analises-clinicas-e-toxicologicas",
+  "titulo_sugerido": "Pós em Análises Clínicas e Toxicológicas: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Análises Clínicas e Toxicológicas",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-ciencias-biologicas-licenciatura",
+  "titulo_sugerido": "Ciências Biológicas: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Ciências Biológicas",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-aprendizagem-criativa-e-pensamento-computacional",
+  "titulo_sugerido": "Pós em Aprendizagem Criativa e Pensamento Computacional: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Aprendizagem Criativa e Pensamento Computacional",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-arquitetura-e-urbanismo-bacharelado",
+  "titulo_sugerido": "Arquitetura e Urbanismo: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Arquitetura e Urbanismo",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "geral-formacao-pedagogica-para-graduados-como-se-tornar-professor-ja-tendo-um-diploma",
+  "titulo_sugerido": "Formação pedagógica para graduados: como se tornar professor já tendo um diploma",
+  "categoria": "Educação",
+  "foco": "formação pedagógica, licenciatura, docência",
+  "nivel": "graduacao"
+ },
+ {
+  "id": "grad-administracao-publica-bacharelado",
+  "titulo_sugerido": "Administração Pública: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Administração Pública",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-compliance-governanca-corporativa-e-auditoria",
+  "titulo_sugerido": "Pós em Compliance, Governança Corporativa e Auditoria: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Compliance, Governança Corporativa e Auditoria",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-filosofia-bacharelado",
+  "titulo_sugerido": "Filosofia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Humanidades",
+  "curso": "Filosofia",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-ciencias-da-educacao",
+  "titulo_sugerido": "Pós em Ciências da Educação: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Ciências da Educação",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "geral-pos-graduacao-lato-sensu-e-stricto-sensu-qual-a-diferenca",
+  "titulo_sugerido": "Pós-graduação lato sensu e stricto sensu: qual a diferença",
+  "categoria": "Pós-graduação e MBA",
+  "foco": "lato sensu, stricto sensu, mestrado",
+  "nivel": "pos"
+ },
+ {
+  "id": "pos-engenharia-ambiental-e-saneamento-basico",
+  "titulo_sugerido": "Pós em Engenharia Ambiental e Saneamento Básico: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Engenharia Ambiental e Saneamento Básico",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-ciencias-biologicas-bacharelado",
+  "titulo_sugerido": "Ciências Biológicas: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Ciências Biológicas",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-administracao-hospitalar",
+  "titulo_sugerido": "Pós em Administração Hospitalar: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Administração Hospitalar",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-analise-e-desenvolvimento-de-sistemas-tecnologo",
+  "titulo_sugerido": "Análise e Desenvolvimento de Sistemas: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Análise e Desenvolvimento de Sistemas",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "geral-como-escolher-um-curso-quando-voce-ainda-nao-sabe-o-que-quer",
+  "titulo_sugerido": "Como escolher um curso quando você ainda não sabe o que quer",
+  "categoria": "Graduação",
+  "foco": "escolha de curso, autoconhecimento, mercado",
+  "nivel": "graduacao"
+ },
+ {
+  "id": "grad-design-de-interiores-tecnologo",
+  "titulo_sugerido": "Design de Interiores: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Design de Interiores",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-aromaterapia-clinica",
+  "titulo_sugerido": "Pós em Aromaterapia Clínica: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Aromaterapia Clínica",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-criminologia-tecnologo",
+  "titulo_sugerido": "Criminologia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Direito e segurança",
+  "curso": "Criminologia",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-automacao-residencial",
+  "titulo_sugerido": "Pós em Automação Residencial: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Automação Residencial",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "geral-documentos-para-a-matricula-na-faculdade-o-que-separar-antes",
+  "titulo_sugerido": "Documentos para a matrícula na faculdade: o que separar antes",
+  "categoria": "Graduação",
+  "foco": "documentos, matrícula, ensino médio",
+  "nivel": "graduacao"
+ },
+ {
+  "id": "pos-conciliacao-mediacao-e-arbitragem",
+  "titulo_sugerido": "Pós em Conciliação, Mediação e Arbitragem: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Conciliação, Mediação e Arbitragem",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-ciencias-sociais-licenciatura",
+  "titulo_sugerido": "Ciências Sociais: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Ciências Sociais",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-coordenacao-pedagogica",
+  "titulo_sugerido": "Pós em Coordenação Pedagógica: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Coordenação Pedagógica",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-engenharia-ambiental-bacharelado",
+  "titulo_sugerido": "Engenharia Ambiental: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Engenharia Ambiental",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "geral-como-usar-a-nota-do-enem-para-entrar-na-faculdade",
+  "titulo_sugerido": "Como usar a nota do Enem para entrar na faculdade",
+  "categoria": "Graduação",
+  "foco": "Enem, formas de ingresso",
+  "nivel": "graduacao"
+ },
+ {
+  "id": "grad-ciencias-contabeis-bacharelado",
+  "titulo_sugerido": "Ciências Contábeis: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Ciências Contábeis",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-engenharia-de-producao",
+  "titulo_sugerido": "Pós em Engenharia de Produção: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Engenharia de Produção",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-geografia-bacharelado",
+  "titulo_sugerido": "Geografia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Humanidades",
+  "curso": "Geografia",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-administracao-para-engenheiros",
+  "titulo_sugerido": "Pós em Administração para Engenheiros: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Administração para Engenheiros",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "geral-curso-profissionalizante-tecnologo-ou-bacharelado-qual-o-primeiro-passo",
+  "titulo_sugerido": "Curso profissionalizante, tecnólogo ou bacharelado: qual o primeiro passo",
+  "categoria": "Graduação",
+  "foco": "profissionalizante, tecnólogo, carreira",
+  "nivel": "graduacao"
+ },
+ {
+  "id": "pos-aspectos-clinicos-e-fisiopatologicos-da-dor",
+  "titulo_sugerido": "Pós em Aspectos Clínicos e Fisiopatológicos da Dor: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Aspectos Clínicos e Fisiopatológicos da Dor",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-educacao-fisica-bacharelado",
+  "titulo_sugerido": "Educação Física: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Educação Física",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-banco-de-dados-e-business-intelligence",
+  "titulo_sugerido": "Pós em Banco de Dados e Business Intelligence: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Banco de Dados e Business Intelligence",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-banco-de-dados-tecnologo",
+  "titulo_sugerido": "Banco de Dados: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Banco de Dados",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "geral-como-montar-uma-rotina-de-estudos-que-funciona-no-ead",
+  "titulo_sugerido": "Como montar uma rotina de estudos que funciona no EAD",
+  "categoria": "Dicas para estudar EAD",
+  "foco": "método de estudo, disciplina, metas",
+  "nivel": "graduacao"
+ },
+ {
+  "id": "grad-design-de-moda-tecnologo",
+  "titulo_sugerido": "Design de Moda: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Design de Moda",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-defesa-civil-gestao-de-riscos-e-desastres",
+  "titulo_sugerido": "Pós em Defesa Civil: Gestão de Riscos e Desastres: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Defesa Civil: Gestão de Riscos e Desastres",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-de-seguranca-privada-tecnologo",
+  "titulo_sugerido": "Gestão de Segurança Privada: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Direito e segurança",
+  "curso": "Gestão de Segurança Privada",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-design-instrucional-e-pedagogia-do-e-learning",
+  "titulo_sugerido": "Pós em Design Instrucional e Pedagogia do e-Learning: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Design Instrucional e Pedagogia do e-Learning",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-educacao-especial-licenciatura",
+  "titulo_sugerido": "Educação Especial: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Educação Especial",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-engenharia-de-seguranca-do-trabalho",
+  "titulo_sugerido": "Pós em Engenharia de Segurança do Trabalho: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Engenharia de Segurança do Trabalho",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-engenharia-civil-bacharelado",
+  "titulo_sugerido": "Engenharia Civil: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Engenharia Civil",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-administracao-patrimonial-em-organizacoes-publicas",
+  "titulo_sugerido": "Pós em Administração Patrimonial em Organizações Públicas: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Administração Patrimonial em Organizações Públicas",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-ciencias-economicas-bacharelado",
+  "titulo_sugerido": "Ciências Econômicas: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Ciências Econômicas",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-assistencia-social-e-saude-publica",
+  "titulo_sugerido": "Pós em Assistência Social e Saúde Pública: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Assistência Social e Saúde Pública",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-historia-bacharelado",
+  "titulo_sugerido": "História: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Humanidades",
+  "curso": "História",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-ciencia-de-dados",
+  "titulo_sugerido": "Pós em Ciência de Dados: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Ciência de Dados",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-estetica-e-cosmetica-tecnologo",
+  "titulo_sugerido": "Estética e Cosmética: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Estética e Cosmética",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-administrativo",
+  "titulo_sugerido": "Pós em Direito Administrativo: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Administrativo",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-ciberseguranca-tecnologo",
+  "titulo_sugerido": "Cibersegurança: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Cibersegurança",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-docencia-no-ensino-superior",
+  "titulo_sugerido": "Pós em Docência no Ensino Superior: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Docência no Ensino Superior",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-design-de-produto-tecnologo",
+  "titulo_sugerido": "Design de Produto: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Design de Produto",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-engenharia-de-soldagem",
+  "titulo_sugerido": "Pós em Engenharia de Soldagem: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Engenharia de Soldagem",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-pericia-judicial-e-extrajudicial-tecnologo",
+  "titulo_sugerido": "Perícia Judicial e Extrajudicial: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Direito e segurança",
+  "curso": "Perícia Judicial e Extrajudicial",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-administracao-publica",
+  "titulo_sugerido": "Pós em Administração Pública: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Administração Pública",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-educacao-fisica-area-basica-de-ingresso",
+  "titulo_sugerido": "Educação Física: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Educação Física",
+  "grau": "Área básica de ingresso",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-avaliacao-clinica-da-visao-binocular",
+  "titulo_sugerido": "Pós em Avaliação Clínica da Visão Binocular: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Avaliação Clínica da Visão Binocular",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-engenharia-de-producao-bacharelado",
+  "titulo_sugerido": "Engenharia de Produção: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Engenharia de Produção",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-ciencia-de-dados-e-big-data-analytics",
+  "titulo_sugerido": "Pós em Ciência de Dados e Big Data Analytics: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Ciência de Dados e Big Data Analytics",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-coaching-e-mentoring-tecnologo",
+  "titulo_sugerido": "Coaching e Mentoring: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Coaching e Mentoring",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-administrativo-e-gestao-publica",
+  "titulo_sugerido": "Pós em Direito Administrativo e Gestão Pública: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Administrativo e Gestão Pública",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-interdisciplinar-em-humanidades-bacharelado",
+  "titulo_sugerido": "Interdisciplinar em Humanidades: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Humanidades",
+  "curso": "Interdisciplinar em Humanidades",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-a-distancia-e-ambientes-virtuais",
+  "titulo_sugerido": "Pós em Educação a Distância e Ambientes Virtuais: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação a Distância e Ambientes Virtuais",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-farmacia-bacharelado",
+  "titulo_sugerido": "Farmácia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Farmácia",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-engenharia-e-arquitetura-sustentavel",
+  "titulo_sugerido": "Pós em Engenharia e Arquitetura Sustentável: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Engenharia e Arquitetura Sustentável",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-ciencia-da-computacao-bacharelado",
+  "titulo_sugerido": "Ciência da Computação: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Ciência da Computação",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-agromarketing-tecnologia-e-inovacao",
+  "titulo_sugerido": "Pós em Agromarketing, Tecnologia e Inovação: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Agromarketing, Tecnologia e Inovação",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-design-grafico-tecnologo",
+  "titulo_sugerido": "Design Gráfico: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Design Gráfico",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-biomecanica-e-cinesiologia-aplicada-ao-movimento-humano",
+  "titulo_sugerido": "Pós em Biomecânica e Cinesiologia Aplicada ao Movimento Humano: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Biomecânica e Cinesiologia Aplicada ao Movimento Humano",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-seguranca-no-transito-tecnologo",
+  "titulo_sugerido": "Segurança no Trânsito: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Direito e segurança",
+  "curso": "Segurança no Trânsito",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-ciencia-de-dados-e-saude-digital",
+  "titulo_sugerido": "Pós em Ciência de Dados e Saúde Digital: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Ciência de Dados e Saúde Digital",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-educacao-fisica-licenciatura",
+  "titulo_sugerido": "Educação Física: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Educação Física",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-ambiental",
+  "titulo_sugerido": "Pós em Direito Ambiental: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Ambiental",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-engenharia-eletrica-bacharelado",
+  "titulo_sugerido": "Engenharia Elétrica: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Engenharia Elétrica",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-a-distancia-elaboracao-material",
+  "titulo_sugerido": "Pós em Educação a Distância: Elaboração Material: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação a Distância: Elaboração Material",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-comercio-exterior-tecnologo",
+  "titulo_sugerido": "Comércio Exterior: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Comércio Exterior",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-engenharia-economica-e-financas-corporativas",
+  "titulo_sugerido": "Pós em Engenharia Econômica e Finanças Corporativas: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Engenharia Econômica e Finanças Corporativas",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-teologia-bacharelado",
+  "titulo_sugerido": "Teologia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Humanidades",
+  "curso": "Teologia",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-auditoria-compliance-e-gestao-de-riscos",
+  "titulo_sugerido": "Pós em Auditoria, Compliance e Gestão de Riscos: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Auditoria, Compliance e Gestão de Riscos",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-fisioterapia-bacharelado",
+  "titulo_sugerido": "Fisioterapia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Fisioterapia",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-contatologia-avancada",
+  "titulo_sugerido": "Pós em Contatologia Avançada: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Contatologia Avançada",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-ciencia-de-dados-tecnologo",
+  "titulo_sugerido": "Ciência de Dados: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Ciência de Dados",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-cybersecurity",
+  "titulo_sugerido": "Pós em Cybersecurity: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Cybersecurity",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-eventos-tecnologo",
+  "titulo_sugerido": "Eventos: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Eventos",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-com-enfase-em-ia",
+  "titulo_sugerido": "Pós em Direito com Ênfase em IA: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito com Ênfase em IA",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-seguranca-publica-tecnologo",
+  "titulo_sugerido": "Segurança Pública: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Direito e segurança",
+  "curso": "Segurança Pública",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-ambiental",
+  "titulo_sugerido": "Pós em Educação Ambiental: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Ambiental",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-filosofia-licenciatura",
+  "titulo_sugerido": "Filosofia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Filosofia",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-geoprocessamento-e-energias-renovaveis-em-engenharia",
+  "titulo_sugerido": "Pós em Geoprocessamento e Energias Renováveis em Engenharia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Geoprocessamento e Energias Renováveis em Engenharia",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-engenharia-mecanica-bacharelado",
+  "titulo_sugerido": "Engenharia Mecânica: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Engenharia Mecânica",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-comercio-exterior-e-relacoes-internacionais",
+  "titulo_sugerido": "Pós em Comércio Exterior e Relações Internacionais: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Comércio Exterior e Relações Internacionais",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-empreendedorismo-tecnologo",
+  "titulo_sugerido": "Empreendedorismo: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Empreendedorismo",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-cuidados-paliativos",
+  "titulo_sugerido": "Pós em Cuidados Paliativos: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Cuidados Paliativos",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-fonoaudiologia-bacharelado",
+  "titulo_sugerido": "Fonoaudiologia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Fonoaudiologia",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-data-mastery",
+  "titulo_sugerido": "Pós em Data Mastery: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Data Mastery",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-coding-tecnologo",
+  "titulo_sugerido": "Coding: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Coding",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-constitucional",
+  "titulo_sugerido": "Pós em Direito Constitucional: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Constitucional",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-fotografia-tecnologo",
+  "titulo_sugerido": "Fotografia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Fotografia",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-bilingue",
+  "titulo_sugerido": "Pós em Educação Bilíngue: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Bilíngue",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-servicos-juridicos-e-notariais-tecnologo",
+  "titulo_sugerido": "Serviços Jurídicos e Notariais: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Direito e segurança",
+  "curso": "Serviços Jurídicos e Notariais",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-gestao-ambiental",
+  "titulo_sugerido": "Pós em Gestão Ambiental: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão Ambiental",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-fisica-licenciatura",
+  "titulo_sugerido": "Física: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Física",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-comunicacao-corporativa",
+  "titulo_sugerido": "Pós em Comunicação Corporativa: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Comunicação Corporativa",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-fisica-bacharelado",
+  "titulo_sugerido": "Física: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Física",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-docencia-no-ensino-superior-com-enfase-em-optometria",
+  "titulo_sugerido": "Pós em Docência no Ensino Superior com Ênfase em Optometria: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Docência no Ensino Superior com Ênfase em Optometria",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-comercial-tecnologo",
+  "titulo_sugerido": "Gestão Comercial: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Gestão Comercial",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-data-warehouse-e-business-intelligence",
+  "titulo_sugerido": "Pós em Data Warehouse e Business Intelligence: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Data Warehouse e Business Intelligence",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gerontologia-tecnologo",
+  "titulo_sugerido": "Gerontologia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Gerontologia",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-contratual-para-gestao-de-negocios",
+  "titulo_sugerido": "Pós em Direito Contratual para Gestão de Negócios: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Contratual para Gestão de Negócios",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-computacao-em-nuvem-tecnologo",
+  "titulo_sugerido": "Computação em Nuvem: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Computação em Nuvem",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-com-enfase-em-inteligencia-artificial",
+  "titulo_sugerido": "Pós em Educação com Ênfase em Inteligência Artificial: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação com Ênfase em Inteligência Artificial",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gastronomia-tecnologo",
+  "titulo_sugerido": "Gastronomia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Gastronomia",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-gestao-de-servicos-5-0",
+  "titulo_sugerido": "Pós em Gestão de Serviços 5.0: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão de Serviços 5.0",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-servicos-penais-tecnologo",
+  "titulo_sugerido": "Serviços Penais: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Direito e segurança",
+  "curso": "Serviços Penais",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-contabilidade-auditoria-e-controladoria",
+  "titulo_sugerido": "Pós em Contabilidade, Auditoria e Controladoria: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Contabilidade, Auditoria e Controladoria",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-geografia-licenciatura",
+  "titulo_sugerido": "Geografia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Geografia",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-enfermagem-do-trabalho",
+  "titulo_sugerido": "Pós em Enfermagem do Trabalho: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Enfermagem do Trabalho",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-ambiental-tecnologo",
+  "titulo_sugerido": "Gestão Ambiental: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Gestão Ambiental",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-desenvolvimento-de-software-com-praticas-devops",
+  "titulo_sugerido": "Pós em Desenvolvimento de Software com Práticas DevOps: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Desenvolvimento de Software com Práticas DevOps",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-das-organizacoes-do-terceiro-setor-tecnologo",
+  "titulo_sugerido": "Gestão das Organizações do Terceiro Setor: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Gestão das Organizações do Terceiro Setor",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-de-familia-e-sucessoes",
+  "titulo_sugerido": "Pós em Direito de Família e Sucessões: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito de Família e Sucessões",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-da-saude-publica-tecnologo",
+  "titulo_sugerido": "Gestão da Saúde Pública: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Gestão da Saúde Pública",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-especial-com-enfase-em-braille",
+  "titulo_sugerido": "Pós em Educação Especial com Ênfase em Braille: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Especial com Ênfase em Braille",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-desenvolvimento-back-end-tecnologo",
+  "titulo_sugerido": "Desenvolvimento Back-End: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Desenvolvimento Back-End",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-gestao-e-tecnologias-em-energia",
+  "titulo_sugerido": "Pós em Gestão e Tecnologias em Energia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão e Tecnologias em Energia",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-influenciador-digital-tecnologo",
+  "titulo_sugerido": "Influenciador Digital: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Influenciador Digital",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-contabilidade-publica",
+  "titulo_sugerido": "Pós em Contabilidade Pública: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Contabilidade Pública",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-historia-licenciatura",
+  "titulo_sugerido": "História: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "História",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-enfermagem-em-centro-cirurgico-e-central-de-materiais",
+  "titulo_sugerido": "Pós em Enfermagem em Centro Cirúrgico e Central de Materiais: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Enfermagem em Centro Cirúrgico e Central de Materiais",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-da-producao-industrial-tecnologo",
+  "titulo_sugerido": "Gestão da Produção Industrial: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Gestão da Produção Industrial",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-digital-mastery-gestao-da-tecnologia-em-negocios",
+  "titulo_sugerido": "Pós em Digital Mastery: Gestão da Tecnologia em Negócios: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Digital Mastery: Gestão da Tecnologia em Negócios",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-de-cooperativas-tecnologo",
+  "titulo_sugerido": "Gestão de Cooperativas: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Gestão de Cooperativas",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-digital",
+  "titulo_sugerido": "Pós em Direito Digital: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Digital",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-hospitalar-tecnologo",
+  "titulo_sugerido": "Gestão Hospitalar: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Gestão Hospitalar",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-especial-com-enfase-em-deficiencia-auditiva-e-surdo-cegueira",
+  "titulo_sugerido": "Pós em Educação Especial com Ênfase em Deficiência Auditiva e Surdo-Cegueira: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Especial com Ênfase em Deficiência Auditiva e Surdo-Cegueira",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-desenvolvimento-full-stack-tecnologo",
+  "titulo_sugerido": "Desenvolvimento Full Stack: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Desenvolvimento Full Stack",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-industria-5-0",
+  "titulo_sugerido": "Pós em Indústria 5.0: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Indústria 5.0",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-jornalismo-bacharelado",
+  "titulo_sugerido": "Jornalismo: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Jornalismo",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-departamento-de-pessoal-e-legislacao-trabalhista",
+  "titulo_sugerido": "Pós em Departamento de Pessoal e Legislação Trabalhista: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Departamento de Pessoal e Legislação Trabalhista",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-letras-libras-licenciatura",
+  "titulo_sugerido": "Letras - Libras: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Letras - Libras",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-enfermagem-em-estomaterapia",
+  "titulo_sugerido": "Pós em Enfermagem em Estomaterapia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Enfermagem em Estomaterapia",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-da-qualidade-tecnologo",
+  "titulo_sugerido": "Gestão da Qualidade: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Gestão da Qualidade",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-engenharia-de-inteligencia-artificial",
+  "titulo_sugerido": "Pós em Engenharia de Inteligência Artificial: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Engenharia de Inteligência Artificial",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-de-negocios-imobiliarios-tecnologo",
+  "titulo_sugerido": "Gestão de Negócios Imobiliários: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Gestão de Negócios Imobiliários",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-digital-e-lei-geral-de-protecao-de-dados",
+  "titulo_sugerido": "Pós em Direito Digital e Lei Geral de Proteção de Dados: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Digital e Lei Geral de Proteção de Dados",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-naturologia-bacharelado",
+  "titulo_sugerido": "Naturologia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Naturologia",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-especial-com-enfase-em-deficiencia-fisica",
+  "titulo_sugerido": "Pós em Educação Especial com Ênfase em Deficiência Física: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Especial com Ênfase em Deficiência Física",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-desenvolvimento-mobile-tecnologo",
+  "titulo_sugerido": "Desenvolvimento Mobile: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Desenvolvimento Mobile",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-saude-e-seguranca-do-trabalho",
+  "titulo_sugerido": "Pós em Saúde e Segurança do Trabalho: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Saúde e Segurança do Trabalho",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-producao-audiovisual-tecnologo",
+  "titulo_sugerido": "Produção Audiovisual: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Produção Audiovisual",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-desenvolvimento-e-sustentabilidade",
+  "titulo_sugerido": "Pós em Desenvolvimento e Sustentabilidade: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Desenvolvimento e Sustentabilidade",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-letras-portugues-licenciatura",
+  "titulo_sugerido": "Letras - Português: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Letras - Português",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-enfermagem-em-nefrologia",
+  "titulo_sugerido": "Pós em Enfermagem em Nefrologia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Enfermagem em Nefrologia",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-logistica-tecnologo",
+  "titulo_sugerido": "Logística: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Logística",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-engenharia-de-redes-de-computadores",
+  "titulo_sugerido": "Pós em Engenharia de Redes de Computadores: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Engenharia de Redes de Computadores",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-de-recursos-humanos-tecnologo",
+  "titulo_sugerido": "Gestão de Recursos Humanos: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Gestão de Recursos Humanos",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-do-trabalho",
+  "titulo_sugerido": "Pós em Direito do Trabalho: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito do Trabalho",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-nutricao-bacharelado",
+  "titulo_sugerido": "Nutrição: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Nutrição",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-especial-com-enfase-em-deficiencia-intelectual",
+  "titulo_sugerido": "Pós em Educação Especial com Ênfase em Deficiência Intelectual: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Especial com Ênfase em Deficiência Intelectual",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-engenharia-de-computacao-bacharelado",
+  "titulo_sugerido": "Engenharia de Computação: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Engenharia de Computação",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-sistemas-de-gestao-integrados-em-qualidade-seguranca-do-trabalho-e-meio-ambiente",
+  "titulo_sugerido": "Pós em Sistemas de Gestão Integrados em Qualidade, Segurança do Trabalho e Meio Ambiente: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Sistemas de Gestão Integrados em Qualidade, Segurança do Trabalho e Meio Ambiente",
+  "tipo": "Especialização",
+  "area": "Engenharia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-producao-cultural-tecnologo",
+  "titulo_sugerido": "Produção Cultural: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Produção Cultural",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-economia-criativa-cultura-e-inovacao",
+  "titulo_sugerido": "Pós em Economia Criativa, Cultura e Inovação: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Economia Criativa, Cultura e Inovação",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-letras-portugues-e-espanhol-licenciatura",
+  "titulo_sugerido": "Letras - Português e Espanhol: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Letras - Português e Espanhol",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-enfermagem-em-oncologia",
+  "titulo_sugerido": "Pós em Enfermagem em Oncologia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Enfermagem em Oncologia",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-matematica-bacharelado",
+  "titulo_sugerido": "Matemática: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Matemática",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-engenharia-de-requisitos-de-software",
+  "titulo_sugerido": "Pós em Engenharia de Requisitos de Software: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Engenharia de Requisitos de Software",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-de-turismo-tecnologo",
+  "titulo_sugerido": "Gestão de Turismo: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Gestão de Turismo",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-e-processo-penal",
+  "titulo_sugerido": "Pós em Direito e Processo Penal: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito e Processo Penal",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-optica-e-optometria-bacharelado",
+  "titulo_sugerido": "Óptica e Optometria: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Óptica e Optometria",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-especial-com-enfase-em-deficiencia-visual-orientacao-e-mobilidade",
+  "titulo_sugerido": "Pós em Educação Especial com Ênfase em Deficiência Visual, Orientação e Mobilidade: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Especial com Ênfase em Deficiência Visual, Orientação e Mobilidade",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-engenharia-de-software-bacharelado",
+  "titulo_sugerido": "Engenharia de Software: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Engenharia de Software",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-economia-e-gestao-em-saude",
+  "titulo_sugerido": "Pós em Economia e Gestão em Saúde: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Economia e Gestão em Saúde",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-producao-midiatica-tecnologo",
+  "titulo_sugerido": "Produção Midiática: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Produção Midiática",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-enfermagem-em-pediatria-e-neonatologia",
+  "titulo_sugerido": "Pós em Enfermagem em Pediatria e Neonatologia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Enfermagem em Pediatria e Neonatologia",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-letras-portugues-e-ingles-licenciatura",
+  "titulo_sugerido": "Letras - Português e Inglês: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Letras - Português e Inglês",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-engenharia-de-software",
+  "titulo_sugerido": "Pós em Engenharia de Software: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Engenharia de Software",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-quimica-bacharelado",
+  "titulo_sugerido": "Química: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Química",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-empresarial",
+  "titulo_sugerido": "Pós em Direito Empresarial: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Empresarial",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-desportiva-e-de-lazer-tecnologo",
+  "titulo_sugerido": "Gestão Desportiva e de Lazer: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Gestão Desportiva e de Lazer",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-especial-com-enfase-em-dislexia-e-disturbios-de-linguagem-e-escrita",
+  "titulo_sugerido": "Pós em Educação Especial com Ênfase em Dislexia e Distúrbios de Linguagem e Escrita: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Especial com Ênfase em Dislexia e Distúrbios de Linguagem e Escrita",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-podologia-tecnologo",
+  "titulo_sugerido": "Podologia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Podologia",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-gerenciamento-de-crises",
+  "titulo_sugerido": "Pós em Gerenciamento de Crises: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gerenciamento de Crises",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-engenharia-mecatronica-bacharelado",
+  "titulo_sugerido": "Engenharia Mecatrônica: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Engenharia Mecatrônica",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-enfermagem-em-saude-da-familia",
+  "titulo_sugerido": "Pós em Enfermagem em Saúde da Família: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Enfermagem em Saúde da Família",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-publicidade-e-propaganda-bacharelado",
+  "titulo_sugerido": "Publicidade e Propaganda: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Publicidade e Propaganda",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-engenharia-de-software-com-metodos-ageis",
+  "titulo_sugerido": "Pós em Engenharia de Software com Métodos Ágeis: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Engenharia de Software com Métodos Ágeis",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-letras-portugues-e-japones-licenciatura",
+  "titulo_sugerido": "Letras - Português e Japonês: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Letras - Português e Japonês",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-imobiliario-e-condominial",
+  "titulo_sugerido": "Pós em Direito Imobiliário e Condominial: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Imobiliário e Condominial",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-seguranca-no-trabalho-tecnologo",
+  "titulo_sugerido": "Segurança no Trabalho: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Engenharia e exatas",
+  "curso": "Segurança no Trabalho",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-especial-com-enfase-em-educacao-fisica-adaptada",
+  "titulo_sugerido": "Pós em Educação Especial com Ênfase em Educação Física Adaptada: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Especial com Ênfase em Educação Física Adaptada",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-do-agronegocio-tecnologo",
+  "titulo_sugerido": "Gestão do Agronegócio: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Gestão do Agronegócio",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-gestao-de-comunicacao-na-saude-publica",
+  "titulo_sugerido": "Pós em Gestão de Comunicação na Saúde Pública: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão de Comunicação na Saúde Pública",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-terapia-ocupacional-bacharelado",
+  "titulo_sugerido": "Terapia Ocupacional: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Terapia Ocupacional",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-enfermagem-em-unidade-de-terapia-intensiva",
+  "titulo_sugerido": "Pós em Enfermagem em Unidade de Terapia Intensiva: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Enfermagem em Unidade de Terapia Intensiva",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-da-tecnologia-da-informacao-tecnologo",
+  "titulo_sugerido": "Gestão da Tecnologia da Informação: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Gestão da Tecnologia da Informação",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-game-design",
+  "titulo_sugerido": "Pós em Game Design: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Game Design",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-relacoes-publicas-bacharelado",
+  "titulo_sugerido": "Relações Públicas: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Comunicação, design e artes",
+  "curso": "Relações Públicas",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-internacional",
+  "titulo_sugerido": "Pós em Direito Internacional: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Internacional",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-matematica-licenciatura",
+  "titulo_sugerido": "Matemática: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Matemática",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-especial-com-enfase-em-tea-transtorno-do-espectro-autista",
+  "titulo_sugerido": "Pós em Educação Especial com Ênfase em TEA (Transtorno do Espectro Autista): para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Especial com Ênfase em TEA (Transtorno do Espectro Autista)",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-financeira-tecnologo",
+  "titulo_sugerido": "Gestão Financeira: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Gestão Financeira",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-gestao-de-contratos",
+  "titulo_sugerido": "Pós em Gestão de Contratos: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão de Contratos",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-terapias-integrativas-e-complementares-tecnologo",
+  "titulo_sugerido": "Terapias Integrativas e Complementares: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Saúde e bem-estar",
+  "curso": "Terapias Integrativas e Complementares",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-enfermagem-em-urgencia-e-emergencia",
+  "titulo_sugerido": "Pós em Enfermagem em Urgência e Emergência: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Enfermagem em Urgência e Emergência",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-internet-das-coisas-tecnologo",
+  "titulo_sugerido": "Internet das Coisas: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Internet das Coisas",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-gestao-da-tecnologia-da-informacao",
+  "titulo_sugerido": "Pós em Gestão da Tecnologia da Informação: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão da Tecnologia da Informação",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-pedagogia-licenciatura",
+  "titulo_sugerido": "Pedagogia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Pedagogia",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-medico-e-hospitalar",
+  "titulo_sugerido": "Pós em Direito Médico e Hospitalar: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Médico e Hospitalar",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-gestao-publica-tecnologo",
+  "titulo_sugerido": "Gestão Pública: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Gestão Pública",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-financeira",
+  "titulo_sugerido": "Pós em Educação Financeira: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Financeira",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-jogos-digitais-tecnologo",
+  "titulo_sugerido": "Jogos Digitais: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Jogos Digitais",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-gestao-de-cooperativas",
+  "titulo_sugerido": "Pós em Gestão de Cooperativas: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão de Cooperativas",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-pedagogia-para-licenciados-licenciatura",
+  "titulo_sugerido": "Pedagogia para Licenciados: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Pedagogia para Licenciados",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-enfermagem-ginecologica",
+  "titulo_sugerido": "Pós em Enfermagem Ginecológica: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Enfermagem Ginecológica",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-marketing-tecnologo",
+  "titulo_sugerido": "Marketing: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Marketing",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-gestao-de-computacao-em-nuvem-ciberseguranca-e-redes",
+  "titulo_sugerido": "Pós em Gestão de Computação em Nuvem, Cibersegurança e Redes: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão de Computação em Nuvem, Cibersegurança e Redes",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-redes-de-computadores-tecnologo",
+  "titulo_sugerido": "Redes de Computadores: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Redes de Computadores",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-militar",
+  "titulo_sugerido": "Pós em Direito Militar: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Militar",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-psicopedagogia-bacharelado",
+  "titulo_sugerido": "Psicopedagogia: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Psicopedagogia",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-fisica-escolar",
+  "titulo_sugerido": "Pós em Educação Física Escolar: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Física Escolar",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-marketing-digital-tecnologo",
+  "titulo_sugerido": "Marketing Digital: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Marketing Digital",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-gestao-de-custos-e-formacao-de-precos",
+  "titulo_sugerido": "Pós em Gestão de Custos e Formação de Preços: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão de Custos e Formação de Preços",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-seguranca-da-informacao-tecnologo",
+  "titulo_sugerido": "Segurança da Informação: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Segurança da Informação",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-estudos-em-ortopedia-e-traumatologia",
+  "titulo_sugerido": "Pós em Estudos em Ortopedia e Traumatologia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Estudos em Ortopedia e Traumatologia",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-quimica-licenciatura",
+  "titulo_sugerido": "Química: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Educação e licenciaturas",
+  "curso": "Química",
+  "grau": "Licenciatura",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-gestao-de-novas-tecnologias-transformacao-digital-e-agilidade",
+  "titulo_sugerido": "Pós em Gestão de Novas Tecnologias, Transformação Digital e Agilidade: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão de Novas Tecnologias, Transformação Digital e Agilidade",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-processos-gerenciais-tecnologo",
+  "titulo_sugerido": "Processos Gerenciais: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Processos Gerenciais",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-penal",
+  "titulo_sugerido": "Pós em Direito Penal: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Penal",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-sistemas-de-informacao-bacharelado",
+  "titulo_sugerido": "Sistemas de Informação: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Sistemas de Informação",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-educacao-inclusiva",
+  "titulo_sugerido": "Pós em Educação Inclusiva: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Inclusiva",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-relacoes-internacionais-bacharelado",
+  "titulo_sugerido": "Relações Internacionais: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Relações Internacionais",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-gestao-de-investimentos",
+  "titulo_sugerido": "Pós em Gestão de Investimentos: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão de Investimentos",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-sistemas-para-internet-tecnologo",
+  "titulo_sugerido": "Sistemas para Internet: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Tecnologia",
+  "curso": "Sistemas para Internet",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-farmacia-clinica",
+  "titulo_sugerido": "Pós em Farmácia Clínica: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Farmácia Clínica",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-secretariado-tecnologo",
+  "titulo_sugerido": "Secretariado: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Secretariado",
+  "grau": "Tecnólogo",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-gestao-de-produtos-e-growth-hacking",
+  "titulo_sugerido": "Pós em Gestão de Produtos e Growth Hacking: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão de Produtos e Growth Hacking",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "grad-servico-social-bacharelado",
+  "titulo_sugerido": "Serviço Social: o que estuda, onde trabalha e como é a graduação EAD",
+  "categoria": "Gestão e negócios",
+  "curso": "Serviço Social",
+  "grau": "Bacharelado",
+  "nivel": "graduacao",
+  "foco": "o que estuda, áreas de atuação, perfil de quem combina com o curso, como funciona no EAD, próximos passos"
+ },
+ {
+  "id": "pos-direito-previdenciario",
+  "titulo_sugerido": "Pós em Direito Previdenciário: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Previdenciário",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-educacao-inclusiva-e-saude-com-enfase-em-tecnologia",
+  "titulo_sugerido": "Pós em Educação Inclusiva e Saúde com Ênfase em Tecnologia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Inclusiva e Saúde com Ênfase em Tecnologia",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-de-negocios-audiovisuais-e-transmidias",
+  "titulo_sugerido": "Pós em Gestão de Negócios Audiovisuais e Transmídias: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão de Negócios Audiovisuais e Transmídias",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-farmacia-homeopatica",
+  "titulo_sugerido": "Pós em Farmácia Homeopática: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Farmácia Homeopática",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-de-tecnologia-da-informacao-e-transformacao-digital",
+  "titulo_sugerido": "Pós em Gestão de Tecnologia da Informação e Transformação Digital: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão de Tecnologia da Informação e Transformação Digital",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-direito-processual-civil",
+  "titulo_sugerido": "Pós em Direito Processual Civil: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Processual Civil",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-educacao-infantil",
+  "titulo_sugerido": "Pós em Educação Infantil: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação Infantil",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-de-projetos-sociais-com-familias",
+  "titulo_sugerido": "Pós em Gestão de Projetos Sociais com Famílias: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão de Projetos Sociais com Famílias",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-farmacia-hospitalar",
+  "titulo_sugerido": "Pós em Farmácia Hospitalar: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Farmácia Hospitalar",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-governanca-de-dados",
+  "titulo_sugerido": "Pós em Governança de Dados: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Governança de Dados",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-direito-publico",
+  "titulo_sugerido": "Pós em Direito Público: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Público",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-educacao-na-saude",
+  "titulo_sugerido": "Pós em Educação na Saúde: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Educação na Saúde",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-do-agronegocio",
+  "titulo_sugerido": "Pós em Gestão do Agronegócio: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão do Agronegócio",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-fisiologia-do-exercicio",
+  "titulo_sugerido": "Pós em Fisiologia do Exercício: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Fisiologia do Exercício",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-governanca-em-tecnologia-da-informacao",
+  "titulo_sugerido": "Pós em Governança em Tecnologia da Informação: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Governança em Tecnologia da Informação",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-direito-tributario",
+  "titulo_sugerido": "Pós em Direito Tributário: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Direito Tributário",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-eja-educacao-de-jovens-e-adultos",
+  "titulo_sugerido": "Pós em EJA - Educação de Jovens e Adultos: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "EJA - Educação de Jovens e Adultos",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-e-inovacao-em-servicos-de-saude",
+  "titulo_sugerido": "Pós em Gestão e Inovação em Serviços de Saúde: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão e Inovação em Serviços de Saúde",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-fisioterapia-dermatofuncional-e-cosmetologia",
+  "titulo_sugerido": "Pós em Fisioterapia Dermatofuncional e Cosmetologia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Fisioterapia Dermatofuncional e Cosmetologia",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-inovacao-em-negocios-e-desenvolvimento-de-iot",
+  "titulo_sugerido": "Pós em Inovação em Negócios e Desenvolvimento de Iot: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Inovação em Negócios e Desenvolvimento de Iot",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-etica-cidadania-e-direitos-humanos",
+  "titulo_sugerido": "Pós em Ética, Cidadania e Direitos Humanos: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Ética, Cidadania e Direitos Humanos",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-ensino-ludico",
+  "titulo_sugerido": "Pós em Ensino Lúdico: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Ensino Lúdico",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-e-liderancas-em-saude",
+  "titulo_sugerido": "Pós em Gestão e Lideranças em Saúde: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão e Lideranças em Saúde",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-fisioterapia-do-trabalho-e-ergonomia",
+  "titulo_sugerido": "Pós em Fisioterapia do Trabalho e Ergonomia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Fisioterapia do Trabalho e Ergonomia",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-inteligencia-aplicada-a-educacao-e-gestao-do-conhecimento",
+  "titulo_sugerido": "Pós em Inteligência Aplicada a Educação e Gestão do Conhecimento: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Inteligência Aplicada a Educação e Gestão do Conhecimento",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-etica-digital-e-direito-aplicado",
+  "titulo_sugerido": "Pós em Ética Digital e Direito Aplicado: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Ética Digital e Direito Aplicado",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gamificacao-na-educacao",
+  "titulo_sugerido": "Pós em Gamificação na Educação: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gamificação na Educação",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-em-saude-com-enfase-em-governanca-e-tecnologias",
+  "titulo_sugerido": "Pós em Gestão em Saúde com Ênfase em Governança e Tecnologias: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão em Saúde com Ênfase em Governança e Tecnologias",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-fisioterapia-em-terapia-intensiva",
+  "titulo_sugerido": "Pós em Fisioterapia em Terapia Intensiva: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Fisioterapia em Terapia Intensiva",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-inteligencia-artificial-e-machine-learning",
+  "titulo_sugerido": "Pós em Inteligência Artificial e Machine Learning: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Inteligência Artificial e Machine Learning",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-governanca-juridica-no-ciberespaco",
+  "titulo_sugerido": "Pós em Governança Jurídica no Ciberespaço: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Governança Jurídica no Ciberespaço",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-da-educacao-a-distancia",
+  "titulo_sugerido": "Pós em Gestão da Educação a Distância: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão da Educação a Distância",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-estrategica-em-tecnologia-e-inovacao",
+  "titulo_sugerido": "Pós em Gestão Estratégica em Tecnologia e Inovação: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão Estratégica em Tecnologia e Inovação",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-de-laboratorio-de-analises-clinicas",
+  "titulo_sugerido": "Pós em Gestão de Laboratório de Análises Clínicas: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão de Laboratório de Análises Clínicas",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-inteligencia-artificial-processamento-em-linguagem-natural-e-blockchain",
+  "titulo_sugerido": "Pós em Inteligência Artificial, Processamento em Linguagem Natural e Blockchain: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Inteligência Artificial, Processamento em Linguagem Natural e Blockchain",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-direito-com-enfase-em-gestao-de-financas-e-ia",
+  "titulo_sugerido": "Pós em MBA em Direito com Ênfase em Gestão de Finanças e IA: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Direito com Ênfase em Gestão de Finanças e IA",
+  "tipo": "MBA",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-do-ensino-superior",
+  "titulo_sugerido": "Pós em Gestão do Ensino Superior: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão do Ensino Superior",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-financeira-e-orcamentaria-em-organizacoes-publicas",
+  "titulo_sugerido": "Pós em Gestão Financeira e Orçamentária em Organizações Públicas: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão Financeira e Orçamentária em Organizações Públicas",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-e-marketing-em-esporte-e-lazer",
+  "titulo_sugerido": "Pós em Gestão e Marketing em Esporte e Lazer: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão e Marketing em Esporte e Lazer",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-inteligencia-para-treinamento-e-desenvolvimento-t-d-corporativo",
+  "titulo_sugerido": "Pós em Inteligência para Treinamento e Desenvolvimento (T&D) Corporativo: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Inteligência para Treinamento e Desenvolvimento (T&D) Corporativo",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-seguranca-publica-e-cidadania",
+  "titulo_sugerido": "Pós em Segurança Pública e Cidadania: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Segurança Pública e Cidadania",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-escolar",
+  "titulo_sugerido": "Pós em Gestão Escolar: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão Escolar",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-jornalismo-de-dados",
+  "titulo_sugerido": "Pós em Jornalismo de Dados: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Jornalismo de Dados",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-em-enfermagem",
+  "titulo_sugerido": "Pós em Gestão em Enfermagem: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão em Enfermagem",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-marketing-digital-e-transformacao-empresarial",
+  "titulo_sugerido": "Pós em Marketing Digital e Transformação Empresarial: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Marketing Digital e Transformação Empresarial",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-seguranca-publica-e-criminologia",
+  "titulo_sugerido": "Pós em Segurança Pública e Criminologia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Segurança Pública e Criminologia",
+  "tipo": "Especialização",
+  "area": "Direito",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-lingua-brasileira-de-sinais-libras",
+  "titulo_sugerido": "Pós em Língua Brasileira de Sinais - Libras: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Língua Brasileira de Sinais - Libras",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-jornalismo-digital",
+  "titulo_sugerido": "Pós em Jornalismo Digital: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Jornalismo Digital",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-farmaceutica",
+  "titulo_sugerido": "Pós em Gestão Farmacêutica: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão Farmacêutica",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-analise-de-dados-com-bi-e-big-data",
+  "titulo_sugerido": "Pós em MBA em Análise de Dados com BI e Big Data: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Análise de Dados com BI e Big Data",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-literatura-infantil",
+  "titulo_sugerido": "Pós em Literatura Infantil: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Literatura Infantil",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-jornalismo-esportivo",
+  "titulo_sugerido": "Pós em Jornalismo Esportivo: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Jornalismo Esportivo",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-gestao-industrial-farmaceutica",
+  "titulo_sugerido": "Pós em Gestão Industrial Farmacêutica: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Gestão Industrial Farmacêutica",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-chief-data-officer-cdo",
+  "titulo_sugerido": "Pós em MBA em Chief Data Officer (CDO): para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Chief Data Officer (CDO)",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologia-do-ensino-de-artes",
+  "titulo_sugerido": "Pós em Metodologia do Ensino de Artes: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologia do Ensino de Artes",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-marketing-digital",
+  "titulo_sugerido": "Pós em Marketing Digital: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Marketing Digital",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-marketing-do-varejo-farmaceutico",
+  "titulo_sugerido": "Pós em Marketing do Varejo Farmacêutico: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Marketing do Varejo Farmacêutico",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-chief-information-officer-cio",
+  "titulo_sugerido": "Pós em MBA em Chief Information Officer (CIO): para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Chief Information Officer (CIO)",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologia-do-ensino-de-astronomia",
+  "titulo_sugerido": "Pós em Metodologia do Ensino de Astronomia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologia do Ensino de Astronomia",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-marketing-digital-em-saude",
+  "titulo_sugerido": "Pós em Marketing Digital em Saúde: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Marketing Digital em Saúde",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-marketing-e-gestao-de-negocios-para-opticas-e-consultorios-optometricos",
+  "titulo_sugerido": "Pós em Marketing e Gestão de Negócios para Ópticas e Consultórios Optométricos: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Marketing e Gestão de Negócios para Ópticas e Consultórios Optométricos",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-ciencia-de-dados-para-tomada-de-decisoes",
+  "titulo_sugerido": "Pós em MBA em Ciência de Dados para Tomada de Decisões: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Ciência de Dados para Tomada de Decisões",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologia-do-ensino-de-biologia",
+  "titulo_sugerido": "Pós em Metodologia do Ensino de Biologia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologia do Ensino de Biologia",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-marketing-e-gestao-de-clientes",
+  "titulo_sugerido": "Pós em Marketing e Gestão de Clientes: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Marketing e Gestão de Clientes",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gestao-em-saude",
+  "titulo_sugerido": "Pós em MBA em Gestão em Saúde: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gestão em Saúde",
+  "tipo": "MBA",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-data-protection-officer-dpo",
+  "titulo_sugerido": "Pós em MBA em Data Protection Officer (DPO): para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Data Protection Officer (DPO)",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologia-do-ensino-de-educacao-fisica",
+  "titulo_sugerido": "Pós em Metodologia do Ensino de Educação Física: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologia do Ensino de Educação Física",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-marketing-e-inovacao-para-pequenas-e-medias-empresas",
+  "titulo_sugerido": "Pós em Marketing e Inovação para Pequenas e Medias Empresas: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Marketing e Inovação para Pequenas e Medias Empresas",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-executivo-em-gestao-de-farmacias-e-drogarias",
+  "titulo_sugerido": "Pós em MBA Executivo em Gestão de Farmácias e Drogarias: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA Executivo em Gestão de Farmácias e Drogarias",
+  "tipo": "MBA",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-empreendedorismo-e-negocios-digitais",
+  "titulo_sugerido": "Pós em MBA em Empreendedorismo e Negócios Digitais: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Empreendedorismo e Negócios Digitais",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologia-do-ensino-de-filosofia",
+  "titulo_sugerido": "Pós em Metodologia do Ensino de Filosofia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologia do Ensino de Filosofia",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-marketing-e-varejo",
+  "titulo_sugerido": "Pós em Marketing e Varejo: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Marketing e Varejo",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-naturopatia",
+  "titulo_sugerido": "Pós em Naturopatia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Naturopatia",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-estrategias-de-negocios-com-big-data",
+  "titulo_sugerido": "Pós em MBA em Estratégias de Negócios com Big Data: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Estratégias de Negócios com Big Data",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologia-do-ensino-de-fisica",
+  "titulo_sugerido": "Pós em Metodologia do Ensino de Física: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologia do Ensino de Física",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-matematica-financeira-e-estatistica",
+  "titulo_sugerido": "Pós em Matemática Financeira e Estatística: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Matemática Financeira e Estatística",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-neuropsicologia",
+  "titulo_sugerido": "Pós em Neuropsicologia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Neuropsicologia",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gestao-avancada-de-projetos-e-agilidade",
+  "titulo_sugerido": "Pós em MBA em Gestão Avançada de Projetos e Agilidade: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gestão Avançada de Projetos e Agilidade",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologia-do-ensino-de-geografia",
+  "titulo_sugerido": "Pós em Metodologia do Ensino de Geografia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologia do Ensino de Geografia",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-auditoria-e-financas",
+  "titulo_sugerido": "Pós em MBA em Auditoria e Finanças: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Auditoria e Finanças",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-nutricao-aplicada-a-estetica",
+  "titulo_sugerido": "Pós em Nutrição Aplicada a Estética: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Nutrição Aplicada a Estética",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gestao-da-inovacao-e-transformacao-digital",
+  "titulo_sugerido": "Pós em MBA em Gestão da Inovação e Transformação Digital: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gestão da Inovação e Transformação Digital",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologia-do-ensino-de-historia",
+  "titulo_sugerido": "Pós em Metodologia do Ensino de História: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologia do Ensino de História",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-comercio-exterior",
+  "titulo_sugerido": "Pós em MBA em Comércio Exterior: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Comércio Exterior",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-nutricao-esportiva",
+  "titulo_sugerido": "Pós em Nutrição Esportiva: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Nutrição Esportiva",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-inteligencia-artificial-e-analytics",
+  "titulo_sugerido": "Pós em MBA em Inteligência Artificial e Analytics: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Inteligência Artificial e Analytics",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologia-do-ensino-de-lingua-inglesa",
+  "titulo_sugerido": "Pós em Metodologia do Ensino de Língua Inglesa: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologia do Ensino de Língua Inglesa",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-comunicacao-e-marketing",
+  "titulo_sugerido": "Pós em MBA em Comunicação e Marketing: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Comunicação e Marketing",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-praticas-integrativas-e-complementares-em-saude",
+  "titulo_sugerido": "Pós em Práticas Integrativas e Complementares em Saúde: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Práticas Integrativas e Complementares em Saúde",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-inteligencia-artificial-para-automacao-de-processos",
+  "titulo_sugerido": "Pós em MBA em Inteligência Artificial para Automação de Processos: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Inteligência Artificial para Automação de Processos",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologia-do-ensino-de-lingua-portuguesa",
+  "titulo_sugerido": "Pós em Metodologia do Ensino de Língua Portuguesa: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologia do Ensino de Língua Portuguesa",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-controladoria-e-financas",
+  "titulo_sugerido": "Pós em MBA em Controladoria e Finanças: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Controladoria e Finanças",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-protese-ocular",
+  "titulo_sugerido": "Pós em Prótese Ocular: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Prótese Ocular",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-inteligencia-digital-e-de-mercado",
+  "titulo_sugerido": "Pós em MBA em Inteligência Digital e de Mercado: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Inteligência Digital e de Mercado",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologia-do-ensino-de-matematica",
+  "titulo_sugerido": "Pós em Metodologia do Ensino de Matemática: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologia do Ensino de Matemática",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-educacao-corporativa-desenvolvimento-e-gestao-da-aprendizagem",
+  "titulo_sugerido": "Pós em MBA em Educação Corporativa, Desenvolvimento e Gestão da Aprendizagem: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Educação Corporativa, Desenvolvimento e Gestão da Aprendizagem",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-psicanalise",
+  "titulo_sugerido": "Pós em Psicanálise: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Psicanálise",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-inteligencia-e-gestao-agil-de-projetos",
+  "titulo_sugerido": "Pós em MBA em Inteligência e Gestão Ágil de Projetos: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Inteligência e Gestão Ágil de Projetos",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologia-do-ensino-de-quimica",
+  "titulo_sugerido": "Pós em Metodologia do Ensino de Química: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologia do Ensino de Química",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-empreendedorismo-e-inovacao",
+  "titulo_sugerido": "Pós em MBA em Empreendedorismo e Inovação: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Empreendedorismo e Inovação",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-psicologia-hospitalar",
+  "titulo_sugerido": "Pós em Psicologia Hospitalar: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Psicologia Hospitalar",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-marketing-branding-e-growth",
+  "titulo_sugerido": "Pós em MBA em Marketing, Branding e Growth: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Marketing, Branding e Growth",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologia-do-ensino-de-sociologia",
+  "titulo_sugerido": "Pós em Metodologia do Ensino de Sociologia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologia do Ensino de Sociologia",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-esg-diversidade-e-inclusao",
+  "titulo_sugerido": "Pós em MBA em ESG, Diversidade e Inclusão: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em ESG, Diversidade e Inclusão",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-psicologia-positiva",
+  "titulo_sugerido": "Pós em Psicologia Positiva: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Psicologia Positiva",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-projetos-de-redes-e-computacao-em-nuvem",
+  "titulo_sugerido": "Pós em MBA em Projetos de Redes e Computação em Nuvem: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Projetos de Redes e Computação em Nuvem",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologia-do-ensino-religioso",
+  "titulo_sugerido": "Pós em Metodologia do Ensino Religioso: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologia do Ensino Religioso",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-esg-e-gestao-de-praticas-empresariais-sustentaveis",
+  "titulo_sugerido": "Pós em MBA em ESG e Gestão de Práticas Empresariais Sustentáveis: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em ESG e Gestão de Práticas Empresariais Sustentáveis",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-saude-coletiva-na-gestao-de-servicos",
+  "titulo_sugerido": "Pós em Saúde Coletiva na Gestão de Serviços: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Saúde Coletiva na Gestão de Serviços",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-seguranca-da-informacao",
+  "titulo_sugerido": "Pós em MBA em Segurança da Informação: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Segurança da Informação",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-metodologias-ativas-e-praticas-educacionais",
+  "titulo_sugerido": "Pós em Metodologias Ativas e Práticas Educacionais: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Metodologias Ativas e Práticas Educacionais",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-financas-corporativas",
+  "titulo_sugerido": "Pós em MBA em Finanças Corporativas: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Finanças Corporativas",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-saude-publica",
+  "titulo_sugerido": "Pós em Saúde Pública: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Saúde Pública",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-tecnologia-da-informacao",
+  "titulo_sugerido": "Pós em MBA em Tecnologia da Informação: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Tecnologia da Informação",
+  "tipo": "MBA",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-motricidade-e-desenvolvimento-motor-na-educacao-infantil",
+  "titulo_sugerido": "Pós em Motricidade e Desenvolvimento Motor na Educação Infantil: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Motricidade e Desenvolvimento Motor na Educação Infantil",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gerenciamento-de-projetos",
+  "titulo_sugerido": "Pós em MBA em Gerenciamento de Projetos: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gerenciamento de Projetos",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-saude-publica-com-enfase-em-saude-da-familia",
+  "titulo_sugerido": "Pós em Saúde Pública com Ênfase em Saúde da Família: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Saúde Pública com Ênfase em Saúde da Família",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-pericia-forense-computacional",
+  "titulo_sugerido": "Pós em Perícia Forense Computacional: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Perícia Forense Computacional",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-neurociencias-aplicada-a-educacao",
+  "titulo_sugerido": "Pós em Neurociências Aplicada a Educação: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Neurociências Aplicada a Educação",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gestao-comercial-de-prod-e-serv-de-inst-financeiras",
+  "titulo_sugerido": "Pós em MBA em Gestão Comercial de Prod e Serv. de Inst. Financeiras: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gestão Comercial de Prod e Serv. de Inst. Financeiras",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-servico-social-e-assistencia-social-na-saude",
+  "titulo_sugerido": "Pós em Serviço Social e Assistência Social na Saúde: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Serviço Social e Assistência Social na Saúde",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-projeto-e-desenvolvimento-de-jogos-digitais",
+  "titulo_sugerido": "Pós em Projeto e Desenvolvimento de Jogos Digitais: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Projeto e Desenvolvimento de Jogos Digitais",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-neuropsicopedagogia",
+  "titulo_sugerido": "Pós em Neuropsicopedagogia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Neuropsicopedagogia",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gestao-comercial-e-vendas",
+  "titulo_sugerido": "Pós em MBA em Gestão Comercial e Vendas: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gestão Comercial e Vendas",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-servicos-de-saude-com-enfase-em-direito",
+  "titulo_sugerido": "Pós em Serviços de Saúde com Ênfase em Direito: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Serviços de Saúde com Ênfase em Direito",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-seguranca-da-informacao",
+  "titulo_sugerido": "Pós em Segurança da Informação: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Segurança da Informação",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-pedagogia-empresarial-e-educacao-corporativa",
+  "titulo_sugerido": "Pós em Pedagogia Empresarial e Educação Corporativa: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Pedagogia Empresarial e Educação Corporativa",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gestao-da-inovacao-em-multicanais-de-vendas",
+  "titulo_sugerido": "Pós em MBA em Gestão da Inovação em Multicanais de Vendas: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gestão da Inovação em Multicanais de Vendas",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-terapia-cognitivo-comportamental",
+  "titulo_sugerido": "Pós em Terapia Cognitivo-Comportamental: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Terapia Cognitivo-Comportamental",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-tecnologias-e-desenvolvimento-web-e-mobile",
+  "titulo_sugerido": "Pós em Tecnologias e Desenvolvimento Web e Mobile: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Tecnologias e Desenvolvimento Web e Mobile",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-psicologia-educacional",
+  "titulo_sugerido": "Pós em Psicologia Educacional: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Psicologia Educacional",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gestao-da-qualidade",
+  "titulo_sugerido": "Pós em MBA em Gestão da Qualidade: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gestão da Qualidade",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-treinamento-funcional-para-a-saude-e-condicionamento",
+  "titulo_sugerido": "Pós em Treinamento Funcional para a Saúde e Condicionamento: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Treinamento Funcional para a Saúde e Condicionamento",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-tecnologias-educacionais-para-ensino-digital",
+  "titulo_sugerido": "Pós em Tecnologias Educacionais para Ensino Digital: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Tecnologias Educacionais para Ensino Digital",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-psicomotricidade",
+  "titulo_sugerido": "Pós em Psicomotricidade: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Psicomotricidade",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gestao-de-processos",
+  "titulo_sugerido": "Pós em MBA em Gestão de Processos: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gestão de Processos",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-vigilancia-sanitaria-e-qualidade-de-alimentos",
+  "titulo_sugerido": "Pós em Vigilância Sanitária e Qualidade de Alimentos: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Vigilância Sanitária e Qualidade de Alimentos",
+  "tipo": "Especialização",
+  "area": "Saúde e bem-estar",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-tecnologias-emergentes-na-educacao",
+  "titulo_sugerido": "Pós em Tecnologias Emergentes na Educação: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Tecnologias Emergentes na Educação",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-psicomotricidade-na-educacao-infantil",
+  "titulo_sugerido": "Pós em Psicomotricidade na Educação Infantil: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Psicomotricidade na Educação Infantil",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gestao-empresarial",
+  "titulo_sugerido": "Pós em MBA em Gestão Empresarial: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gestão Empresarial",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-telecomunicacoes-com-enfase-em-redes-sistemas-de-informacao-internet-das-coisas",
+  "titulo_sugerido": "Pós em Telecomunicações com Ênfase em Redes - Sistemas de Informação - Internet das Coisas: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Telecomunicações com Ênfase em Redes - Sistemas de Informação - Internet das Coisas",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-psicopedagogia",
+  "titulo_sugerido": "Pós em Psicopedagogia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Psicopedagogia",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gestao-estrategica-de-compras",
+  "titulo_sugerido": "Pós em MBA em Gestão Estratégica de Compras: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gestão Estratégica de Compras",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-testes-de-software",
+  "titulo_sugerido": "Pós em Testes de Software: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Testes de Software",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-psicopedagogia-com-enfase-em-educacao-especial",
+  "titulo_sugerido": "Pós em Psicopedagogia com Ênfase em Educação Especial: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Psicopedagogia com Ênfase em Educação Especial",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gestao-estrategica-de-pessoas",
+  "titulo_sugerido": "Pós em MBA em Gestão Estratégica de Pessoas: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gestão Estratégica de Pessoas",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-transformacao-digital-para-negocios",
+  "titulo_sugerido": "Pós em Transformação Digital para Negócios: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Transformação Digital para Negócios",
+  "tipo": "Especialização",
+  "area": "Tecnologia",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-secretariado-escolar",
+  "titulo_sugerido": "Pós em Secretariado Escolar: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Secretariado Escolar",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gestao-estrategica-de-pessoas-com-people-analytics",
+  "titulo_sugerido": "Pós em MBA em Gestão Estratégica de Pessoas com People Analytics: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gestão Estratégica de Pessoas com People Analytics",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-supervisao-e-orientacao-educacional",
+  "titulo_sugerido": "Pós em Supervisão e Orientação Educacional: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Supervisão e Orientação Educacional",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gestao-financeira",
+  "titulo_sugerido": "Pós em MBA em Gestão Financeira: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gestão Financeira",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-tecnologias-digitais-e-inovacao-na-educacao",
+  "titulo_sugerido": "Pós em Tecnologias Digitais e Inovação na Educação: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Tecnologias Digitais e Inovação na Educação",
+  "tipo": "Especialização",
+  "area": "Educação",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-gestao-publica",
+  "titulo_sugerido": "Pós em MBA em Gestão Pública: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Gestão Pública",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-inteligencia-financeira",
+  "titulo_sugerido": "Pós em MBA em Inteligência Financeira: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Inteligência Financeira",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-lideranca-e-coaching",
+  "titulo_sugerido": "Pós em MBA em Liderança e Coaching: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Liderança e Coaching",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-negocios-digitais",
+  "titulo_sugerido": "Pós em MBA em Negócios Digitais: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Negócios Digitais",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-relacoes-internacionais",
+  "titulo_sugerido": "Pós em MBA em Relações Internacionais: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Relações Internacionais",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-supply-chain-e-logistica-integrada",
+  "titulo_sugerido": "Pós em MBA em Supply Chain e Logística Integrada: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Supply Chain e Logística Integrada",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-em-sustentabilidade-empresarial-e-governanca-corporativa",
+  "titulo_sugerido": "Pós em MBA em Sustentabilidade Empresarial e Governança Corporativa: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA em Sustentabilidade Empresarial e Governança Corporativa",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-mba-executivo",
+  "titulo_sugerido": "Pós em MBA Executivo: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "MBA Executivo",
+  "tipo": "MBA",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-pericia-contabil",
+  "titulo_sugerido": "Pós em Perícia Contábil: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Perícia Contábil",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-politicas-e-gestao-de-seguranca-publica",
+  "titulo_sugerido": "Pós em Políticas e Gestão de Segurança Pública: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Políticas e Gestão de Segurança Pública",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-praticas-de-metodologias-ageis",
+  "titulo_sugerido": "Pós em Práticas de Metodologias Ágeis: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Práticas de Metodologias Ágeis",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-producao-e-criacao-audiovisual-e-transmidia",
+  "titulo_sugerido": "Pós em Produção e Criação Audiovisual e Transmídia: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Produção e Criação Audiovisual e Transmídia",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-psicologia-organizacional",
+  "titulo_sugerido": "Pós em Psicologia Organizacional: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Psicologia Organizacional",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-recursos-humanos-rotinas-e-calculos-trabalhistas",
+  "titulo_sugerido": "Pós em Recursos Humanos - Rotinas e Cálculos Trabalhistas: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Recursos Humanos - Rotinas e Cálculos Trabalhistas",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ },
+ {
+  "id": "pos-secretariado-executivo",
+  "titulo_sugerido": "Pós em Secretariado Executivo: para quem é e o que muda na carreira",
+  "categoria": "Pós-graduação e MBA",
+  "curso": "Secretariado Executivo",
+  "tipo": "Especialização",
+  "area": "Gestão e negócios",
+  "nivel": "pos",
+  "foco": "para quem é, o que aprofunda, como pode apoiar a carreira, pré-requisitos a confirmar"
+ }
+]

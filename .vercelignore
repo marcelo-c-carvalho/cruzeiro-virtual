@@ -1,0 +1,4 @@
+fonte/
+tests/
+*.md
+!content/blog/*.md

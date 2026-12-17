@@ -330,7 +330,6 @@ def pagina(caminho, titulo, descricao, corpo, ativo="", tipo="website", indexar=
   <div class="topo-linha">
     <a class="marca" href="/" aria-label="Página inicial">
       <img src="/img/logo-cruzeiro-virtual-branco.png" alt="Cruzeiro do Sul Virtual" width="510" height="135">
-      <span class="marca-polo">Polo<br>parceiro</span>
     </a>
     <nav id="menu" class="menu" aria-label="Principal">{itens}<a class="menu-whats" {whats(texto_whats, 'menu')}>WhatsApp {e(CFG['whatsapp_exibicao'])}</a></nav>
     <a class="btn btn-ceu topo-cta" href="{alvo}" data-consulta="topo">Consultar valores</a>
@@ -666,14 +665,15 @@ def home(posts):
   <canvas class="ceu" data-ceu aria-hidden="true"></canvas>
   <div class="abertura-foto" aria-hidden="true">
     <picture>
-      <source type="image/avif" srcset="/img/estudante-480.avif 480w, /img/estudante-734.avif 734w" sizes="(max-width: 760px) 100vw, 48vw">
-      <source type="image/webp" srcset="/img/estudante-480.webp 480w, /img/estudante-734.webp 734w" sizes="(max-width: 760px) 100vw, 48vw">
-      <img src="/img/estudante-734.jpg" alt="" width="734" height="1100" fetchpriority="high" decoding="async">
+      <source type="image/avif" srcset="/img/estudante-noite-480.avif 480w, /img/estudante-noite-734.avif 734w, /img/estudante-noite-1080.avif 1080w" sizes="(max-width: 760px) 100vw, 48vw">
+      <source type="image/webp" srcset="/img/estudante-noite-480.webp 480w, /img/estudante-noite-734.webp 734w, /img/estudante-noite-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 48vw">
+      <img src="/img/estudante-noite-734.jpg" alt="" width="734" height="918" fetchpriority="high" decoding="async">
     </picture>
   </div>
-  <svg class="abertura-estrela" viewBox="0 0 600 600" aria-hidden="true">
-    <ellipse class="traco orbita-1" cx="300" cy="318" rx="286" ry="86" transform="rotate(-18 300 318)"/>
-    <polygon class="traco estrela-1" points="{pontos_estrela(300, 318, 230, 92)}"/>
+  <svg class="abertura-estrela" viewBox="0 0 447 447" aria-hidden="true">
+    <defs><linearGradient id="arco-marca" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="400" y2="0"><stop offset="0" stop-color="#5cc6b8"/><stop offset=".55" stop-color="#2f7fd0"/><stop offset="1" stop-color="#3442b3"/></linearGradient></defs>
+    <image class="estrela-marca" href="/img/estrela-marca.webp" x="0" y="0" width="447" height="447"/>
+    <g transform="rotate(9 214 250)"><ellipse class="arco-marca" cx="214" cy="250" rx="158" ry="30" pathLength="100" stroke="url(#arco-marca)"/></g>
   </svg>
   <div class="wrap abertura-grade">
     <div class="abertura-texto">
@@ -717,7 +717,7 @@ def home(posts):
       <h2 id="proximo-titulo">Qual é o seu próximo passo?</h2>
       <p>Cada momento tem um caminho de entrada diferente. Escolha o seu e veja o que vale para você.</p>
       <figure class="proximo-foto">
-        <picture><source type="image/avif" srcset="/img/estudante-480.avif"><source type="image/webp" srcset="/img/estudante-480.webp"><img src="/img/estudante-480.jpg" alt="Estudante sorrindo com o notebook nas mãos" width="480" height="720" loading="lazy" decoding="async"></picture>
+        <picture><source type="image/avif" srcset="/img/estudante-noite-480.avif"><source type="image/webp" srcset="/img/estudante-noite-480.webp"><img src="/img/estudante-noite-480.jpg" alt="Estudante assistindo a uma aula no notebook, à noite, em casa" width="480" height="600" loading="lazy" decoding="async"></picture>
       </figure>
     </div>
     {jornadas_html()}
@@ -779,7 +779,7 @@ def home(posts):
   </div>
 </section>
 """
-    head = ('<link rel="preload" as="image" type="image/avif" imagesrcset="/img/estudante-480.avif 480w, /img/estudante-734.avif 734w" '
+    head = ('<link rel="preload" as="image" type="image/avif" imagesrcset="/img/estudante-noite-480.avif 480w, /img/estudante-noite-734.avif 734w, /img/estudante-noite-1080.avif 1080w" '
             'imagesizes="(max-width: 760px) 100vw, 48vw" fetchpriority="high">')
     return pagina("/", "Faculdade EAD: graduação, pós e MBA | Cruzeiro do Sul Virtual",
                   f"Graduação, pós-graduação e MBA EAD da Cruzeiro do Sul Virtual, com atendimento para todo o Brasil. Matrículas {ANO} abertas: consulte mensalidade e formas de ingresso.",

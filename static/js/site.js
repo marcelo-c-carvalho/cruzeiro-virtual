@@ -32,6 +32,14 @@
   }
   var CV = (window.CV = { evento: evento, norm: norm, msgCurso: msgCurso, whatsUrl: whatsUrl, carregar: carregar, reduzido: reduzido });
 
+  // Estrela animada da abertura: toca só quando visível e quando o movimento não foi reduzido.
+  var videoEstrela = document.querySelector("[data-video-movimento]");
+  if (videoEstrela && !reduzido) {
+    var tocar = function (sim) { if (sim) { var p = videoEstrela.play(); if (p && p.catch) p.catch(function () {}); } else videoEstrela.pause(); };
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { tocar(es[0].isIntersecting); }).observe(videoEstrela);
+    else tocar(true);
+  }
+
   /* ---------- menu ---------- */
   var botaoMenu = $(".menu-botao"), menu = $("#menu");
   function fecharMenu(foco) {

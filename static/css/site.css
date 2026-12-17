@@ -104,13 +104,10 @@ button,input,select,textarea{font:inherit;color:inherit}
 .abertura-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,33,63,.9) 0,rgba(0,33,63,.2) 45%,rgba(0,53,102,.08)),linear-gradient(0deg,rgba(0,40,80,.8),transparent 40%)}
 .abertura-estrela{position:absolute;z-index:-1;right:calc(min(50%,700px) - 250px);top:6%;width:min(30vw,430px);height:auto;pointer-events:none}
 .traco{fill:none;stroke-linejoin:round;stroke-linecap:round}
-.estrela-marca{opacity:0;animation:surge-estrela 1.6s .2s ease-out forwards}
-@keyframes surge-estrela{to{opacity:.13}}
-.arco-marca{fill:none;stroke-width:9;stroke-linecap:round;stroke-dasharray:56 44;stroke-dashoffset:0;opacity:0;animation:surge-arco 1.4s .6s ease-out forwards,gira-arco 9s .6s linear infinite}
-@keyframes surge-arco{to{opacity:.75}}
-@keyframes gira-arco{to{stroke-dashoffset:-100}}
 @keyframes desenha{to{stroke-dashoffset:0}}
 @keyframes gira-traco{from{stroke-dashoffset:0}to{stroke-dashoffset:-2000}}
+.abertura-estrela{mix-blend-mode:screen}
+.estrela-video{display:block;width:100%;height:auto;opacity:.85}
 .abertura-grade{position:relative}
 .abertura-texto{max-width:660px}
 .abertura-texto>*{animation:entra .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--d,0) * 110ms + 120ms)}
@@ -354,6 +351,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .consulta-fundo{position:absolute;z-index:-1;left:-10%;bottom:-30%;width:min(80vw,700px);color:rgba(95,208,247,.16)}
 .consulta-fundo .ic-estrela{width:100%;height:auto}
 .consulta-grade{display:grid;gap:32px;align-items:start}
+@media (min-width:960px){.consulta-lado{padding-top:48px}}
 @media (min-width:960px){.consulta-grade{grid-template-columns:.9fr 1.1fr;gap:72px}}
 .sobretitulo{font-weight:700;color:var(--brilho);margin-bottom:14px}
 .garantias{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:14px}
@@ -538,7 +536,6 @@ button,input,select,textarea{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
-  .estrela-marca{opacity:.13;animation:none}.arco-marca{opacity:.75;animation:none}
   .js .revela{opacity:1;transform:none}
   .ceu,.orbita-giro{display:none}
 }

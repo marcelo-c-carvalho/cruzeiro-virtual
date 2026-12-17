@@ -624,31 +624,6 @@ def experiencia_html():
 </section>"""
 
 
-def confianca_html():
-    return f"""
-<section class="confianca" aria-labelledby="confianca-titulo">
-  <div class="wrap confianca-grade">
-    <div>
-      <h2 id="confianca-titulo">Quem está do outro lado da conversa.</h2>
-      <p>A <strong>Cruzeiro do Sul Virtual</strong> é a educação a distância da Universidade Cruzeiro do Sul, do grupo Cruzeiro do Sul Educacional. Os cursos, as aulas, as avaliações e o diploma são da instituição.</p>
-      <p>Este site é o canal de atendimento do <strong>{e(CFG['polo'])}</strong>, polo parceiro mantido pela {e(CFG['responsavel'])}. É a nossa equipe que responde você no WhatsApp, explica as formas de ingresso, faz a inscrição com você e acompanha a matrícula.</p>
-      <ul class="verifique">
-        <li><a href="{CFG['emec']}" target="_blank" rel="noopener">Consulte o credenciamento e a situação dos cursos no e-MEC</a></li>
-        <li><a href="{CFG['site_oficial']}" target="_blank" rel="noopener">Site institucional da Cruzeiro do Sul Virtual</a></li>
-        <li><a href="{CFG['mapa']}" target="_blank" rel="noopener">Endereço do polo: {e(CFG['rua'])}, {e(CFG['cidade'])} ({e(CFG['uf'])})</a></li>
-      </ul>
-    </div>
-    <dl class="numeros" aria-label="Catálogo do polo">
-      <div><dt>cursos de graduação no catálogo</dt><dd data-contador="{len(GRAD)}">{len(GRAD)}</dd></div>
-      <div><dt>especializações de pós-graduação</dt><dd data-contador="{len(POS) - len(MBAS)}">{len(POS) - len(MBAS)}</dd></div>
-      <div><dt>MBAs</dt><dd data-contador="{len(MBAS)}">{len(MBAS)}</dd></div>
-      <div><dt>áreas do conhecimento</dt><dd data-contador="{len(AREAS)}">{len(AREAS)}</dd></div>
-      <p class="nota">Contagem do catálogo do polo em {MESES[HOJE.month - 1]} de {HOJE.year}.</p>
-    </dl>
-  </div>
-</section>"""
-
-
 # ---------------------------------------------------------------- páginas
 def home(posts):
     perguntas, ld_faq = faq([FAQ[k] for k in ("valor", "diploma", "presencial", "cidade", "tempo", "inicio", "documentos", "pagamento")])
@@ -670,11 +645,9 @@ def home(posts):
       <img src="/img/estudante-noite-734.jpg" alt="" width="734" height="918" fetchpriority="high" decoding="async">
     </picture>
   </div>
-  <svg class="abertura-estrela" viewBox="0 0 447 447" aria-hidden="true">
-    <defs><linearGradient id="arco-marca" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="400" y2="0"><stop offset="0" stop-color="#5cc6b8"/><stop offset=".55" stop-color="#2f7fd0"/><stop offset="1" stop-color="#3442b3"/></linearGradient></defs>
-    <image class="estrela-marca" href="/img/estrela-marca.webp" x="0" y="0" width="447" height="447"/>
-    <g transform="rotate(9 214 250)"><ellipse class="arco-marca" cx="214" cy="250" rx="158" ry="30" pathLength="100" stroke="url(#arco-marca)"/></g>
-  </svg>
+  <div class="abertura-estrela" aria-hidden="true">
+    <video class="estrela-video" data-video-movimento src="/img/estrela-marca.mp4" poster="/img/estrela-marca-poster.jpg" width="840" height="668" muted loop playsinline preload="auto"></video>
+  </div>
   <div class="wrap abertura-grade">
     <div class="abertura-texto">
       <p class="selo"><span class="selo-ponto" aria-hidden="true"></span>{e(CAMP['selo'])}</p>
@@ -761,7 +734,6 @@ def home(posts):
   </div>
 </section>
 
-{confianca_html()}
 
 {secao_form()}
 

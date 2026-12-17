@@ -9,7 +9,7 @@ Destinos (cada um opcional, configurado por variável de ambiente na Vercel):
   2. Planilha de atendimento — Web App do Google Apps Script já usado pelas LPs.
      PLANILHA_WEBHOOK            URL /exec do Apps Script
 
-O formulário tem duas etapas: "inicial" (nome, WhatsApp, curso) e "complemento" (e-mail, cidade, momento).
+O formulário tem duas etapas: "inicial" (nome, WhatsApp, e-mail, curso) e "complemento" (cidade, momento), que não reenvia ao Builderall.
 Sem e-mail, o cadastro vai só para a planilha; o Builderall recebe o contato quando o e-mail chega.
 O cadastro é confirmado ao visitante quando pelo menos um destino confirma o recebimento.
 Nenhum dado pessoal é gravado em log.
@@ -154,7 +154,8 @@ def processar(dados, env=os.environ, post=_post):
     lead, erros = validar(dados)
     if erros:
         return 422, {"ok": False, "erro": "validacao", "campos": erros}
-    destinos = {"builderall": enviar_builderall(lead, env, post), "planilha": enviar_planilha(lead, env, post)}
+    builderall = "ja_enviado" if lead.get("etapa") == "complemento" else enviar_builderall(lead, env, post)
+    destinos = {"builderall": builderall, "planilha": enviar_planilha(lead, env, post)}
     ok = "ok" in destinos.values()
     print(json.dumps({"lead": "recebido" if ok else "falhou", "nivel": lead["nivel"], "etapa": lead["etapa"], "destinos": destinos}))
     return (200 if ok else 502), {"ok": ok, "destinos": destinos}

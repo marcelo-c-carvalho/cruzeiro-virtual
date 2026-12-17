@@ -77,11 +77,12 @@ class TestLead(unittest.TestCase):
         self.assertEqual(corpo["destinos"], {"builderall": "sem_email", "planilha": "ok"})
         self.assertEqual(len(g.chamadas), 1)
 
-    def test_complemento_marca_origem_e_vai_ao_builderall(self):
+    def test_complemento_marca_origem_sem_reenviar_ao_builderall(self):
         g = Gravador({"mailingboss": (200, '{"status":"success"}'), "planilha": (200, '{"status":"ok"}')})
         status, corpo = lead.processar(dict(BOM, etapa="complemento", entrada="/blog/x/", intencao="mba", pagina="/"), ENV, g)
-        self.assertEqual(corpo["destinos"]["builderall"], "ok")
-        planilha = json.loads(g.chamadas[1][1])
+        self.assertEqual(corpo["destinos"]["builderall"], "ja_enviado")
+        self.assertEqual(len(g.chamadas), 1)
+        planilha = json.loads(g.chamadas[0][1])
         self.assertEqual(planilha["etapa"], "complemento")
         self.assertIn("complemento", planilha["origem"])
         self.assertIn("intenção=mba", planilha["origem"])
@@ -162,10 +163,10 @@ class TestBuild(unittest.TestCase):
         home = (RAIZ / "site/index.html").read_text()
         self.assertIn('id="form-lead"', home)
         etapa1 = home.split('data-etapa="1"')[1].split('data-etapa="2"')[0]
-        for campo in ("nome", "whatsapp", "curso", "aceite", "indeciso"):
+        for campo in ("nome", "whatsapp", "email", "curso", "aceite", "indeciso"):
             self.assertIn(f'name="{campo}"', etapa1)
-        self.assertNotIn('name="email"', etapa1)
-        self.assertIn('name="email"', home.split('data-etapa="2"')[1])
+        self.assertIn('name="email"', etapa1)
+        self.assertNotIn('name="email"', home.split('data-etapa="2"')[1])
         self.assertIn("Quero consultar minha mensalidade", home)
 
     def test_curso_pre_selecionado_e_indexacao(self):

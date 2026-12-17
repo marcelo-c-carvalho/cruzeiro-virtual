@@ -388,6 +388,7 @@ def formulario(curso="", nivel="", intencao="", titulo="Quanto custa o seu próx
     <div data-etapa="1">
       <div class="campo"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" autocomplete="name" required maxlength="100"><span class="erro-campo" data-erro="nome"></span></div>
       <div class="campo"><label for="f-whats">WhatsApp com DDD</label><input id="f-whats" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" placeholder="(11) 99999-9999"><span class="erro-campo" data-erro="whatsapp"></span></div>
+      <div class="campo"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="120" placeholder="voce@email.com"><span class="erro-campo" data-erro="email"></span></div>
       <div class="campo campo-curso"><label for="f-curso">Curso de interesse</label>
         <input id="f-curso" name="curso" value="{e(curso)}" maxlength="160" autocomplete="off" placeholder="Digite e escolha na lista" data-sugestoes="preencher" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="f-curso-lista">
         <ul class="sugestoes" id="f-curso-lista" role="listbox" hidden></ul>
@@ -405,7 +406,6 @@ def formulario(curso="", nivel="", intencao="", titulo="Quanto custa o seu próx
       <p class="confirmado" tabindex="-1"><strong>Pedido recebido.</strong> A equipe vai chamar você no WhatsApp com os valores do curso escolhido.</p>
       <a class="btn btn-whats btn-largo" href="#" target="_blank" rel="noopener" data-local="pos-envio" data-whats-pos>{SVG_WHATS}Continuar no WhatsApp agora</a>
       <fieldset class="complemento"><legend>Quer adiantar o atendimento? <span>Opcional</span></legend>
-        <div class="campo"><label for="f-email">E-mail para receber as informações</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="120"><span class="erro-campo" data-erro="email"></span></div>
         <div class="campo"><label for="f-cidade">Cidade e estado</label><input id="f-cidade" name="cidade" autocomplete="address-level2" maxlength="80" placeholder="Ex.: Campinas, SP"></div>
         <div class="campo"><label for="f-momento">Seu momento</label><select id="f-momento" name="momento"><option value="">Prefiro contar na conversa</option><option>Primeira graduação</option><option>Segunda graduação (já tenho diploma)</option><option>Transferência de outra faculdade</option><option>Pós-graduação ou MBA</option><option>Voltar a estudar depois de um tempo</option></select></div>
         <button class="btn btn-linha btn-largo" type="button" data-enviar-complemento>Enviar informações</button>
@@ -1037,7 +1037,7 @@ def privacidade():
 <h2>O que coletamos</h2>
 <p>Quando você pede uma consulta, recebemos nome, WhatsApp e curso de interesse. Se você quiser, também e-mail, cidade e o seu momento acadêmico. Registramos ainda a página em que você entrou no site, a página do pedido e os parâmetros de campanha do link que você usou.</p>
 <h2>Para que usamos</h2>
-<ul><li>Responder ao seu pedido de informações pelo WhatsApp e, se você informar o e-mail, por e-mail.</li><li>Enviar conteúdos e condições sobre cursos de graduação e pós-graduação, em uma sequência de e-mails que você pode cancelar a qualquer momento pelo link no rodapé de cada mensagem.</li><li>Entender quais campanhas trazem interessados.</li></ul>
+<ul><li>Responder ao seu pedido de informações pelo WhatsApp e por e-mail.</li><li>Enviar conteúdos e condições sobre cursos de graduação e pós-graduação, em uma sequência de e-mails que você pode cancelar a qualquer momento pelo link no rodapé de cada mensagem.</li><li>Entender quais campanhas trazem interessados.</li></ul>
 <h2>Onde os dados ficam</h2>
 <p>Os pedidos são registrados na planilha de atendimento da equipe e, quando há e-mail, na nossa ferramenta de e-mail marketing (Builderall). O atendimento pelo WhatsApp usa a plataforma de atendimento do polo.</p>
 <h2>Cookies e medição</h2>

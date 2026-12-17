@@ -291,7 +291,7 @@
   function dados() {
     var fd = new FormData(form);
     return {
-      nome: String(fd.get("nome") || "").trim(), whatsapp: String(fd.get("whatsapp") || ""),
+      nome: String(fd.get("nome") || "").trim(), whatsapp: String(fd.get("whatsapp") || ""), email: String(fd.get("email") || "").trim().toLowerCase(),
       curso: indeciso.checked ? "" : String(campoCurso.value || "").trim(), indeciso: indeciso.checked,
       nivel: String(fd.get("nivel") || ""), aceite: fd.get("aceite") === "sim", site: String(fd.get("site") || ""),
       pagina: location.pathname, entrada: entrada, intencao: form.getAttribute("data-intencao") || "", utm: utm
@@ -302,6 +302,7 @@
     ok = erro("nome", d.nome.length < 2 ? "Conte como podemos chamar você." : "") && ok;
     var dig = d.whatsapp.replace(/\D/g, "");
     ok = erro("whatsapp", dig.length >= 10 && dig.length <= 13 ? "" : "Informe o WhatsApp com DDD, por exemplo (11) 99999-9999.") && ok;
+    ok = erro("email", /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email) ? "" : "Informe um e-mail válido, por exemplo voce@email.com.") && ok;
     ok = erro("curso", d.curso || d.indeciso ? "" : "Escolha um curso ou marque “Ainda não decidi”.") && ok;
     ok = erro("aceite", d.aceite ? "" : "Para a equipe entrar em contato, precisamos da sua autorização.") && ok;
     return ok;
@@ -346,7 +347,10 @@
       evento("lead_enviado", { nivel: d.nivel, curso: d.curso || "indeciso", intencao: d.intencao, pagina: location.pathname }, "lead");
       var link = $("[data-whats-pos]", form); link.href = whatsUrl(mensagemPos(d));
       etapa1.hidden = true; etapa2.hidden = false;
-      var conf = $(".confirmado", etapa2); conf.focus();
+      var conf = $(".confirmado", etapa2);
+      var painel = form.closest(".form-painel") || form;
+      painel.scrollIntoView({ behavior: reduzido ? "auto" : "smooth", block: "start" });
+      conf.focus({ preventScroll: true });
     }).catch(function () {
       status.className = "status erro";
       status.innerHTML = "";
@@ -360,17 +364,14 @@
   var botaoComp = $("[data-enviar-complemento]", form), statusComp = $("[data-status-complemento]", form);
   botaoComp.addEventListener("click", function () {
     if (!enviado) return;
-    var email = form.querySelector("[name=email]").value.trim();
     var cidade = form.querySelector("[name=cidade]").value.trim();
     var momento = form.querySelector("[name=momento]").value;
     statusComp.className = "status"; statusComp.textContent = "";
-    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { erro("email", "Confira o e-mail."); form.querySelector("[name=email]").focus(); return; }
-    erro("email", "");
-    if (!email && !cidade && !momento) { statusComp.className = "status erro"; statusComp.textContent = "Preencha pelo menos um campo, ou siga pelo WhatsApp."; return; }
+    if (!cidade && !momento) { statusComp.className = "status erro"; statusComp.textContent = "Preencha pelo menos um campo, ou siga pelo WhatsApp."; return; }
     botaoComp.disabled = true;
-    postar(Object.assign({}, enviado, { etapa: "complemento", email: email, cidade: cidade, momento: momento })).then(function () {
-      statusComp.className = "status ok"; statusComp.textContent = "Pronto, informações recebidas." + (email ? " Você também vai receber os detalhes por e-mail." : "");
-      evento("lead_complemento", { com_email: email ? "sim" : "nao" }, "complemento");
+    postar(Object.assign({}, enviado, { etapa: "complemento", cidade: cidade, momento: momento })).then(function () {
+      statusComp.className = "status ok"; statusComp.textContent = "Pronto, informações recebidas.";
+      evento("lead_complemento", {}, "complemento");
       botaoComp.hidden = true;
     }).catch(function () {
       statusComp.className = "status erro"; statusComp.textContent = "Não conseguimos enviar agora. Você pode mandar essas informações no WhatsApp.";

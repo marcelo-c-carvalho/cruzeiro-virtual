@@ -646,7 +646,7 @@ def home(posts):
     </picture>
   </div>
   <div class="abertura-estrela" aria-hidden="true">
-    <video class="estrela-video" data-video-movimento src="/img/estrela-marca.mp4" poster="/img/estrela-marca-poster.jpg" width="840" height="668" muted loop playsinline preload="auto"></video>
+    <video class="estrela-video" data-video-movimento src="/img/estrela-marca.mp4" poster="/img/estrela-marca-poster.jpg" width="840" height="748" muted loop playsinline preload="auto"></video>
   </div>
   <div class="wrap abertura-grade">
     <div class="abertura-texto">

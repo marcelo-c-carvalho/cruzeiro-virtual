@@ -140,7 +140,7 @@ button,input,select,textarea{font:inherit;color:inherit}
   .abertura-foto{position:relative;order:-1;width:auto;height:min(80vw,360px);margin:0 0 -88px;-webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 96%);mask-image:linear-gradient(180deg,#000 50%,transparent 96%)}
   .abertura-foto img{object-position:50% 12%}
   .abertura-foto::after{background:linear-gradient(0deg,var(--abismo) 4%,transparent 55%)}
-  .abertura-estrela{top:4%;right:auto;left:-6%;width:52vw;opacity:.8}
+  .abertura-estrela{top:3%;right:auto;left:3%;width:46vw;opacity:.85}
   .abertura h1{font-size:clamp(2.2rem,10vw,2.9rem)}
   .abertura-acoes .btn{flex:1 1 100%}
   .busca-hero-campo{flex-wrap:wrap;padding:4px 6px 6px 14px}

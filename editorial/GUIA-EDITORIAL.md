@@ -75,3 +75,7 @@ Para pós e MBA, troque o item 3 por "como a pós pode apoiar a carreira" e incl
 5. `python3 scripts/build.py` e `python3 -m unittest discover -s tests`. Tudo precisa passar.
 6. Commit só do novo arquivo `.md` com a mensagem `blog: TÍTULO` e `git push` na `main`. A Vercel publica sozinha.
 7. Se algo falhar e não der para corrigir, não publique: registre o motivo na saída.
+
+## Páginas de curso (desde o redesign)
+- Cada curso tem página própria: `/graduacao/<curso>/` e `/pos-graduacao/<curso>/`. Ao citar um curso, linke a página dele e preencha `curso: Nome exato do catálogo` no cabeçalho do artigo: o formulário do artigo já vem com o curso selecionado.
+- Só cursos com texto em `data/conteudo-cursos.json` são indexados. Para enriquecer um curso: acrescente chamada, resumo, temas e mercado, sem duração, valores, notas ou grade inventados.

@@ -69,6 +69,24 @@ class TestLead(unittest.TestCase):
         self.assertEqual(status, 422)
         self.assertEqual(set(corpo["campos"]), {"nome", "email", "whatsapp", "nivel", "aceite"})
 
+    def test_sem_email_vai_so_para_planilha(self):
+        g = Gravador({"planilha": (200, '{"status":"ok"}')})
+        dados = dict(BOM); dados.pop("email")
+        status, corpo = lead.processar(dados, ENV, g)
+        self.assertEqual(status, 200)
+        self.assertEqual(corpo["destinos"], {"builderall": "sem_email", "planilha": "ok"})
+        self.assertEqual(len(g.chamadas), 1)
+
+    def test_complemento_marca_origem_e_vai_ao_builderall(self):
+        g = Gravador({"mailingboss": (200, '{"status":"success"}'), "planilha": (200, '{"status":"ok"}')})
+        status, corpo = lead.processar(dict(BOM, etapa="complemento", entrada="/blog/x/", intencao="mba", pagina="/"), ENV, g)
+        self.assertEqual(corpo["destinos"]["builderall"], "ok")
+        planilha = json.loads(g.chamadas[1][1])
+        self.assertEqual(planilha["etapa"], "complemento")
+        self.assertIn("complemento", planilha["origem"])
+        self.assertIn("intenção=mba", planilha["origem"])
+        self.assertIn("entrada=/blog/x/", planilha["origem"])
+
     def test_robo_descartado(self):
         g = Gravador({})
         status, _ = lead.processar(dict(BOM, site="spam"), ENV, g)
@@ -110,7 +128,7 @@ class TestBuild(unittest.TestCase):
         paginas = list((RAIZ / "site").rglob("*.html"))
         self.assertGreater(len(paginas), 7)
         for p in paginas:
-            if "_qa" in p.parts:
+            if "_qa" in p.parts or p.name.startswith("__"):
                 continue
             parser = Links()
             parser.feed(p.read_text())
@@ -140,11 +158,53 @@ class TestBuild(unittest.TestCase):
         r = subprocess.run([sys.executable, str(RAIZ / "scripts/validar_artigo.py")], capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stdout)
 
-    def test_formulario_tem_consentimento_e_email(self):
+    def test_formulario_em_duas_etapas(self):
         home = (RAIZ / "site/index.html").read_text()
-        self.assertIn('name="aceite"', home)
-        self.assertIn('name="email"', home)
-        self.assertTrue(re.search(r'id="form-inscricao"', home))
+        self.assertIn('id="form-lead"', home)
+        etapa1 = home.split('data-etapa="1"')[1].split('data-etapa="2"')[0]
+        for campo in ("nome", "whatsapp", "curso", "aceite", "indeciso"):
+            self.assertIn(f'name="{campo}"', etapa1)
+        self.assertNotIn('name="email"', etapa1)
+        self.assertIn('name="email"', home.split('data-etapa="2"')[1])
+        self.assertIn("Quero consultar minha mensalidade", home)
+
+    def test_curso_pre_selecionado_e_indexacao(self):
+        com = (RAIZ / "site/graduacao/administracao/index.html").read_text()
+        self.assertIn('name="curso" value="Administração"', com)
+        self.assertIn("index,follow", com)
+        sem = (RAIZ / "site/graduacao/agronomia/index.html").read_text()
+        self.assertIn("noindex,follow", sem)
+        self.assertIn("Formato a confirmar", sem)
+        mapa = (RAIZ / "site/sitemap.xml").read_text()
+        self.assertIn("/graduacao/administracao/", mapa)
+        self.assertNotIn("/graduacao/agronomia/", mapa)
+
+    def test_titulos_e_descricoes_unicos_nas_indexaveis(self):
+        vistos_t, vistos_d = {}, {}
+        for p in (RAIZ / "site").rglob("index.html"):
+            h = p.read_text()
+            if "noindex" in h:
+                continue
+            t = re.search(r"<title>(.*?)</title>", h).group(1)
+            d = re.search(r'<meta name="description" content="(.*?)"', h).group(1)
+            self.assertNotIn(t, vistos_t, f"título repetido: {p} e {vistos_t.get(t)}")
+            self.assertNotIn(d, vistos_d, f"descrição repetida: {p}")
+            vistos_t[t], vistos_d[d] = p, p
+            self.assertIn('<link rel="canonical" href="https://cruzeiroeadvirtual.com.br/', h)
+
+    def test_sem_promessas_nem_precos(self):
+        proibido = re.compile(r"R\$\s?\d|\d+\s?%|nota [0-9] no MEC|garantid|vagas limitadas|últimas vagas|mais procurad", re.I)
+        for p in (RAIZ / "site").rglob("*.html"):
+            if p.name.startswith("__"):
+                continue
+            texto = re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", p.read_text(), flags=re.S)
+            self.assertIsNone(proibido.search(texto), f"{p}: {proibido.search(texto)}")
+
+    def test_jaguariuna_fora_dos_titulos(self):
+        for p in (RAIZ / "site").rglob("index.html"):
+            h = p.read_text()
+            self.assertNotIn("Jaguariúna", re.search(r"<title>(.*?)</title>", h).group(1), str(p))
+            self.assertNotIn("Jaguariúna", re.search(r"<h1[^>]*>(.*?)</h1>", h, re.S).group(1), str(p))
 
 
 if __name__ == "__main__":

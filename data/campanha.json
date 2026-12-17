@@ -1,0 +1,15 @@
+{
+  "_como_usar": "Edite este arquivo para trocar a campanha da home sem mexer no código. Deixe ativa=false para esconder o bloco. Não coloque preço, desconto ou prazo sem confirmação por escrito da instituição.",
+  "ativa": true,
+  "selo": "Matrículas abertas 2027",
+  "titulo": "Descubra as condições para começar sua faculdade.",
+  "texto": "As inscrições para 2027 estão abertas, com aulas a partir de fevereiro. Valores, bolsas e condições mudam conforme o curso, a forma de ingresso e a campanha do momento. A equipe consulta tudo para o seu caso, sem compromisso.",
+  "itens": [
+    "Valor da mensalidade do curso escolhido",
+    "Condições da campanha vigente",
+    "Forma de ingresso que vale para você",
+    "Datas de início e próximos passos"
+  ],
+  "cta": "Consultar minha mensalidade",
+  "faixa_topo": "Matrículas abertas 2027 · aulas a partir de fevereiro"
+}

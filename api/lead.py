@@ -9,6 +9,8 @@ Destinos (cada um opcional, configurado por variável de ambiente na Vercel):
   2. Planilha de atendimento — Web App do Google Apps Script já usado pelas LPs.
      PLANILHA_WEBHOOK            URL /exec do Apps Script
 
+O formulário tem duas etapas: "inicial" (nome, WhatsApp, curso) e "complemento" (e-mail, cidade, momento).
+Sem e-mail, o cadastro vai só para a planilha; o Builderall recebe o contato quando o e-mail chega.
 O cadastro é confirmado ao visitante quando pelo menos um destino confirma o recebimento.
 Nenhum dado pessoal é gravado em log.
 """
@@ -40,7 +42,7 @@ def validar(dados):
     nivel = dados.get("nivel")
     if len(nome) < 2:
         erros["nome"] = "obrigatório"
-    if not re.fullmatch(r"[^\s@]+@[^\s@]+\.[^\s@]{2,}", email):
+    if email and not re.fullmatch(r"[^\s@]+@[^\s@]+\.[^\s@]{2,}", email):
         erros["email"] = "inválido"
     if not 10 <= len(whats) <= 13:
         erros["whatsapp"] = "inválido"
@@ -62,6 +64,9 @@ def validar(dados):
         "curso": limpar(dados.get("curso"), 160),
         "momento": limpar(dados.get("momento"), 80),
         "pagina": limpar(dados.get("pagina"), 160),
+        "entrada": limpar(dados.get("entrada"), 160),
+        "intencao": limpar(dados.get("intencao"), 30),
+        "etapa": "complemento" if dados.get("etapa") == "complemento" else "inicial",
         "utm": " | ".join(f"{limpar(k, 20)}={limpar(v, 120)}" for k, v in list(utm.items())[:7]),
     }
     return lead, None
@@ -79,6 +84,8 @@ def lista_builderall(nivel, env):
 
 
 def enviar_builderall(lead, env=os.environ, post=_post):
+    if not lead["email"]:
+        return "sem_email"
     token = env.get("BUILDERALL_TOKEN")
     lista = lista_builderall(lead["nivel"], env)
     if not token or not lista:
@@ -118,9 +125,19 @@ def enviar_planilha(lead, env=os.environ, post=_post):
         return "nao_configurado"
     agora = datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m/%Y %H:%M:%S")
     rotulo = {"graduacao": "Graduação EAD", "pos": "Pós-graduação/MBA", "indeciso": "Ainda não sabe"}[lead["nivel"]]
-    origem = f"Site novo — {lead['pagina'] or '/'}" + (f" | {lead['utm']}" if lead["utm"] else "")
+    partes = [f"Site novo — {lead['pagina'] or '/'}"]
+    if lead["etapa"] == "complemento":
+        partes.append("complemento")
+    if lead["intencao"]:
+        partes.append(f"intenção={lead['intencao']}")
+    if lead["entrada"] and lead["entrada"] != lead["pagina"]:
+        partes.append(f"entrada={lead['entrada']}")
+    if lead["utm"]:
+        partes.append(lead["utm"])
+    origem = " | ".join(partes)
     payload = {"data": agora, "origem": origem, "nome": lead["nome"], "whatsapp": lead["whatsapp"], "email": lead["email"],
-               "cidade": lead["cidade"], "interesse": rotulo, "curso": lead["curso"] or "Ainda estou escolhendo", "momento": lead["momento"]}
+               "cidade": lead["cidade"], "interesse": rotulo, "curso": lead["curso"] or "Ainda estou escolhendo", "momento": lead["momento"],
+               "etapa": lead["etapa"], "entrada": lead["entrada"], "intencao": lead["intencao"]}
     try:
         status, texto = post(url, json.dumps(payload, ensure_ascii=False).encode(), "text/plain;charset=utf-8")
         ok = 200 <= status < 300 and json.loads(texto).get("status") == "ok"
@@ -139,7 +156,7 @@ def processar(dados, env=os.environ, post=_post):
         return 422, {"ok": False, "erro": "validacao", "campos": erros}
     destinos = {"builderall": enviar_builderall(lead, env, post), "planilha": enviar_planilha(lead, env, post)}
     ok = "ok" in destinos.values()
-    print(json.dumps({"lead": "recebido" if ok else "falhou", "nivel": lead["nivel"], "destinos": destinos}))
+    print(json.dumps({"lead": "recebido" if ok else "falhou", "nivel": lead["nivel"], "etapa": lead["etapa"], "destinos": destinos}))
     return (200 if ok else 502), {"ok": ok, "destinos": destinos}
 
 

@@ -28,3 +28,11 @@ Configure na Vercel (Settings → Environment Variables) as variáveis do `.env.
 
 ## Documentos
 [Briefing](briefing-site.md) · [Guia editorial](editorial/GUIA-EDITORIAL.md)
+
+## Redesign 2027 (branch `redesign-2027`)
+- Home com 13 seções, buscador com sinônimos (`static/js/busca.js`), guia de cursos (`static/js/guia.js`), céu animado em Canvas (`static/js/ceu.js`), todos carregados sob demanda pelo `static/js/site.js`.
+- Uma página por curso (418). Indexadas só as que têm texto em `data/conteudo-cursos.json`.
+- Campanha da home editável em `data/campanha.json`; áreas e perguntas do guia em `data/areas.json`.
+- Formulário em duas etapas: nome, WhatsApp, curso e autorização; e-mail, cidade e momento são opcionais na segunda etapa. Sem e-mail o cadastro vai só para a planilha; o e-mail, quando chega, entra no Builderall.
+- Eventos no dataLayer: `whatsapp_click`, `consulta_mensalidade`, `busca_curso`, `curso_visualizado`, `curso_escolhido`, `form_iniciado`, `formulario_enviado`, `lead_enviado`, `lead_complemento`, `lead_falhou`, `quiz_iniciado`, `quiz_concluido`.
+- Ver `direcao-visual.md` e `auditoria-site.md`.

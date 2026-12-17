@@ -3,24 +3,121 @@
   "framework": null,
   "buildCommand": "python3 scripts/build.py",
   "outputDirectory": "site",
-  "functions": { "api/lead.py": { "maxDuration": 30 } },
+  "functions": {
+    "api/lead.py": {
+      "maxDuration": 30
+    }
+  },
   "redirects": [
-    { "source": "/home", "destination": "/", "permanent": true },
-    { "source": "/form", "destination": "/#inscricao", "permanent": true },
-    { "source": "/bot", "destination": "/#inscricao", "permanent": true },
-    { "source": "/inscricao", "destination": "/#inscricao", "permanent": true },
-    { "source": "/tks", "destination": "/obrigado/", "permanent": true },
-    { "source": "/teste-vocacional", "destination": "/#inscricao", "permanent": false },
-    { "source": "/cursos-livres-gratis", "destination": "/#inscricao", "permanent": false },
-    { "source": "/sorteio", "destination": "/", "permanent": false },
-    { "source": "/empresas", "destination": "/", "permanent": false }
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/form",
+      "destination": "/#consultar",
+      "permanent": true
+    },
+    {
+      "source": "/bot",
+      "destination": "/#consultar",
+      "permanent": true
+    },
+    {
+      "source": "/inscricao",
+      "destination": "/#consultar",
+      "permanent": true
+    },
+    {
+      "source": "/tks",
+      "destination": "/obrigado/",
+      "permanent": true
+    },
+    {
+      "source": "/teste-vocacional",
+      "destination": "/guia-de-cursos/",
+      "permanent": true
+    },
+    {
+      "source": "/cursos-livres-gratis",
+      "destination": "/#explorar",
+      "permanent": false
+    },
+    {
+      "source": "/sorteio",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/empresas",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/mba",
+      "destination": "/pos-graduacao/mba/",
+      "permanent": true
+    },
+    {
+      "source": "/vestibular",
+      "destination": "/como-ingressar/",
+      "permanent": true
+    }
   ],
   "headers": [
-    { "source": "/(.*)", "headers": [
-      { "key": "X-Content-Type-Options", "value": "nosniff" },
-      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-      { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
-    ] },
-    { "source": "/img/(.*)", "headers": [ { "key": "Cache-Control", "value": "public, max-age=2592000" } ] }
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    },
+    {
+      "source": "/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/dados/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
+      "source": "/css/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/js/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
   ]
 }

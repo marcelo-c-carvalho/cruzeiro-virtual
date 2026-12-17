@@ -1,5 +1,5 @@
 {
-  "nome": "Cruzeiro do Sul Virtual — Polo Jaguariúna",
+  "nome": "Polo Jaguariúna · Cruzeiro do Sul Virtual",
   "marca": "Cruzeiro do Sul Virtual",
   "polo": "Polo Jaguariúna",
   "dominio": "https://cruzeiroeadvirtual.com.br",
@@ -10,5 +10,10 @@
   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Candido+Bueno+1299+Jaguariuna+SP",
   "responsavel": "MC Consultoria Educacional",
   "gtm": "GTM-KC796WX",
-  "campanha": "Inscrições abertas para 2027 · aulas a partir de fevereiro"
+  "canal": "Canal de atendimento de polo parceiro da Cruzeiro do Sul Virtual",
+  "site_oficial": "https://www.cruzeirodosulvirtual.com.br",
+  "emec": "https://emec.mec.gov.br/",
+  "cidade": "Jaguariúna",
+  "uf": "SP",
+  "rua": "R. Cândido Bueno, 1299, Sala 2"
 }

@@ -1,0 +1,91 @@
+{
+  "_como_usar": "Texto próprio por curso (chave = slug do curso em data/cursos.json). Curso com texto aqui entra no carrossel da home, no sitemap e é indexado. Sem texto, a página do curso existe para anúncios e WhatsApp, mas fica com noindex. Não escreva duração, valor, nota do MEC ou grade sem documento oficial.",
+  "graduacao": {
+    "administracao-bacharelado": {
+      "chamada": "Para quem quer entender uma empresa por inteiro e ter mais opções de carreira.",
+      "resumo": "O bacharelado em Administração cobre as áreas que fazem uma organização funcionar: pessoas, finanças, marketing, operações e estratégia. É um curso amplo, que serve tanto para quem quer trabalhar em empresas quanto para quem pretende abrir o próprio negócio.",
+      "temas": ["Gestão de pessoas e liderança", "Finanças e custos", "Marketing e vendas", "Logística e operações", "Planejamento estratégico"],
+      "mercado": "Administradores trabalham em empresas de todos os setores, no serviço público, em consultoria e em negócios próprios. O registro profissional é feito no Conselho Regional de Administração."
+    },
+    "analise-e-desenvolvimento-de-sistemas-tecnologo": {
+      "chamada": "Um caminho mais direto para trabalhar com programação.",
+      "resumo": "O tecnólogo em Análise e Desenvolvimento de Sistemas forma profissionais para criar, testar e manter software. Por ser um curso superior de tecnologia, é mais focado na prática da área do que um bacharelado.",
+      "temas": ["Lógica e linguagens de programação", "Banco de dados", "Desenvolvimento web e mobile", "Engenharia de software", "Testes e qualidade"],
+      "mercado": "A formação abre portas em times de desenvolvimento, suporte a sistemas, análise de requisitos e testes, em empresas de tecnologia ou em áreas de TI de qualquer setor."
+    },
+    "pedagogia-licenciatura": {
+      "chamada": "Para ensinar crianças e atuar na gestão da escola.",
+      "resumo": "A licenciatura em Pedagogia prepara para a docência na educação infantil e nos anos iniciais do ensino fundamental, além da coordenação e da gestão escolar.",
+      "temas": ["Didática e práticas de ensino", "Alfabetização e letramento", "Educação infantil", "Educação inclusiva", "Gestão escolar"],
+      "mercado": "Pedagogos atuam em escolas públicas e particulares, na coordenação pedagógica, em projetos sociais e na educação corporativa. Concursos para professor costumam exigir licenciatura."
+    },
+    "gestao-de-recursos-humanos-tecnologo": {
+      "chamada": "Para trabalhar com pessoas dentro das empresas.",
+      "resumo": "O tecnólogo em Gestão de Recursos Humanos forma profissionais para recrutar, desenvolver e reter pessoas, cuidando também das rotinas de departamento pessoal.",
+      "temas": ["Recrutamento e seleção", "Treinamento e desenvolvimento", "Cargos e salários", "Legislação trabalhista", "Clima e cultura organizacional"],
+      "mercado": "Há espaço em departamentos de RH de empresas de todos os portes, em consultorias de recrutamento e em escritórios de departamento pessoal."
+    },
+    "ciencias-contabeis-bacharelado": {
+      "chamada": "Para quem gosta de números e quer uma profissão regulamentada.",
+      "resumo": "O bacharelado em Ciências Contábeis forma para registrar, analisar e interpretar as informações financeiras das organizações, com base nas normas contábeis e tributárias.",
+      "temas": ["Contabilidade geral e de custos", "Legislação tributária", "Auditoria", "Análise das demonstrações financeiras", "Contabilidade pública"],
+      "mercado": "Contadores atuam em escritórios de contabilidade, empresas, órgãos públicos, auditoria e perícia. Para exercer a profissão é preciso registro no Conselho Regional de Contabilidade, após o exame de suficiência."
+    },
+    "logistica-tecnologo": {
+      "chamada": "Para quem quer fazer produtos chegarem ao lugar certo, na hora certa.",
+      "resumo": "O tecnólogo em Logística prepara para planejar estoques, transporte, armazenagem e distribuição, buscando custo menor e prazo cumprido.",
+      "temas": ["Gestão de estoques", "Transporte e distribuição", "Armazenagem", "Cadeia de suprimentos", "Indicadores logísticos"],
+      "mercado": "O profissional trabalha em centros de distribuição, transportadoras, indústrias, comércio e operadores logísticos."
+    },
+    "engenharia-de-software-bacharelado": {
+      "chamada": "Para quem quer projetar sistemas grandes, do começo ao fim.",
+      "resumo": "O bacharelado em Engenharia de Software trata do ciclo de vida completo de um sistema: requisitos, arquitetura, desenvolvimento, testes, entrega e manutenção.",
+      "temas": ["Programação e estruturas de dados", "Arquitetura de software", "Requisitos e modelagem", "Qualidade e testes", "Gestão de projetos de software"],
+      "mercado": "Engenheiros de software trabalham em empresas de tecnologia, startups, bancos, indústria e no setor público, em funções de desenvolvimento, arquitetura e liderança técnica."
+    },
+    "marketing-digital-tecnologo": {
+      "chamada": "Para quem quer atrair clientes pela internet.",
+      "resumo": "O tecnólogo em Marketing Digital forma para planejar e executar ações em canais digitais: redes sociais, busca, conteúdo, anúncios e análise de resultados.",
+      "temas": ["Planejamento de marketing", "Mídias sociais e conteúdo", "Anúncios e mídia paga", "SEO e busca", "Métricas e análise de dados"],
+      "mercado": "A atuação inclui agências, times de marketing de empresas, comércio eletrônico, produção de conteúdo e trabalho autônomo para pequenos negócios."
+    }
+  },
+  "pos": {
+    "mba-em-gestao-estrategica-de-pessoas": {
+      "chamada": "Para quem lidera times ou quer crescer em RH.",
+      "resumo": "O MBA em Gestão Estratégica de Pessoas aprofunda o papel do RH nas decisões da empresa: desenvolvimento de líderes, desempenho, cultura e retenção.",
+      "temas": ["Liderança e desenvolvimento", "Gestão do desempenho", "Cultura e clima", "Remuneração estratégica", "Indicadores de pessoas"],
+      "mercado": "É indicado para profissionais de RH, gestores de equipe e consultores que querem uma visão mais estratégica da área."
+    },
+    "psicopedagogia": {
+      "chamada": "Para entender como cada pessoa aprende e apoiar quem tem dificuldade.",
+      "resumo": "A especialização em Psicopedagogia estuda os processos de aprendizagem e as dificuldades que aparecem nesse caminho, com foco em avaliação e intervenção.",
+      "temas": ["Processos de aprendizagem", "Dificuldades e transtornos de aprendizagem", "Avaliação psicopedagógica", "Intervenção na escola", "Família e aprendizagem"],
+      "mercado": "Psicopedagogos atuam em escolas, clínicas, consultórios e equipes multiprofissionais. É comum entre professores e pedagogos."
+    },
+    "mba-em-gerenciamento-de-projetos": {
+      "chamada": "Para quem precisa entregar no prazo, no custo e com qualidade.",
+      "resumo": "O MBA em Gerenciamento de Projetos trabalha métodos para planejar, executar e controlar projetos, combinando abordagens tradicionais e ágeis.",
+      "temas": ["Escopo, prazo e custo", "Riscos e qualidade", "Métodos ágeis", "Gestão de partes interessadas", "Liderança de equipes de projeto"],
+      "mercado": "Serve a profissionais de qualquer área que coordenam projetos: tecnologia, engenharia, marketing, saúde, educação e setor público."
+    },
+    "mba-em-inteligencia-artificial-e-analytics": {
+      "chamada": "Para usar dados e inteligência artificial nas decisões do negócio.",
+      "resumo": "O MBA em Inteligência Artificial e Analytics une análise de dados, aprendizado de máquina e gestão, para transformar dados em decisões.",
+      "temas": ["Fundamentos de inteligência artificial", "Análise e visualização de dados", "Aprendizado de máquina", "Ética e governança de dados", "Projetos de IA nas empresas"],
+      "mercado": "É procurado por profissionais de tecnologia, gestão e marketing que trabalham ou querem trabalhar com dados e automação."
+    },
+    "neuropsicopedagogia": {
+      "chamada": "Para unir o que se sabe sobre o cérebro ao trabalho com a aprendizagem.",
+      "resumo": "A especialização em Neuropsicopedagogia relaciona neurociência e aprendizagem, com foco em avaliação e estratégias de intervenção.",
+      "temas": ["Neurociência da aprendizagem", "Desenvolvimento e funções cognitivas", "Transtornos do neurodesenvolvimento", "Avaliação neuropsicopedagógica", "Intervenção e inclusão"],
+      "mercado": "É buscada por professores, pedagogos, psicopedagogos e profissionais da saúde e da educação inclusiva."
+    },
+    "docencia-no-ensino-superior": {
+      "chamada": "Para quem quer dar aulas em faculdades.",
+      "resumo": "A especialização em Docência no Ensino Superior prepara graduados de qualquer área para planejar aulas, avaliar e usar metodologias no ensino universitário.",
+      "temas": ["Didática do ensino superior", "Planejamento e avaliação", "Metodologias ativas", "Tecnologias na educação", "Pesquisa e prática docente"],
+      "mercado": "Interessa a profissionais que querem lecionar em instituições de ensino superior, em cursos técnicos ou em educação corporativa."
+    }
+  }
+}

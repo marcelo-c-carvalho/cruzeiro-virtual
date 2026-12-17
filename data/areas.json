@@ -1,0 +1,111 @@
+{
+  "_como_usar": "Áreas usadas no buscador, nas páginas de curso e no guia de interesses. 'grad' e 'pos' ligam cada área às áreas da planilha. Textos gerais sobre a área, sem números nem promessas.",
+  "areas": {
+    "gestao": {
+      "nome": "Gestão e negócios",
+      "grad": ["Gestão e negócios"], "pos": ["Gestão e negócios"],
+      "matiz": 205,
+      "resumo": "Cursos para quem gosta de organizar, decidir, vender, cuidar de pessoas e fazer uma operação funcionar.",
+      "atuacao": ["Empresas privadas de todos os portes", "Setor público", "Negócio próprio", "Consultoria", "Organizações sociais"]
+    },
+    "tecnologia": {
+      "nome": "Tecnologia",
+      "grad": ["Tecnologia"], "pos": ["Tecnologia"],
+      "matiz": 195,
+      "resumo": "Programação, dados, redes, segurança e produtos digitais para quem quer construir e manter sistemas.",
+      "atuacao": ["Desenvolvimento de software", "Dados e análise", "Infraestrutura e nuvem", "Segurança da informação", "Times de produto"]
+    },
+    "educacao": {
+      "nome": "Educação e licenciaturas",
+      "grad": ["Educação e licenciaturas"], "pos": ["Educação"],
+      "matiz": 215,
+      "resumo": "Formação para ensinar, coordenar e apoiar a aprendizagem, da educação infantil à educação corporativa.",
+      "atuacao": ["Escolas públicas e particulares", "Coordenação pedagógica", "Educação especial e inclusiva", "Educação corporativa", "Projetos sociais"]
+    },
+    "saude": {
+      "nome": "Saúde e bem-estar",
+      "grad": ["Saúde e bem-estar"], "pos": ["Saúde e bem-estar"],
+      "matiz": 190,
+      "resumo": "Cuidado com pessoas, prevenção, gestão de serviços de saúde e qualidade de vida.",
+      "atuacao": ["Clínicas e hospitais", "Unidades de saúde", "Academias e esporte", "Gestão de serviços de saúde", "Atendimento particular"]
+    },
+    "engenharia": {
+      "nome": "Engenharia e exatas",
+      "grad": ["Engenharia e exatas"], "pos": ["Engenharia"],
+      "matiz": 220,
+      "resumo": "Cálculo, projeto, produção e logística para quem gosta de entender como as coisas funcionam e melhorar processos.",
+      "atuacao": ["Indústria", "Construção", "Logística e transporte", "Energia", "Qualidade e produção"]
+    },
+    "direito": {
+      "nome": "Direito e segurança",
+      "grad": ["Direito e segurança"], "pos": ["Direito"],
+      "matiz": 225,
+      "resumo": "Normas, segurança, investigação e gestão pública para quem se interessa por regras, justiça e proteção.",
+      "atuacao": ["Escritórios e departamentos jurídicos", "Segurança pública e privada", "Órgãos públicos", "Compliance", "Perícia e investigação"]
+    },
+    "humanidades": {
+      "nome": "Humanidades",
+      "grad": ["Humanidades"], "pos": [],
+      "matiz": 210,
+      "resumo": "Sociedade, comportamento, cultura e cuidado com o outro.",
+      "atuacao": ["Políticas públicas", "Organizações sociais", "Pesquisa", "Atendimento social", "Educação"]
+    },
+    "comunicacao": {
+      "nome": "Comunicação, design e artes",
+      "grad": ["Comunicação, design e artes"], "pos": [],
+      "matiz": 200,
+      "resumo": "Criação, imagem, conteúdo e comunicação para quem gosta de contar histórias e dar forma às ideias.",
+      "atuacao": ["Agências e estúdios", "Marketing de empresas", "Produção de conteúdo", "Design de produtos", "Trabalho autônomo"]
+    }
+  },
+  "quiz": [
+    {
+      "pergunta": "No seu dia a dia, o que mais prende a sua atenção?",
+      "opcoes": [
+        {"texto": "Resolver problemas com lógica e tecnologia", "pesos": {"tecnologia": 3, "engenharia": 1}},
+        {"texto": "Ajudar e cuidar de pessoas", "pesos": {"saude": 3, "humanidades": 1}},
+        {"texto": "Organizar, planejar e negociar", "pesos": {"gestao": 3, "direito": 1}},
+        {"texto": "Explicar, ensinar e acompanhar alguém aprendendo", "pesos": {"educacao": 3, "humanidades": 1}},
+        {"texto": "Criar, desenhar ou produzir conteúdo", "pesos": {"comunicacao": 3, "tecnologia": 1}}
+      ]
+    },
+    {
+      "pergunta": "Que tipo de problema você gostaria de resolver no trabalho?",
+      "opcoes": [
+        {"texto": "Um sistema, um aplicativo ou um processo que não funciona bem", "pesos": {"tecnologia": 2, "engenharia": 2}},
+        {"texto": "A saúde ou o bem-estar de alguém", "pesos": {"saude": 3}},
+        {"texto": "Uma empresa que precisa vender mais ou gastar melhor", "pesos": {"gestao": 3}},
+        {"texto": "Uma questão de direitos, regras ou segurança", "pesos": {"direito": 3}},
+        {"texto": "Uma turma, um aluno ou um projeto social", "pesos": {"educacao": 2, "humanidades": 2}}
+      ]
+    },
+    {
+      "pergunta": "Onde você se imagina trabalhando?",
+      "opcoes": [
+        {"texto": "Em um escritório ou em home office, com computador", "pesos": {"tecnologia": 2, "gestao": 2}},
+        {"texto": "Em clínica, hospital ou academia", "pesos": {"saude": 3}},
+        {"texto": "Em escola ou em espaços de formação", "pesos": {"educacao": 3}},
+        {"texto": "Em indústria, obra ou centro de distribuição", "pesos": {"engenharia": 3}},
+        {"texto": "No meu próprio negócio", "pesos": {"gestao": 2, "comunicacao": 1}}
+      ]
+    },
+    {
+      "pergunta": "O que você quer agora?",
+      "opcoes": [
+        {"texto": "Começar uma carreira", "pesos": {}, "objetivo": "comecar"},
+        {"texto": "Crescer na área em que já trabalho", "pesos": {"gestao": 1}, "objetivo": "crescer"},
+        {"texto": "Mudar de área", "pesos": {}, "objetivo": "mudar"},
+        {"texto": "Dar aulas", "pesos": {"educacao": 3}, "objetivo": "ensinar"},
+        {"texto": "Abrir ou melhorar um negócio", "pesos": {"gestao": 2, "comunicacao": 1}, "objetivo": "empreender"}
+      ]
+    },
+    {
+      "pergunta": "Qual é a sua formação hoje?",
+      "opcoes": [
+        {"texto": "Terminei o ensino médio", "pesos": {}, "nivel": "graduacao"},
+        {"texto": "Comecei uma faculdade e parei ou quero trocar", "pesos": {}, "nivel": "transferencia"},
+        {"texto": "Já tenho graduação", "pesos": {}, "nivel": "pos"}
+      ]
+    }
+  ]
+}

@@ -181,6 +181,18 @@ class TestBuild(unittest.TestCase):
         self.assertIn("/graduacao/administracao/", mapa)
         self.assertNotIn("/graduacao/agronomia/", mapa)
 
+    def test_cursos_de_curta_duracao(self):
+        h = (RAIZ / "site/cursos-de-curta-duracao/index.html").read_text()
+        self.assertIn("Profissionalizantes", h)
+        self.assertIn("Aperfeiçoamento", h)
+        self.assertIn('data-consultar="Auxiliar Administrativo"', h)
+        self.assertIn("10 meses", h)
+        self.assertIn('data-intencao="curta-duracao"', h)
+        self.assertIn("/cursos-de-curta-duracao/", (RAIZ / "site/sitemap.xml").read_text())
+        pos = (RAIZ / "site/pos-graduacao/index.html").read_text()
+        self.assertIn('href="/cursos-de-curta-duracao/"', pos)
+        self.assertNotIn("Auxiliar Administrativo", pos)
+
     def test_titulos_e_descricoes_unicos_nas_indexaveis(self):
         vistos_t, vistos_d = {}, {}
         for p in (RAIZ / "site").rglob("index.html"):

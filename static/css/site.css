@@ -540,3 +540,29 @@ button,input,select,textarea{font:inherit;color:inherit}
   .ceu,.orbita-giro{display:none}
 }
 @media print{.topo,.faixa,.barra-movel,.whats-flutuante,.consentimento,.ceu{display:none!important}}
+
+/* cursos de curta duração */
+.cc-ferramentas{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin:0 0 28px}
+.cc-busca{flex:1 1 320px}
+.cc-busca input{width:100%;min-height:52px;padding:12px 18px;border:1.5px solid var(--linha);border-radius:12px;font:inherit;background:#fff}
+.cc-busca input:focus{outline:3px solid var(--ceu,#3cc3f2);outline-offset:1px;border-color:transparent}
+.cc-atalhos{display:flex;flex-wrap:wrap;gap:8px}
+.cc-atalhos a{padding:8px 14px;border-radius:999px;border:1px solid var(--linha);text-decoration:none;font-weight:600;font-size:.92rem}
+.cc-bloco{margin:0 0 44px;scroll-margin-top:96px}
+.cc-cabeca{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px}
+.cc-cabeca h2{margin:0}
+.cc-meta{margin:0;color:var(--tinta-2);font-weight:600}
+.cc-lista{list-style:none;padding:0;margin:0;border-top:1px solid var(--linha)}
+.cc-lista li{display:flex;align-items:center;gap:8px 14px;padding:10px 0;border-bottom:1px solid var(--linha)}
+.cc-lista li[hidden],.cc-area[hidden],.cc-bloco[hidden],.cc-lista[hidden]{display:none}
+.cc-nome{flex:1 1 auto;font-weight:500}
+.cc-prazo{flex:none;color:var(--tinta-2);font-size:.9rem;white-space:nowrap}
+.cc-botao{flex:none;min-height:40px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--marca);background:transparent;color:var(--marca);font:700 .88rem/1 var(--f-corpo);cursor:pointer}
+.cc-botao:hover,.cc-botao:focus-visible{background:var(--marca);color:#fff}
+.cc-area{border-bottom:1px solid var(--linha)}
+.cc-area:first-of-type{border-top:1px solid var(--linha)}
+.cc-area summary{cursor:pointer;padding:16px 0;font-weight:700;font-size:1.08rem;display:flex;justify-content:space-between;gap:12px}
+.cc-area summary span{color:var(--tinta-2);font-weight:500;font-size:.92rem}
+.cc-area .cc-lista{border-top:0;margin-bottom:12px}
+.cc-vazio{padding:16px 0}
+@media (max-width:599px){.cc-lista li{flex-wrap:wrap}.cc-nome{flex:1 1 100%}}

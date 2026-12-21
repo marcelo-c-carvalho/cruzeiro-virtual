@@ -257,6 +257,28 @@
   document.addEventListener("focusout", function () { cobertos.teclado = false; setTimeout(ajustarFixos, 50); });
 
   /* ---------- formulário em duas etapas ---------- */
+  // Filtro da página de cursos de curta duração
+  var filtroCC = $("[data-cc-filtro]");
+  if (filtroCC) {
+    var itensCC = [].slice.call(document.querySelectorAll("[data-cc-bloco] li[data-n]"));
+    itensCC.forEach(function (li) { li._n = norm(li.getAttribute("data-n")); });
+    var vazioCC = $("[data-cc-vazio]"), esperaCC;
+    filtroCC.addEventListener("input", function () {
+      clearTimeout(esperaCC);
+      esperaCC = setTimeout(function () {
+        var q = norm(filtroCC.value), total = 0;
+        itensCC.forEach(function (li) { var ok = !q || li._n.indexOf(q) > -1; li.hidden = !ok; if (ok) total++; });
+        [].forEach.call(document.querySelectorAll("[data-cc-grupo]"), function (g) {
+          var vis = g.querySelector("li[data-n]:not([hidden])");
+          g.hidden = !vis;
+          if (g.tagName === "DETAILS") g.open = !!q && !!vis;
+        });
+        [].forEach.call(document.querySelectorAll("[data-cc-bloco]"), function (b) { b.hidden = !b.querySelector("[data-cc-grupo]:not([hidden])"); });
+        vazioCC.hidden = total > 0;
+      }, 120);
+    });
+  }
+
   var form = $("#form-lead");
   function preencherCurso(nome, nivel) {
     if (!form) return;

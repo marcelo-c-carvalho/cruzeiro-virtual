@@ -63,6 +63,7 @@ MSG = {
     "segunda": f"Olá! Já tenho diploma e quero fazer uma segunda graduação. Gostaria de saber como funciona o ingresso e as condições para {ANO}.",
     "valores": f"Olá! Quero consultar a mensalidade e as condições para {ANO}.",
     "orientacao": "Olá! Ainda não sei qual curso escolher e gostaria de uma orientação.",
+    "curta": "Olá! Vi os cursos de curta duração no site e gostaria de receber informações sobre valores e como funcionam.",
 }
 
 
@@ -371,7 +372,7 @@ def pagina(caminho, titulo, descricao, corpo, ativo="", tipo="website", indexar=
     </div>
     <div>
       <h2>Cursos</h2>
-      <ul><li><a href="/graduacao/">Graduação</a></li><li><a href="/pos-graduacao/">Pós-graduação</a></li><li><a href="/pos-graduacao/mba/">MBA</a></li><li><a href="/segunda-graduacao/">Segunda graduação</a></li><li><a href="/transferencia/">Transferência</a></li><li><a href="/guia-de-cursos/">Guia de cursos</a></li></ul>
+      <ul><li><a href="/graduacao/">Graduação</a></li><li><a href="/pos-graduacao/">Pós-graduação</a></li><li><a href="/pos-graduacao/mba/">MBA</a></li><li><a href="/cursos-de-curta-duracao/">Cursos de curta duração</a></li><li><a href="/segunda-graduacao/">Segunda graduação</a></li><li><a href="/transferencia/">Transferência</a></li><li><a href="/guia-de-cursos/">Guia de cursos</a></li></ul>
     </div>
     <div>
       <h2>Atendimento</h2>
@@ -818,7 +819,7 @@ def pagina_catalogo(nivel):
         faq_itens = [("Quem pode fazer pós-graduação?", "A pós-graduação lato sensu, que inclui especializações e MBAs, é para quem já concluiu um curso superior. Alguns cursos têm pré-requisitos de formação."),
                      ("Qual a diferença entre MBA e especialização?", "Os dois são pós-graduação lato sensu. O MBA é voltado à gestão e aos negócios. A especialização aprofunda uma área de conhecimento específica."),
                      FAQ["valor"], FAQ["comecar"]]
-        extra = ""
+        extra = '<div class="aviso-bloco"><h2>Procura algo mais rápido?</h2><p>Também há cursos profissionalizantes, de aperfeiçoamento e cursos curtos, de 2 a 10 meses. <a href="/cursos-de-curta-duracao/">Ver cursos de curta duração</a>.</p></div>'
         msg = MSG["pos"]
         form = secao_form(nivel="pos")
         inicial = ""
@@ -853,6 +854,70 @@ def pagina_catalogo(nivel):
                 "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": CFG["dominio"] + c["url"], "name": c["nome"]} for i, c in enumerate(itens)]}
     return caminho, pagina(caminho, titulo, desc, corpo, ativo="/graduacao/" if nivel == "graduacao" else "/pos-graduacao/",
                            jsonld=[ld_faq, lista_ld], trilha=trilha, whats_msg=msg)
+
+
+CURTA_URL = "/cursos-de-curta-duracao/"
+
+
+def pagina_curta():
+    trilha = [("Início", "/"), ("Cursos de curta duração", CURTA_URL)]
+    grupos = [
+        ("profissionalizantes", "Profissionalizantes", "Cursos voltados a uma função do dia a dia de trabalho, como auxiliar administrativo, jurídico ou de logística."),
+        ("aperfeicoamento", "Aperfeiçoamento", "Cursos para aprofundar uma área de atuação."),
+        ("cursos_curtos", "Cursos curtos", "Temas específicos para estudar em poucos meses, organizados por área."),
+    ]
+    total = sum(len(CURSOS.get(g, [])) for g, _, _ in grupos)
+
+    def item(c):
+        prazo = prazo_meses(c)
+        return (f'<li data-n="{e(c["nome"])}"><span class="cc-nome">{e(c["nome"])}</span>'
+                f'{f"<span class=cc-prazo>{e(prazo)}</span>" if prazo else ""}'
+                f'<button class="cc-botao" type="button" data-consultar="{e(c["nome"])}">Consultar</button></li>')
+
+    def faixa(lista):
+        m = sorted({n for c in lista for n in c["meses"]})
+        return (f"{m[0]} a {m[-1]} meses" if len(m) > 1 else f"{m[0]} meses") if m else ""
+
+    blocos = ""
+    for chave, nome, texto in grupos:
+        lista = CURSOS.get(chave, [])
+        if not lista:
+            continue
+        if chave == "cursos_curtos":
+            areas = collections.OrderedDict()
+            for c in sorted(lista, key=lambda c: (c["area"], slug(c["nome"]))):
+                areas.setdefault(c["area"], []).append(c)
+            corpo_lista = "".join(f'<details class="cc-area" data-cc-grupo><summary>{e(a)} <span>{len(v)} cursos</span></summary><ul class="cc-lista">{"".join(item(c) for c in v)}</ul></details>'
+                                  for a, v in areas.items())
+        else:
+            corpo_lista = f'<ul class="cc-lista" data-cc-grupo>{"".join(item(c) for c in sorted(lista, key=lambda c: slug(c["nome"])))}</ul>'
+        blocos += (f'<section class="cc-bloco" id="{slug(nome)}" data-cc-bloco><div class="cc-cabeca"><h2>{e(nome)}</h2>'
+                   f'<p class="cc-meta">{len(lista)} cursos · {e(faixa(lista))}</p></div><p>{e(texto)}</p>{corpo_lista}</section>')
+    perguntas, ld_faq = faq([
+        ("Esses cursos são pós-graduação?", "Não. A pós-graduação e o MBA ficam em uma página própria. Aqui estão os cursos de aperfeiçoamento, os profissionalizantes e os cursos curtos do catálogo do polo."),
+        ("Preciso ter graduação para fazer?", "Depende do curso. A equipe informa os pré-requisitos de cada um na consulta."),
+        ("Quanto custa?", "O valor depende do curso e da campanha do momento. A equipe informa o valor e as condições pelo WhatsApp, antes de qualquer compromisso."),
+        ("Recebo certificado?", "A equipe informa, para o curso escolhido, como funciona a conclusão e o certificado."),
+    ])
+    acoes = f'<div class="cabeca-acoes"><a class="btn btn-ceu" href="#consultar" data-consulta="curta-topo">Consultar valores</a><a class="btn btn-vidro" {whats(MSG["curta"], "curta-topo")}>{SVG_WHATS}Falar no WhatsApp</a></div>'
+    atalhos = "".join(f'<a href="#{slug(n)}">{e(n)}</a>' for g, n, _ in grupos if CURSOS.get(g))
+    corpo = f"""
+{cabeca_pagina(trilha, "Cursos de curta duração", f"{total} cursos profissionalizantes, de aperfeiçoamento e cursos curtos, de 2 a 10 meses, para aprender algo novo ou se atualizar na sua área.", acoes, arte(CURTA_URL, 160, 'arte arte-cabeca'))}
+<section class="secao-catalogo"><div class="wrap">
+  <div class="cc-ferramentas">
+    <label class="cc-busca"><span class="sr-only">Buscar curso de curta duração</span><input type="search" placeholder="Buscar curso pelo nome" data-cc-filtro autocomplete="off"></label>
+    <nav class="cc-atalhos" aria-label="Tipos de curso">{atalhos}</nav>
+  </div>
+  <p class="cc-vazio" data-cc-vazio hidden>Nenhum curso com esse nome. Tente outra palavra ou <a href="#consultar">fale com a equipe</a>.</p>
+  {blocos}
+  <p class="nota">Catálogo do polo atualizado em {MESES[HOJE.month - 1]} de {HOJE.year}. Oferta, valores, pré-requisitos e certificado de cada curso são confirmados na consulta.</p>
+</div></section>
+{secao_form(intencao="curta-duracao", titulo="Quer fazer um curso de curta duração?", texto="Escolha o curso e receba informações sobre valores e condições.")}
+<section class="duvidas"><div class="wrap duvidas-grade"><div><h2>Perguntas frequentes</h2></div>{perguntas}</div></section>
+"""
+    titulo = f"Cursos de curta duração: {total} cursos EAD | Cruzeiro do Sul Virtual"
+    desc = f"{total} cursos de curta duração da Cruzeiro do Sul Virtual: profissionalizantes, aperfeiçoamento e cursos curtos de 2 a 10 meses. Consulte valores."
+    return pagina(CURTA_URL, titulo, desc, corpo, jsonld=[ld_faq], trilha=trilha, whats_msg=MSG["curta"])
 
 
 def pagina_curso(c):
@@ -1116,7 +1181,7 @@ def main():
             h.update(arq.read_bytes())
     VERSAO = h.hexdigest()[:8]
     posts = ler_posts()
-    indexaveis = ["/", "/graduacao/", "/pos-graduacao/", "/pos-graduacao/mba/", "/segunda-graduacao/", "/transferencia/", "/como-ingressar/", "/guia-de-cursos/", "/blog/", "/privacidade/"]
+    indexaveis = ["/", "/graduacao/", "/pos-graduacao/", "/pos-graduacao/mba/", "/segunda-graduacao/", "/transferencia/", "/como-ingressar/", "/guia-de-cursos/", CURTA_URL, "/blog/", "/privacidade/"]
     escrever("/", home(posts))
     for nivel in ("graduacao", "pos", "mba"):
         caminho, html_ = pagina_catalogo(nivel)
@@ -1127,6 +1192,7 @@ def main():
         caminho, html_ = pagina_jornada(tipo)
         escrever(caminho, html_)
     escrever("/guia-de-cursos/", pagina_guia())
+    escrever(CURTA_URL, pagina_curta())
     escrever("/blog/", blog_index(posts))
     for p in posts:
         escrever(f"/blog/{p['slug']}/", blog_post(p, posts))

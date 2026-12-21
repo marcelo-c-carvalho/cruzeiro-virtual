@@ -1719,7 +1719,7 @@
    "slug": "docencia-no-ensino-superior"
   },
   {
-   "nome": "Educação À Distância e Ambientes Virtuais",
+   "nome": "Educação à Distância e Ambientes Virtuais",
    "area": "Educação",
    "tipo": "Especialização",
    "meses": [
@@ -2166,7 +2166,7 @@
    "slug": "motricidade-e-desenvolvimento-motor-na-educacao-infantil"
   },
   {
-   "nome": "Neuroaprendizagem e Neuropsicologia Aplicada À Educação",
+   "nome": "Neuroaprendizagem e Neuropsicologia Aplicada à Educação",
    "area": "Educação",
    "tipo": "Especialização",
    "meses": [
@@ -2175,7 +2175,7 @@
    "slug": "neuroaprendizagem-e-neuropsicologia-aplicada-a-educacao"
   },
   {
-   "nome": "Neurociências Aplicada À Educação",
+   "nome": "Neurociências Aplicada à Educação",
    "area": "Educação",
    "tipo": "Especialização",
    "meses": [
@@ -3684,7 +3684,7 @@
    "slug": "neuropsicologia"
   },
   {
-   "nome": "Nutrição Aplicada À Estética",
+   "nome": "Nutrição Aplicada à Estética",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
    "meses": [
@@ -4102,7 +4102,7 @@
    "slug": "inovacao-em-negocios-e-desenvolvimento-de-iot"
   },
   {
-   "nome": "Inteligência Aplicada À Educação e Gestão do Conhecimento",
+   "nome": "Inteligência Aplicada à Educação e Gestão do Conhecimento",
    "area": "Tecnologia",
    "tipo": "Especialização",
    "meses": [
@@ -4402,7 +4402,7 @@
    "slug": "testes-de-software"
   },
   {
-   "nome": "Transformação Digital, Inovação e Dados Nos Negócios",
+   "nome": "Transformação Digital, Inovação e Dados nos Negócios",
    "area": "Tecnologia",
    "tipo": "Especialização",
    "meses": [
@@ -4423,152 +4423,5033 @@
  ],
  "profissionalizantes": [
   {
-   "nome": "Gestão do Transporte e Distribuição de Cargas",
-   "slug": "gestao-do-transporte-e-distribuicao-de-cargas"
+   "nome": "Auxiliar Jurídico",
+   "area": "Direito",
+   "meses": [
+    10
+   ],
+   "slug": "auxiliar-juridico"
+  },
+  {
+   "nome": "Auxiliar de Gestão Escolar",
+   "area": "Educação",
+   "meses": [
+    10
+   ],
+   "slug": "auxiliar-de-gestao-escolar"
+  },
+  {
+   "nome": "Auxiliar de Práticas Pedagógicas Inovadoras",
+   "area": "Educação",
+   "meses": [
+    10
+   ],
+   "slug": "auxiliar-de-praticas-pedagogicas-inovadoras"
   },
   {
    "nome": "Auxiliar de Tecnologias Educacionais",
-   "slug": "profissionalizante-de-auxiliar-de-tecnologias-educacionais"
-  },
-  {
-   "nome": "Atendente de Farmácia",
-   "slug": "atendente-de-farmacia"
-  },
-  {
-   "nome": "Auxiliar de Agronegócio",
-   "slug": "auxiliar-de-agronegocio"
-  },
-  {
-   "nome": "Gestão de Políticas Públicas",
-   "slug": "profissionalizante-de-gestao-de-politicas-publicas"
-  },
-  {
-   "nome": "Gestão em e-Commerce",
-   "slug": "profissionalizante-de-gestao-em-e-commerce"
-  },
-  {
-   "nome": "Planejamento e Gestão de Carreira",
-   "slug": "profissionalizante-de-planejamento-e-gestao-de-carreira"
+   "area": "Educação",
+   "meses": [
+    10
+   ],
+   "slug": "auxiliar-de-tecnologias-educacionais"
   },
   {
    "nome": "Assistente de Controle de Qualidade",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "assistente-de-controle-de-qualidade"
   },
   {
    "nome": "Auxiliar Administrativo",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "auxiliar-administrativo"
   },
   {
+   "nome": "Auxiliar de Agronegócio",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
+   "slug": "auxiliar-de-agronegocio"
+  },
+  {
    "nome": "Auxiliar de Contabilidade",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "auxiliar-de-contabilidade"
   },
   {
    "nome": "Auxiliar de Gerenciamento da Qualidade e Meio Ambiente",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "auxiliar-de-gerenciamento-da-qualidade-e-meio-ambiente"
   },
   {
    "nome": "Auxiliar de Gerenciamento Imobiliário",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "auxiliar-de-gerenciamento-imobiliario"
   },
   {
    "nome": "Auxiliar de Gestão de Marketing Digital",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "auxiliar-de-gestao-de-marketing-digital"
   },
   {
-   "nome": "Auxiliar de Gestão Escolar",
-   "slug": "auxiliar-de-gestao-escolar"
+   "nome": "Auxiliar de Gestão Estratégica de Empresas",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
+   "slug": "auxiliar-de-gestao-estrategica-de-empresas"
   },
   {
    "nome": "Auxiliar de Logística",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "auxiliar-de-logistica"
   },
   {
    "nome": "Auxiliar de Marketing",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "auxiliar-de-marketing"
   },
   {
-   "nome": "Auxiliar de Práticas Pedagógicas Inovadoras",
-   "slug": "auxiliar-de-praticas-pedagogicas-inovadoras"
-  },
-  {
    "nome": "Auxiliar de Recursos Humanos",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "auxiliar-de-recursos-humanos"
   },
   {
-   "nome": "Auxiliar Jurídico",
-   "slug": "auxiliar-juridico"
+   "nome": "Auxiliar de Treinamento e Desenvolvimento de Pessoas",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
+   "slug": "auxiliar-de-treinamento-e-desenvolvimento-de-pessoas"
   },
   {
    "nome": "Comércio Exterior",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "comercio-exterior"
   },
   {
    "nome": "Contabilidade Corporativa: Gestão e Tomada de Decisões",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "contabilidade-corporativa-gestao-e-tomada-de-decisoes"
   },
   {
    "nome": "Empreendedorismo",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "empreendedorismo"
   },
   {
    "nome": "Finanças Empresariais",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "financas-empresariais"
   },
   {
    "nome": "Gastronomia",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "gastronomia"
   },
   {
+   "nome": "Gestão da Qualidade e Produtividade",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
+   "slug": "gestao-da-qualidade-e-produtividade"
+  },
+  {
+   "nome": "Gestão de Políticas Públicas",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
+   "slug": "gestao-de-politicas-publicas"
+  },
+  {
    "nome": "Gestão de Processos Administrativos",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "gestao-de-processos-administrativos"
   },
   {
    "nome": "Gestão do Clima Organizacional e Cultura",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "gestao-do-clima-organizacional-e-cultura"
   },
   {
+   "nome": "Gestão do Transporte e Distribuição de Cargas",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
+   "slug": "gestao-do-transporte-e-distribuicao-de-cargas"
+  },
+  {
+   "nome": "Gestão em e-Commerce",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
+   "slug": "gestao-em-e-commerce"
+  },
+  {
    "nome": "Gestão Estratégica da Importação e Exportação",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "gestao-estrategica-da-importacao-e-exportacao"
   },
   {
-   "nome": "Infraestrutura em TI",
-   "slug": "infraestrutura-em-ti"
-  },
-  {
-   "nome": "Noções Básicas de Desenvolvimento de Sistema",
-   "slug": "nocoes-basicas-de-desenvolvimento-de-sistema"
-  },
-  {
    "nome": "Pesquisa de Mercado e Insights de Consumo",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "pesquisa-de-mercado-e-insights-de-consumo"
   },
   {
    "nome": "Planejamento e Controle de Produção",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "planejamento-e-controle-de-producao"
   },
   {
+   "nome": "Planejamento e Gestão de Carreira",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
+   "slug": "planejamento-e-gestao-de-carreira"
+  },
+  {
    "nome": "Planejamento Financeiro Pessoal",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "planejamento-financeiro-pessoal"
   },
   {
    "nome": "Projetos Comerciais",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "projetos-comerciais"
   },
   {
    "nome": "Secretariado Executivo",
+   "area": "Gestão e negócios",
+   "meses": [
+    10
+   ],
    "slug": "secretariado-executivo"
   },
   {
-   "nome": "Auxiliar de Treinamento e Desenvolvimento de Pessoas",
-   "slug": "auxiliar-de-treinamento-e-desenvolvimento-de-pessoas"
+   "nome": "Atendente de Farmácia",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    10
+   ],
+   "slug": "atendente-de-farmacia"
   },
   {
-   "nome": "Auxiliar de Gestão Estratégica de Empresas",
-   "slug": "auxiliar-de-gestao-estrategica-de-empresas"
+   "nome": "Infraestrutura em TI",
+   "area": "Tecnologia",
+   "meses": [
+    10
+   ],
+   "slug": "infraestrutura-em-ti"
   },
   {
-   "nome": "Gestão da Qualidade e Produtividade",
-   "slug": "gestao-da-qualidade-e-produtividade"
+   "nome": "Noções Básicas de Desenvolvimento de Sistema",
+   "area": "Tecnologia",
+   "meses": [
+    10
+   ],
+   "slug": "nocoes-basicas-de-desenvolvimento-de-sistema"
+  }
+ ],
+ "aperfeicoamento": [
+  {
+   "nome": "Analista de Gestão Escolar",
+   "area": "Educação",
+   "meses": [
+    6
+   ],
+   "slug": "analista-de-gestao-escolar"
+  },
+  {
+   "nome": "Auxiliar de Secretaria Escolar",
+   "area": "Educação",
+   "meses": [
+    6
+   ],
+   "slug": "auxiliar-de-secretaria-escolar"
+  },
+  {
+   "nome": "Práticas Pedagógicas na Educação a Distância",
+   "area": "Educação",
+   "meses": [
+    6
+   ],
+   "slug": "praticas-pedagogicas-na-educacao-a-distancia"
+  },
+  {
+   "nome": "Recreação, Lazer e Monitoria",
+   "area": "Educação",
+   "meses": [
+    6
+   ],
+   "slug": "recreacao-lazer-e-monitoria"
+  },
+  {
+   "nome": "Tecnologias Assistivas Aplicadas à Educação",
+   "area": "Educação",
+   "meses": [
+    6
+   ],
+   "slug": "tecnologias-assistivas-aplicadas-a-educacao"
+  },
+  {
+   "nome": "Analista de Marketing Digital",
+   "area": "Gestão e negócios",
+   "meses": [
+    6
+   ],
+   "slug": "analista-de-marketing-digital"
+  },
+  {
+   "nome": "Analista de Mercado Imobiliário",
+   "area": "Gestão e negócios",
+   "meses": [
+    6
+   ],
+   "slug": "analista-de-mercado-imobiliario"
+  },
+  {
+   "nome": "Assistente Fiscal",
+   "area": "Gestão e negócios",
+   "meses": [
+    6
+   ],
+   "slug": "assistente-fiscal"
+  },
+  {
+   "nome": "Atendimento ao Cliente",
+   "area": "Gestão e negócios",
+   "meses": [
+    6
+   ],
+   "slug": "atendimento-ao-cliente"
+  },
+  {
+   "nome": "Auxiliar de Administração de Condomínios",
+   "area": "Gestão e negócios",
+   "meses": [
+    6
+   ],
+   "slug": "auxiliar-de-administracao-de-condominios"
+  },
+  {
+   "nome": "Auxiliar de Design Gráfico",
+   "area": "Gestão e negócios",
+   "meses": [
+    6
+   ],
+   "slug": "auxiliar-de-design-grafico"
+  },
+  {
+   "nome": "Auxiliar de Serviços Logísticos",
+   "area": "Gestão e negócios",
+   "meses": [
+    6
+   ],
+   "slug": "auxiliar-de-servicos-logisticos"
+  },
+  {
+   "nome": "Auxiliar em Seguros",
+   "area": "Gestão e negócios",
+   "meses": [
+    6
+   ],
+   "slug": "auxiliar-em-seguros"
+  },
+  {
+   "nome": "Auxiliar Financeiro",
+   "area": "Gestão e negócios",
+   "meses": [
+    6
+   ],
+   "slug": "auxiliar-financeiro"
+  },
+  {
+   "nome": "Cozinha Internacional",
+   "area": "Gestão e negócios",
+   "meses": [
+    6
+   ],
+   "slug": "cozinha-internacional"
+  },
+  {
+   "nome": "Mídias Digitais",
+   "area": "Gestão e negócios",
+   "meses": [
+    6
+   ],
+   "slug": "midias-digitais"
+  },
+  {
+   "nome": "Sucesso do Cliente",
+   "area": "Gestão e negócios",
+   "meses": [
+    6
+   ],
+   "slug": "sucesso-do-cliente"
+  },
+  {
+   "nome": "Assistente em Primeiros Socorros",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    6
+   ],
+   "slug": "assistente-em-primeiros-socorros"
+  },
+  {
+   "nome": "Auxiliar de Análises Clínicas",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    6
+   ],
+   "slug": "auxiliar-de-analises-clinicas"
+  },
+  {
+   "nome": "Auxiliar Veterinário",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    6
+   ],
+   "slug": "auxiliar-veterinario"
+  },
+  {
+   "nome": "Beleza e Bem Estar",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    6
+   ],
+   "slug": "beleza-e-bem-estar"
+  },
+  {
+   "nome": "Nutrição Aplicada à Estética",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    6
+   ],
+   "slug": "nutricao-aplicada-a-estetica"
+  },
+  {
+   "nome": "Nutrição Esportiva",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    6
+   ],
+   "slug": "nutricao-esportiva"
+  },
+  {
+   "nome": "Nutrição Funcional",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    6
+   ],
+   "slug": "nutricao-funcional"
+  },
+  {
+   "nome": "Técnicas de Maquiagem",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    6
+   ],
+   "slug": "tecnicas-de-maquiagem"
+  },
+  {
+   "nome": "Auxiliar de Eventos",
+   "area": "Tecnologia",
+   "meses": [
+    6
+   ],
+   "slug": "auxiliar-de-eventos"
+  },
+  {
+   "nome": "Auxiliar em Informática",
+   "area": "Tecnologia",
+   "meses": [
+    6
+   ],
+   "slug": "auxiliar-em-informatica"
+  },
+  {
+   "nome": "Manutenção de Computadores e Celulares",
+   "area": "Tecnologia",
+   "meses": [
+    6
+   ],
+   "slug": "manutencao-de-computadores-e-celulares"
+  }
+ ],
+ "cursos_curtos": [
+  {
+   "nome": "Argumentação Jurídica: Direitos Fundamentais",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "argumentacao-juridica-direitos-fundamentais"
+  },
+  {
+   "nome": "Auditoria e Compliance de Sistemas de IA",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "auditoria-e-compliance-de-sistemas-de-ia"
+  },
+  {
+   "nome": "Contratos Eletrônicos: Aspectos Gerais",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "contratos-eletronicos-aspectos-gerais"
+  },
+  {
+   "nome": "Curso Preparatório Intensivo - Exame da Ordem dos Advogados do Brasil",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "curso-preparatorio-intensivo-exame-da-ordem-dos-advogados-do-brasil"
+  },
+  {
+   "nome": "Direito Ambiental: Aspectos Relevantes",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "direito-ambiental-aspectos-relevantes"
+  },
+  {
+   "nome": "Direito Aplicado à Arte",
+   "area": "Direito",
+   "meses": [
+    3
+   ],
+   "slug": "direito-aplicado-a-arte"
+  },
+  {
+   "nome": "Direito Constitucional: Estudo das Normas no Tempo",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "direito-constitucional-estudo-das-normas-no-tempo"
+  },
+  {
+   "nome": "Direito das Sucessões",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "direito-das-sucessoes"
+  },
+  {
+   "nome": "Direito do Consumidor e Propagandas na Internet",
+   "area": "Direito",
+   "meses": [
+    3
+   ],
+   "slug": "direito-do-consumidor-e-propagandas-na-internet"
+  },
+  {
+   "nome": "Direito do Consumidor: Teoria e Prática",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "direito-do-consumidor-teoria-e-pratica"
+  },
+  {
+   "nome": "Direito e Diversidade",
+   "area": "Direito",
+   "meses": [
+    3
+   ],
+   "slug": "direito-e-diversidade"
+  },
+  {
+   "nome": "Direito Financeiro: Aspectos Principais",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "direito-financeiro-aspectos-principais"
+  },
+  {
+   "nome": "Direito Imobiliário",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "direito-imobiliario"
+  },
+  {
+   "nome": "Ética e Direito: Teoria e Prática",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "etica-e-direito-teoria-e-pratica"
+  },
+  {
+   "nome": "Gestão Condominial: Uma Visão Jurídica",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-condominial-uma-visao-juridica"
+  },
+  {
+   "nome": "Imputabilidade Penal no Brasil: Aspectos Legais",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "imputabilidade-penal-no-brasil-aspectos-legais"
+  },
+  {
+   "nome": "Inclusão Social e Direitos das Mulheres",
+   "area": "Direito",
+   "meses": [
+    3
+   ],
+   "slug": "inclusao-social-e-direitos-das-mulheres"
+  },
+  {
+   "nome": "Introdução ao Estudo do Direito: Objeto e Uma Finalidade",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "introducao-ao-estudo-do-direito-objeto-e-uma-finalidade"
+  },
+  {
+   "nome": "Jurisdição no Processo Civil: Conceitos e Práticas",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "jurisdicao-no-processo-civil-conceitos-e-praticas"
+  },
+  {
+   "nome": "Lei Geral de Proteção de Dados - Lgbd Aplicada às Relações Trabalhistas",
+   "area": "Direito",
+   "meses": [
+    3
+   ],
+   "slug": "lei-geral-de-protecao-de-dados-lgbd-aplicada-as-relacoes-trabalhistas"
+  },
+  {
+   "nome": "Lei Geral de Proteção de Dados (LGPD) e a Tutela Jurisdicional dos Dados",
+   "area": "Direito",
+   "meses": [
+    3
+   ],
+   "slug": "lei-geral-de-protecao-de-dados-lgpd-e-a-tutela-jurisdicional-dos-dados"
+  },
+  {
+   "nome": "Leis Penais no Tempo e no Espaço",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "leis-penais-no-tempo-e-no-espaco"
+  },
+  {
+   "nome": "Prática Jurídica Administrativa: Módulo Básico",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "pratica-juridica-administrativa-modulo-basico"
+  },
+  {
+   "nome": "Prática Jurídica Penal: da Ação Penal à Sentença",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "pratica-juridica-penal-da-acao-penal-a-sentenca"
+  },
+  {
+   "nome": "Prática Jurídica Penal: do Inquérito à Audiência de Custódia",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "pratica-juridica-penal-do-inquerito-a-audiencia-de-custodia"
+  },
+  {
+   "nome": "Prática Jurídica Penal – dos Recursos à Execução Penal",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "pratica-juridica-penal-dos-recursos-a-execucao-penal"
+  },
+  {
+   "nome": "Recursos Ambientais e Poluição",
+   "area": "Direito",
+   "meses": [
+    3
+   ],
+   "slug": "recursos-ambientais-e-poluicao"
+  },
+  {
+   "nome": "Responsabilidade Civil",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "responsabilidade-civil"
+  },
+  {
+   "nome": "Responsabilidade Civil no Código de Defesa do Consumidor",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "responsabilidade-civil-no-codigo-de-defesa-do-consumidor"
+  },
+  {
+   "nome": "Síndico Condominial: Aspectos Jurídicos na Gestão de Condomínios",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "sindico-condominial-aspectos-juridicos-na-gestao-de-condominios"
+  },
+  {
+   "nome": "Sistema de Proteção ao Consumidor: Princípios e Regras",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "sistema-de-protecao-ao-consumidor-principios-e-regras"
+  },
+  {
+   "nome": "Solução de Lacunas Jurídicas",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "solucao-de-lacunas-juridicas"
+  },
+  {
+   "nome": "Teoria Geral das Provas no Processo Penal",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "teoria-geral-das-provas-no-processo-penal"
+  },
+  {
+   "nome": "Tratados Internacionais: Teoria e Prática",
+   "area": "Direito",
+   "meses": [
+    2
+   ],
+   "slug": "tratados-internacionais-teoria-e-pratica"
+  },
+  {
+   "nome": "A Contrução do Conhecimento Sob Ótica Lúdica",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "a-contrucao-do-conhecimento-sob-otica-ludica"
+  },
+  {
+   "nome": "A Criança e a Interação com o Meio",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "a-crianca-e-a-interacao-com-o-meio"
+  },
+  {
+   "nome": "A Criança e a Matemática",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "a-crianca-e-a-matematica"
+  },
+  {
+   "nome": "A Experimentação no Ensino de Química",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "a-experimentacao-no-ensino-de-quimica"
+  },
+  {
+   "nome": "A Física Clássica no Cotidiano",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "a-fisica-classica-no-cotidiano"
+  },
+  {
+   "nome": "A Linguagem Escrita Sob a Ótica da Psicologia Cognitiva",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "a-linguagem-escrita-sob-a-otica-da-psicologia-cognitiva"
+  },
+  {
+   "nome": "A Linguagem na Elaboração de Materiais para a Educação à Distância",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "a-linguagem-na-elaboracao-de-materiais-para-a-educacao-a-distancia"
+  },
+  {
+   "nome": "A Metalinguagem e a Aprendizagem da Língua Escrita",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "a-metalinguagem-e-a-aprendizagem-da-lingua-escrita"
+  },
+  {
+   "nome": "A Netqueta e Seus Usos nos Ambientes Virtuais",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "a-netqueta-e-seus-usos-nos-ambientes-virtuais"
+  },
+  {
+   "nome": "A Pedagogia do Brincar",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "a-pedagogia-do-brincar"
+  },
+  {
+   "nome": "A Produção de Material Didático e Direitos Autorais em EAD",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "a-producao-de-material-didatico-e-direitos-autorais-em-ead"
+  },
+  {
+   "nome": "A Psicologia Cognitiva no Ensino Infantil",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "a-psicologia-cognitiva-no-ensino-infantil"
+  },
+  {
+   "nome": "Abordagem Didático-Pedagógica do Esporte",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "abordagem-didatico-pedagogica-do-esporte"
+  },
+  {
+   "nome": "Alfabetização e Letramento",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "alfabetizacao-e-letramento"
+  },
+  {
+   "nome": "Alfabetização e Letramento e os Gêneros Textuais",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "alfabetizacao-e-letramento-e-os-generos-textuais"
+  },
+  {
+   "nome": "Altas Habilidades e Superdotação",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "altas-habilidades-e-superdotacao"
+  },
+  {
+   "nome": "Ambientes Virtuais de Aprendizagem e as Suas Caracterísiticas Principais",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "ambientes-virtuais-de-aprendizagem-e-as-suas-caracterisiticas-principais"
+  },
+  {
+   "nome": "Ambientes Virtuais e Analytics na Educação: Conceitos, Reflexões e Produção",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "ambientes-virtuais-e-analytics-na-educacao-conceitos-reflexoes-e-producao"
+  },
+  {
+   "nome": "Aprendizagem Baseada em Projetos",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "aprendizagem-baseada-em-projetos"
+  },
+  {
+   "nome": "Atividades Investigativas no Ensino de Química",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "atividades-investigativas-no-ensino-de-quimica"
+  },
+  {
+   "nome": "Avaliação Diagnóstica",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "avaliacao-diagnostica"
+  },
+  {
+   "nome": "Avaliação Formativa",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "avaliacao-formativa"
+  },
+  {
+   "nome": "Avaliação por Meio de Portfólios",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "avaliacao-por-meio-de-portfolios"
+  },
+  {
+   "nome": "Bncc: Área de Linguagens e Língua Portuguesa",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "bncc-area-de-linguagens-e-lingua-portuguesa"
+  },
+  {
+   "nome": "Braille e os Símbolos Usados em Outros Idiomas",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "braille-e-os-simbolos-usados-em-outros-idiomas"
+  },
+  {
+   "nome": "Campo de Atuação do Profissional da Psicopedagogia",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "campo-de-atuacao-do-profissional-da-psicopedagogia"
+  },
+  {
+   "nome": "Ciência e Conhecimento Científico",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "ciencia-e-conhecimento-cientifico"
+  },
+  {
+   "nome": "Competências e Habilidades para o Ensino das Ciências Biológicas",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "competencias-e-habilidades-para-o-ensino-das-ciencias-biologicas"
+  },
+  {
+   "nome": "Compreensão Oral em Língua Inglesa",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "compreensao-oral-em-lingua-inglesa"
+  },
+  {
+   "nome": "Comunicação e Escrita",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "comunicacao-e-escrita"
+  },
+  {
+   "nome": "Concepções do Ensino de Geografia",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "concepcoes-do-ensino-de-geografia"
+  },
+  {
+   "nome": "Criatividade e Estilo na Escrita Literária",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "criatividade-e-estilo-na-escrita-literaria"
+  },
+  {
+   "nome": "Currículo Lattes:da Elaboração à Atualização",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "curriculo-lattes-da-elaboracao-a-atualizacao"
+  },
+  {
+   "nome": "Design Thinking",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "design-thinking"
+  },
+  {
+   "nome": "Didática e Metodologias Ativas",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "didatica-e-metodologias-ativas"
+  },
+  {
+   "nome": "Didática e Planejamento Educacional",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "didatica-e-planejamento-educacional"
+  },
+  {
+   "nome": "Diferentes Tecnologias para o Uso na EAD",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "diferentes-tecnologias-para-o-uso-na-ead"
+  },
+  {
+   "nome": "Direitos Humanos com Enfâse ao Estudo da Diversidade",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "direitos-humanos-com-enfase-ao-estudo-da-diversidade"
+  },
+  {
+   "nome": "Educação a Distância",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "educacao-a-distancia"
+  },
+  {
+   "nome": "Educação Ambiental na Prática",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "educacao-ambiental-na-pratica"
+  },
+  {
+   "nome": "Educação Ambiental: Práticas Interdisciplinares para o Estudo do Meio",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "educacao-ambiental-praticas-interdisciplinares-para-o-estudo-do-meio"
+  },
+  {
+   "nome": "Educação de Jovens e Adultos",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "educacao-de-jovens-e-adultos"
+  },
+  {
+   "nome": "Educação e Psicomotricidade",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "educacao-e-psicomotricidade"
+  },
+  {
+   "nome": "Educação e Tecnologias Digitais",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "educacao-e-tecnologias-digitais"
+  },
+  {
+   "nome": "Educação Física e a Prática Pedagógica",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "educacao-fisica-e-a-pratica-pedagogica"
+  },
+  {
+   "nome": "Educação Física e as Novas Abordagens Pedagógicas",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "educacao-fisica-e-as-novas-abordagens-pedagogicas"
+  },
+  {
+   "nome": "Educação Física, Escola, Cultura e Sociedade",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "educacao-fisica-escola-cultura-e-sociedade"
+  },
+  {
+   "nome": "Educação Inclusiva",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "educacao-inclusiva"
+  },
+  {
+   "nome": "Educomunicação",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "educomunicacao"
+  },
+  {
+   "nome": "Elaboração de Apresentações",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "elaboracao-de-apresentacoes"
+  },
+  {
+   "nome": "Ensino em Filosofia: Ciência e Sociedade",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "ensino-em-filosofia-ciencia-e-sociedade"
+  },
+  {
+   "nome": "Ensino em Filosofia: Reflexoes Sobre a Felicidade",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "ensino-em-filosofia-reflexoes-sobre-a-felicidade"
+  },
+  {
+   "nome": "Ensino por Competências",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "ensino-por-competencias"
+  },
+  {
+   "nome": "Estilos de Aprendizagem e as Diferentes Possibilidades de Interação em EAD",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "estilos-de-aprendizagem-e-as-diferentes-possibilidades-de-interacao-em-ead"
+  },
+  {
+   "nome": "Estratégias Inovadoras na Gestão Escolar",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "estrategias-inovadoras-na-gestao-escolar"
+  },
+  {
+   "nome": "Estudo da Cultura Esportiva",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "estudo-da-cultura-esportiva"
+  },
+  {
+   "nome": "Ferramentas de Learning Analytics",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "ferramentas-de-learning-analytics"
+  },
+  {
+   "nome": "Física Clássica: Princípios de Eletromagnetismo e Óptica",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "fisica-classica-principios-de-eletromagnetismo-e-optica"
+  },
+  {
+   "nome": "Física Clássica: Princípios de Mecânica, Ondas e Termodinâmica",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "fisica-classica-principios-de-mecanica-ondas-e-termodinamica"
+  },
+  {
+   "nome": "Fotografia de Retrato, Book e Newborn",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "fotografia-de-retrato-book-e-newborn"
+  },
+  {
+   "nome": "Fundamentos da Língua Espanhola",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "fundamentos-da-lingua-espanhola"
+  },
+  {
+   "nome": "Fundamentos de Mecânica Quântica, Relatividade e Cosmologia",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "fundamentos-de-mecanica-quantica-relatividade-e-cosmologia"
+  },
+  {
+   "nome": "Fundamentos de Química Aplicada ao Ensino",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "fundamentos-de-quimica-aplicada-ao-ensino"
+  },
+  {
+   "nome": "Fundamentos do Inglês",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "fundamentos-do-ingles"
+  },
+  {
+   "nome": "Fundamentos do Learning Design",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "fundamentos-do-learning-design"
+  },
+  {
+   "nome": "Geografia e Educação Ambiental Sob a Ótica Interdisciplinar",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "geografia-e-educacao-ambiental-sob-a-otica-interdisciplinar"
+  },
+  {
+   "nome": "Gestão de Documentos e Registro Escolar",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-de-documentos-e-registro-escolar"
+  },
+  {
+   "nome": "Gestão de Projetos Educacionais",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-de-projetos-educacionais"
+  },
+  {
+   "nome": "Gestão Educacional e Empreendedorismo em Gestão Escolar",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-educacional-e-empreendedorismo-em-gestao-escolar"
+  },
+  {
+   "nome": "Gestão Escolar",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-escolar"
+  },
+  {
+   "nome": "Gestão Escolar e Análise de Dados",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-escolar-e-analise-de-dados"
+  },
+  {
+   "nome": "Gestão Escolar e Empreendedorismo",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-escolar-e-empreendedorismo"
+  },
+  {
+   "nome": "Gestão Escolar e Planejamento Financeiro",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-escolar-e-planejamento-financeiro"
+  },
+  {
+   "nome": "Gestão Escolar Envolvendo Gestão de Pessoas e de Projetos",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-escolar-envolvendo-gestao-de-pessoas-e-de-projetos"
+  },
+  {
+   "nome": "Gestão Financeira em Gestão Escolar",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-financeira-em-gestao-escolar"
+  },
+  {
+   "nome": "Habilidades e Competencias na Educação Basica",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "habilidades-e-competencias-na-educacao-basica"
+  },
+  {
+   "nome": "Habilidades Psicológicas no Esporte",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "habilidades-psicologicas-no-esporte"
+  },
+  {
+   "nome": "História do Cristianismo: Origem à Reforma",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "historia-do-cristianismo-origem-a-reforma"
+  },
+  {
+   "nome": "IA com Um Sistema de Apoio à Decisão Psicopedagógica",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "ia-com-um-sistema-de-apoio-a-decisao-psicopedagogica"
+  },
+  {
+   "nome": "IA Generativa e Agêntica na Educação: da Teoria à Prática Docente com Tpack e Bncc",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "ia-generativa-e-agentica-na-educacao-da-teoria-a-pratica-docente-com-tpack-e-bncc"
+  },
+  {
+   "nome": "IA na Análise de Dificuldades de Aprendizagem",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "ia-na-analise-de-dificuldades-de-aprendizagem"
+  },
+  {
+   "nome": "Interdisciplinaridade e Educação Ambiental",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "interdisciplinaridade-e-educacao-ambiental"
+  },
+  {
+   "nome": "Learning Analytics",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "learning-analytics"
+  },
+  {
+   "nome": "Learning Design",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "learning-design"
+  },
+  {
+   "nome": "Leitura, Análise e Interpretação de Textos",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "leitura-analise-e-interpretacao-de-textos"
+  },
+  {
+   "nome": "Leitura e Escrita Acadêmica",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "leitura-e-escrita-academica"
+  },
+  {
+   "nome": "Leitura e Escrita e os Contextos de Alfabetização e Letramento",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "leitura-e-escrita-e-os-contextos-de-alfabetizacao-e-letramento"
+  },
+  {
+   "nome": "Leitura e Escrita no Processo de Alfabetização",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "leitura-e-escrita-no-processo-de-alfabetizacao"
+  },
+  {
+   "nome": "Leitura e Escrita para a Atuação Academica e Profissional",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "leitura-e-escrita-para-a-atuacao-academica-e-profissional"
+  },
+  {
+   "nome": "Libras e a Língua Portuguesa",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "libras-e-a-lingua-portuguesa"
+  },
+  {
+   "nome": "Língua Portuguesa e Prática Docente: a Educação em Novos Tempos e Espaços",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "lingua-portuguesa-e-pratica-docente-a-educacao-em-novos-tempos-e-espacos"
+  },
+  {
+   "nome": "Linguagens no Ensino Fundamental de Nove Anos",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "linguagens-no-ensino-fundamental-de-nove-anos"
+  },
+  {
+   "nome": "Linguística Textual e Ensino",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "linguistica-textual-e-ensino"
+  },
+  {
+   "nome": "Literatura Infantojuvenil",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "literatura-infantojuvenil"
+  },
+  {
+   "nome": "Matemática no Ensino Fundamental de Nove Anos",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "matematica-no-ensino-fundamental-de-nove-anos"
+  },
+  {
+   "nome": "Material Didático no Ensino de Letras",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "material-didatico-no-ensino-de-letras"
+  },
+  {
+   "nome": "Mecanismos de Coesão e Coerência Textual",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "mecanismos-de-coesao-e-coerencia-textual"
+  },
+  {
+   "nome": "Metodologias Ativas e a Aprendizagem Significativa",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "metodologias-ativas-e-a-aprendizagem-significativa"
+  },
+  {
+   "nome": "Metodologias Ativas no Ensino de Geografia: BNCC e os Anos Finais do Ensino Fundamental",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "metodologias-ativas-no-ensino-de-geografia-bncc-e-os-anos-finais-do-ensino-fundamental"
+  },
+  {
+   "nome": "Métodos de Alfabetização",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "metodos-de-alfabetizacao"
+  },
+  {
+   "nome": "Monografia",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "monografia"
+  },
+  {
+   "nome": "Necessidades Educacionais de Alunos com Deficiência",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "necessidades-educacionais-de-alunos-com-deficiencia"
+  },
+  {
+   "nome": "O Brincar e a Brinquedoteca",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "o-brincar-e-a-brinquedoteca"
+  },
+  {
+   "nome": "O Brincar no Ensino Fundamental de Nove Anos",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "o-brincar-no-ensino-fundamental-de-nove-anos"
+  },
+  {
+   "nome": "O Desenho na Psicopedagogia",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "o-desenho-na-psicopedagogia"
+  },
+  {
+   "nome": "O Docente de Química e as Diretrizes Curriculares Nacionais",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "o-docente-de-quimica-e-as-diretrizes-curriculares-nacionais"
+  },
+  {
+   "nome": "O Papel da Gestão Escolar na Definição de Projetos Educacionais",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "o-papel-da-gestao-escolar-na-definicao-de-projetos-educacionais"
+  },
+  {
+   "nome": "Oficina de Texto em Inglês Avançado",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "oficina-de-texto-em-ingles-avancado"
+  },
+  {
+   "nome": "Oficina de Tradução, Versão e Interpretação em Inglês",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "oficina-de-traducao-versao-e-interpretacao-em-ingles"
+  },
+  {
+   "nome": "Os Biomas Brasileiros",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "os-biomas-brasileiros"
+  },
+  {
+   "nome": "Os Desafios da Aprendização Infantil no Século Xxi",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "os-desafios-da-aprendizacao-infantil-no-seculo-xxi"
+  },
+  {
+   "nome": "Os Diferentes Atores da Ação Pedagógica em EAD",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "os-diferentes-atores-da-acao-pedagogica-em-ead"
+  },
+  {
+   "nome": "Os Diferentes Gêneros Textuais Acadêmicos",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "os-diferentes-generos-textuais-academicos"
+  },
+  {
+   "nome": "Pedagogia do Esporte Aplicada às Práticas Inclusivas",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "pedagogia-do-esporte-aplicada-as-praticas-inclusivas"
+  },
+  {
+   "nome": "Planejamento, Pesquisa e Projeto de Pesquisa",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "planejamento-pesquisa-e-projeto-de-pesquisa"
+  },
+  {
+   "nome": "Políticas Públicas e Legislação Educacional Escolar",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "politicas-publicas-e-legislacao-educacional-escolar"
+  },
+  {
+   "nome": "Práticas Educativas em História no Ensino Fundamental",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "praticas-educativas-em-historia-no-ensino-fundamental"
+  },
+  {
+   "nome": "Práticas Educativas em Química Geral e Inorgânica",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "praticas-educativas-em-quimica-geral-e-inorganica"
+  },
+  {
+   "nome": "Práticas Educativas em Sociologia",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "praticas-educativas-em-sociologia"
+  },
+  {
+   "nome": "Práticas Pedagógicas em Educação Física na Educação Infantil",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "praticas-pedagogicas-em-educacao-fisica-na-educacao-infantil"
+  },
+  {
+   "nome": "Principais Abordagens Sobre a Aprendizagem",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "principais-abordagens-sobre-a-aprendizagem"
+  },
+  {
+   "nome": "Processos Pedagógicos nos Esportes Coletivos",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "processos-pedagogicos-nos-esportes-coletivos"
+  },
+  {
+   "nome": "Produção de Material Didático e Recursos Educacionais",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "producao-de-material-didatico-e-recursos-educacionais"
+  },
+  {
+   "nome": "Produção de Textos na Esfera Profissional",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "producao-de-textos-na-esfera-profissional"
+  },
+  {
+   "nome": "Projetos e Produção de Conhecimentos Coletivos",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "projetos-e-producao-de-conhecimentos-coletivos"
+  },
+  {
+   "nome": "Promoção de Saúde na Escola",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "promocao-de-saude-na-escola"
+  },
+  {
+   "nome": "Propostas de Experimentos de Química para Ensino Médio",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "propostas-de-experimentos-de-quimica-para-ensino-medio"
+  },
+  {
+   "nome": "Recreação e Lazer",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "recreacao-e-lazer"
+  },
+  {
+   "nome": "Recursos Digitais Abertos e Objetos de Aprendizagem em EAD",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "recursos-digitais-abertos-e-objetos-de-aprendizagem-em-ead"
+  },
+  {
+   "nome": "Recursos Pedagógicos e a Aprendizagem de Química",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "recursos-pedagogicos-e-a-aprendizagem-de-quimica"
+  },
+  {
+   "nome": "Senso Comum e Conhecimento Científico",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "senso-comum-e-conhecimento-cientifico"
+  },
+  {
+   "nome": "Técnicas de Pesquisa",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "tecnicas-de-pesquisa"
+  },
+  {
+   "nome": "Tecnologias Assistivas",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "tecnologias-assistivas"
+  },
+  {
+   "nome": "Tendências Metodológicas Contemporâneas em Educação Matemática",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "tendencias-metodologicas-contemporaneas-em-educacao-matematica"
+  },
+  {
+   "nome": "Teorias e Práticas Educativas Inovadoras em Geografia e em Educação Ambiental",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "teorias-e-praticas-educativas-inovadoras-em-geografia-e-em-educacao-ambiental"
+  },
+  {
+   "nome": "Textos Fundamentais da Literatura Universal",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "textos-fundamentais-da-literatura-universal"
+  },
+  {
+   "nome": "Tutoria e Aprendizagem em Ambientes Virtuais",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "tutoria-e-aprendizagem-em-ambientes-virtuais"
+  },
+  {
+   "nome": "Tutoria e EAD: Diferentes Formas de Interação",
+   "area": "Educação",
+   "meses": [
+    2
+   ],
+   "slug": "tutoria-e-ead-diferentes-formas-de-interacao"
+  },
+  {
+   "nome": "Vozes da Literatura Brasileira: Um Diálogo Essencial",
+   "area": "Educação",
+   "meses": [
+    3
+   ],
+   "slug": "vozes-da-literatura-brasileira-um-dialogo-essencial"
+  },
+  {
+   "nome": "Administração Condominial",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "administracao-condominial"
+  },
+  {
+   "nome": "Automação de Processos Industriais",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "automacao-de-processos-industriais"
+  },
+  {
+   "nome": "Ciclo Pdca e o Masp",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "ciclo-pdca-e-o-masp"
+  },
+  {
+   "nome": "Concorrência Empresarial e Compliance",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "concorrencia-empresarial-e-compliance"
+  },
+  {
+   "nome": "Conforto Térmico no Design de Interiores",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "conforto-termico-no-design-de-interiores"
+  },
+  {
+   "nome": "Design Contemporâneo",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "design-contemporaneo"
+  },
+  {
+   "nome": "Diretrizes de Segurança do Trabalho",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "diretrizes-de-seguranca-do-trabalho"
+  },
+  {
+   "nome": "Eficiência Energética",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "eficiencia-energetica"
+  },
+  {
+   "nome": "Engenharia e Gestão de Sistemas Complexos",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "engenharia-e-gestao-de-sistemas-complexos"
+  },
+  {
+   "nome": "Entradas e Saídas Digitais na Robótica",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "entradas-e-saidas-digitais-na-robotica"
+  },
+  {
+   "nome": "Fontes Alternativas de Energia",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "fontes-alternativas-de-energia"
+  },
+  {
+   "nome": "Fundamentos da Engenharia Ambiental",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "fundamentos-da-engenharia-ambiental"
+  },
+  {
+   "nome": "Fundamentos de Estatística",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "fundamentos-de-estatistica"
+  },
+  {
+   "nome": "Gerenciamento de Manutenção: Organização, Planejamento e Controle",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "gerenciamento-de-manutencao-organizacao-planejamento-e-controle"
+  },
+  {
+   "nome": "Gerenciamento de Resíduos Sólidos",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "gerenciamento-de-residuos-solidos"
+  },
+  {
+   "nome": "Gestão de Obras",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-de-obras"
+  },
+  {
+   "nome": "Gestão de Obras: Administração de Materiais",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-de-obras-administracao-de-materiais"
+  },
+  {
+   "nome": "Gestão de Obras: Administração de Pessoal",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-de-obras-administracao-de-pessoal"
+  },
+  {
+   "nome": "Gestão de Operações de Exportação e Importação em Gestão de Serviços",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-de-operacoes-de-exportacao-e-importacao-em-gestao-de-servicos"
+  },
+  {
+   "nome": "Gestão do Consumo da Energia",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-do-consumo-da-energia"
+  },
+  {
+   "nome": "Gestão do Custo de Obras",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-do-custo-de-obras"
+  },
+  {
+   "nome": "IA para Detecção de Intrusão e Anomalias",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "ia-para-deteccao-de-intrusao-e-anomalias"
+  },
+  {
+   "nome": "IA para Gestão de Resíduos e Economia Circular",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "ia-para-gestao-de-residuos-e-economia-circular"
+  },
+  {
+   "nome": "Implantação do Canteiro de Obras",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "implantacao-do-canteiro-de-obras"
+  },
+  {
+   "nome": "Indústria 4.0",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "industria-4-0"
+  },
+  {
+   "nome": "Jardinagem no Design de Interiores",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "jardinagem-no-design-de-interiores"
+  },
+  {
+   "nome": "Licenciamento Ambiental e Avaliação de Impactos Ambientais de Edificações",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "licenciamento-ambiental-e-avaliacao-de-impactos-ambientais-de-edificacoes"
+  },
+  {
+   "nome": "Monitoramento e Melhoria do Produto",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "monitoramento-e-melhoria-do-produto"
+  },
+  {
+   "nome": "O Pensamento Enxuto",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "o-pensamento-enxuto"
+  },
+  {
+   "nome": "Patologia das Construções",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "patologia-das-construcoes"
+  },
+  {
+   "nome": "Resistência dos Materiais Aplicados a Arquitetura",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "resistencia-dos-materiais-aplicados-a-arquitetura"
+  },
+  {
+   "nome": "Sensores para Projetos Arduino",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "sensores-para-projetos-arduino"
+  },
+  {
+   "nome": "Sustentabilidade e Jardinagem",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "sustentabilidade-e-jardinagem"
+  },
+  {
+   "nome": "Técnicas em Gestão da Manutenção",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "tecnicas-em-gestao-da-manutencao"
+  },
+  {
+   "nome": "Tecnologias em Iluminação de Ambientes Internos e Eficiência Energética",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "tecnologias-em-iluminacao-de-ambientes-internos-e-eficiencia-energetica"
+  },
+  {
+   "nome": "Tecnologias para o Uso Racional da Água",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "tecnologias-para-o-uso-racional-da-agua"
+  },
+  {
+   "nome": "Transporte e Movimentação de Cargas em Obras",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "transporte-e-movimentacao-de-cargas-em-obras"
+  },
+  {
+   "nome": "Uso Racional da Água",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    2
+   ],
+   "slug": "uso-racional-da-agua"
+  },
+  {
+   "nome": "Ventilação Natural e Mecânica de Ambientes no Projeto de Interiores",
+   "area": "Engenharia e arquitetura",
+   "meses": [
+    3
+   ],
+   "slug": "ventilacao-natural-e-mecanica-de-ambientes-no-projeto-de-interiores"
+  },
+  {
+   "nome": "A Formação da Cozinha Brasileira",
+   "area": "Gastronomia",
+   "meses": [
+    2
+   ],
+   "slug": "a-formacao-da-cozinha-brasileira"
+  },
+  {
+   "nome": "Cozinha Contemporânea",
+   "area": "Gastronomia",
+   "meses": [
+    2
+   ],
+   "slug": "cozinha-contemporanea"
+  },
+  {
+   "nome": "Cozinha da Ásia",
+   "area": "Gastronomia",
+   "meses": [
+    3
+   ],
+   "slug": "cozinha-da-asia"
+  },
+  {
+   "nome": "Cozinha das Américas",
+   "area": "Gastronomia",
+   "meses": [
+    3
+   ],
+   "slug": "cozinha-das-americas"
+  },
+  {
+   "nome": "Enologia",
+   "area": "Gastronomia",
+   "meses": [
+    2
+   ],
+   "slug": "enologia"
+  },
+  {
+   "nome": "Gastronomia Brasileira",
+   "area": "Gastronomia",
+   "meses": [
+    2
+   ],
+   "slug": "gastronomia-brasileira"
+  },
+  {
+   "nome": "Panificação",
+   "area": "Gastronomia",
+   "meses": [
+    3
+   ],
+   "slug": "panificacao"
+  },
+  {
+   "nome": "A Crise Ambiental Atual",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "a-crise-ambiental-atual"
+  },
+  {
+   "nome": "A Questão Social no Contexto de Crise Sociopolítica Brasileira",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "a-questao-social-no-contexto-de-crise-sociopolitica-brasileira"
+  },
+  {
+   "nome": "Alinhamento e Planejamento de Recursos Humanos com Ênfase em Agronegócio",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "alinhamento-e-planejamento-de-recursos-humanos-com-enfase-em-agronegocio"
+  },
+  {
+   "nome": "Análise Mercadológica",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "analise-mercadologica"
+  },
+  {
+   "nome": "Atendimento ao Cliente",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "atendimento-ao-cliente"
+  },
+  {
+   "nome": "Atuação Empresarial e Função Social",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "atuacao-empresarial-e-funcao-social"
+  },
+  {
+   "nome": "Auditoria em Tecnologia da Informação",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "auditoria-em-tecnologia-da-informacao"
+  },
+  {
+   "nome": "Bancos de Dados: Controle e Sistemas de Informação em Recursos Humanos",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "bancos-de-dados-controle-e-sistemas-de-informacao-em-recursos-humanos"
+  },
+  {
+   "nome": "Bpm Business Process Modeling",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "bpm-business-process-modeling"
+  },
+  {
+   "nome": "Branding Gestão de Marcas",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "branding-gestao-de-marcas"
+  },
+  {
+   "nome": "Canvas",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "canvas"
+  },
+  {
+   "nome": "Captação e Retenção de Talentos",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "captacao-e-retencao-de-talentos"
+  },
+  {
+   "nome": "Cargos, Salários e Remuneração",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "cargos-salarios-e-remuneracao"
+  },
+  {
+   "nome": "Certificações, Normas, Compromissos e Premiações em Sustentabilidade Empresarial",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "certificacoes-normas-compromissos-e-premiacoes-em-sustentabilidade-empresarial"
+  },
+  {
+   "nome": "Cidadania Empresarial",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "cidadania-empresarial"
+  },
+  {
+   "nome": "Circuito Produtivo do Petróleo e Gás",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "circuito-produtivo-do-petroleo-e-gas"
+  },
+  {
+   "nome": "Coaching e Carreira",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "coaching-e-carreira"
+  },
+  {
+   "nome": "Competências e Gestão de Talentos",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "competencias-e-gestao-de-talentos"
+  },
+  {
+   "nome": "Competitividade e Estratégia",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "competitividade-e-estrategia"
+  },
+  {
+   "nome": "Compliance na Concorrência Empresarial",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "compliance-na-concorrencia-empresarial"
+  },
+  {
+   "nome": "Comportamento do Consumidor em Canais Digitais",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "comportamento-do-consumidor-em-canais-digitais"
+  },
+  {
+   "nome": "Conhecendo o Marketing Digital",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "conhecendo-o-marketing-digital"
+  },
+  {
+   "nome": "Contabilidade Gerencial e Financeira",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "contabilidade-gerencial-e-financeira"
+  },
+  {
+   "nome": "Definição de Oportunidade de Negócio",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "definicao-de-oportunidade-de-negocio"
+  },
+  {
+   "nome": "Desenvolvimento Pessoal e Profissional - Coaching e Mentoring",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "desenvolvimento-pessoal-e-profissional-coaching-e-mentoring"
+  },
+  {
+   "nome": "Design Cradle To Cradle (do Berço ao Berço)",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "design-cradle-to-cradle-do-berco-ao-berco"
+  },
+  {
+   "nome": "Diagnóstico, Monitoramento e Reporte da Sustentabilidade Corporativa",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "diagnostico-monitoramento-e-reporte-da-sustentabilidade-corporativa"
+  },
+  {
+   "nome": "Dinâmicas de Grupo",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "dinamicas-de-grupo"
+  },
+  {
+   "nome": "Direito Administrativo e Sua UTIlidade no Setor Público",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "direito-administrativo-e-sua-utilidade-no-setor-publico"
+  },
+  {
+   "nome": "Diversidade de Pessoas",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "diversidade-de-pessoas"
+  },
+  {
+   "nome": "Diversidade, Movimentos Sociais e Políticas Públicas",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "diversidade-movimentos-sociais-e-politicas-publicas"
+  },
+  {
+   "nome": "Empreendedorismo: da Ideia ao Plano de Negócios",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "empreendedorismo-da-ideia-ao-plano-de-negocios"
+  },
+  {
+   "nome": "Empreendedorismo e Plano de Negócios",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "empreendedorismo-e-plano-de-negocios"
+  },
+  {
+   "nome": "Energia Hidráulica: Geração, Transmissão e Perspectivas",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "energia-hidraulica-geracao-transmissao-e-perspectivas"
+  },
+  {
+   "nome": "Ética e Virtude Sob a Ótica de Aristóteles",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "etica-e-virtude-sob-a-otica-de-aristoteles"
+  },
+  {
+   "nome": "Experiência do Consumidor na Era Digital",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "experiencia-do-consumidor-na-era-digital"
+  },
+  {
+   "nome": "Filosofia da Análise Técnica do Mercado Financeiro",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "filosofia-da-analise-tecnica-do-mercado-financeiro"
+  },
+  {
+   "nome": "Gerenciamento de Projetos Modernos",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "gerenciamento-de-projetos-modernos"
+  },
+  {
+   "nome": "Gerenciamento dos Riscos do Projeto",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "gerenciamento-dos-riscos-do-projeto"
+  },
+  {
+   "nome": "Gestão Avançada de Marketing",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-avancada-de-marketing"
+  },
+  {
+   "nome": "Gestão de Pessoas e Negociação",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-de-pessoas-e-negociacao"
+  },
+  {
+   "nome": "Gestão de Pessoas por Competências: Conceitos e Atuação",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-de-pessoas-por-competencias-conceitos-e-atuacao"
+  },
+  {
+   "nome": "Gestão de Pessoas por Competências: Ferramentas de Gestão",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-de-pessoas-por-competencias-ferramentas-de-gestao"
+  },
+  {
+   "nome": "Gestão de Vendas e Negociação",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-de-vendas-e-negociacao"
+  },
+  {
+   "nome": "Gestão e Sustentabilidade do Projeto",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-e-sustentabilidade-do-projeto"
+  },
+  {
+   "nome": "Gestão Estatégica de Projeto Educacional e Corporativo",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-estategica-de-projeto-educacional-e-corporativo"
+  },
+  {
+   "nome": "Gestão Estratégica de Capital Humano: Papel do Gestor e Ferramentas",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-estrategica-de-capital-humano-papel-do-gestor-e-ferramentas"
+  },
+  {
+   "nome": "Gestão Estratégica de Capital Humano: Prática e Treinamento",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-estrategica-de-capital-humano-pratica-e-treinamento"
+  },
+  {
+   "nome": "Gestão Estratégica de Controle e Orçamento",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-estrategica-de-controle-e-orcamento"
+  },
+  {
+   "nome": "Gestão Estratégica de Custos",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-estrategica-de-custos"
+  },
+  {
+   "nome": "Gestão Estratégica de Custos para Tomada de Decisão",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-estrategica-de-custos-para-tomada-de-decisao"
+  },
+  {
+   "nome": "Gestão Estratégica de Marcas: Marketing de Engajamento",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-estrategica-de-marcas-marketing-de-engajamento"
+  },
+  {
+   "nome": "Gestão Estratégica de Marcas: Marketing para Afinidade com a Marca",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-estrategica-de-marcas-marketing-para-afinidade-com-a-marca"
+  },
+  {
+   "nome": "Gestão Estratégica, Empreendedorismo e Plano de Negócios",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-estrategica-empreendedorismo-e-plano-de-negocios"
+  },
+  {
+   "nome": "Gestão Estratégica: Planejamento e Implantação da Estratégia",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-estrategica-planejamento-e-implantacao-da-estrategia"
+  },
+  {
+   "nome": "Gestão Financeira de Curto Prazo",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-financeira-de-curto-prazo"
+  },
+  {
+   "nome": "Gestão Global de Recursos Humanos",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-global-de-recursos-humanos"
+  },
+  {
+   "nome": "Gestão por Processos",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-por-processos"
+  },
+  {
+   "nome": "IA Generativa Aplicada em Marketing",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "ia-generativa-aplicada-em-marketing"
+  },
+  {
+   "nome": "Jornada e Experiência do Consumidor em Comunidades Digitais",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "jornada-e-experiencia-do-consumidor-em-comunidades-digitais"
+  },
+  {
+   "nome": "Jornalismo Televisivo e Digital",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "jornalismo-televisivo-e-digital"
+  },
+  {
+   "nome": "Liderança",
+   "area": "Gestão e negócios",
+   "meses": [
+    2,
+    3
+   ],
+   "slug": "lideranca"
+  },
+  {
+   "nome": "Liderança: Desenvolvimento de Líderes para a Contemporaneidade",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "lideranca-desenvolvimento-de-lideres-para-a-contemporaneidade"
+  },
+  {
+   "nome": "Liderança: Equipes de Alta Performance",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "lideranca-equipes-de-alta-performance"
+  },
+  {
+   "nome": "Liderança: o Papel do Líder na Cultura Organizacional",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "lideranca-o-papel-do-lider-na-cultura-organizacional"
+  },
+  {
+   "nome": "Logística Reversa e Sustentabilidade",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "logistica-reversa-e-sustentabilidade"
+  },
+  {
+   "nome": "Marketing de Engajamento para Afinidade com a Marca",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "marketing-de-engajamento-para-afinidade-com-a-marca"
+  },
+  {
+   "nome": "Marketing de Vendas",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "marketing-de-vendas"
+  },
+  {
+   "nome": "Marketing Digital",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "marketing-digital"
+  },
+  {
+   "nome": "Marketing Digital e o S-Commerce",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "marketing-digital-e-o-s-commerce"
+  },
+  {
+   "nome": "Marketing Digital e Redes Sociais",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "marketing-digital-e-redes-sociais"
+  },
+  {
+   "nome": "Marketing Digital: Planejamento Estratégico",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "marketing-digital-planejamento-estrategico"
+  },
+  {
+   "nome": "Marketing Internacional",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "marketing-internacional"
+  },
+  {
+   "nome": "Mercado Financeiro: Aplicação de Técnicas",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "mercado-financeiro-aplicacao-de-tecnicas"
+  },
+  {
+   "nome": "Mercado Financeiro: Gráficos de Longo Prazo",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "mercado-financeiro-graficos-de-longo-prazo"
+  },
+  {
+   "nome": "Mercado Financeiro: Indicadores de Sentimento",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "mercado-financeiro-indicadores-de-sentimento"
+  },
+  {
+   "nome": "Mercado Financeiro: Indicadores de Volume",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "mercado-financeiro-indicadores-de-volume"
+  },
+  {
+   "nome": "Mercado Financeiro: Otimização de Estratégias",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "mercado-financeiro-otimizacao-de-estrategias"
+  },
+  {
+   "nome": "Mercado Financeiro: Padrões de Continuação",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "mercado-financeiro-padroes-de-continuacao"
+  },
+  {
+   "nome": "Mercado Financeiro: Padrões de Reversão",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "mercado-financeiro-padroes-de-reversao"
+  },
+  {
+   "nome": "Mercado Financeiro: Tendência de Preços",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "mercado-financeiro-tendencia-de-precos"
+  },
+  {
+   "nome": "Mitos Sobre Sustentabilidade Corporativa",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "mitos-sobre-sustentabilidade-corporativa"
+  },
+  {
+   "nome": "Motivadores e Inibidores do Empreendedorismo",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "motivadores-e-inibidores-do-empreendedorismo"
+  },
+  {
+   "nome": "Negociação Empresarial",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "negociacao-empresarial"
+  },
+  {
+   "nome": "Nome Empresarial, Título do Estabelecimento, Marcas e Patentes",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "nome-empresarial-titulo-do-estabelecimento-marcas-e-patentes"
+  },
+  {
+   "nome": "Norma Operacional Básica de Recursos Humanos do Suas (Nob-Rh/Suas)",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "norma-operacional-basica-de-recursos-humanos-do-suas-nob-rh-suas"
+  },
+  {
+   "nome": "O Consultor de Marketing e Sua Importância na Organização Empresarial",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "o-consultor-de-marketing-e-sua-importancia-na-organizacao-empresarial"
+  },
+  {
+   "nome": "O Papel das Certificações e Auditorias na Gestão Ambiental",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "o-papel-das-certificacoes-e-auditorias-na-gestao-ambiental"
+  },
+  {
+   "nome": "Operações de Logística Internacional",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "operacoes-de-logistica-internacional"
+  },
+  {
+   "nome": "Oportunidades na Internacionalização do Negócio",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "oportunidades-na-internacionalizacao-do-negocio"
+  },
+  {
+   "nome": "Perfil Campeão LinkedIn",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "perfil-campeao-linkedin"
+  },
+  {
+   "nome": "Práticas Concorrenciais: Mercados Regulados e Contornos do Compliance",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "praticas-concorrenciais-mercados-regulados-e-contornos-do-compliance"
+  },
+  {
+   "nome": "Práticas e Coaching e Mentoring",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "praticas-e-coaching-e-mentoring"
+  },
+  {
+   "nome": "Projeto, Implantação e Controle do Sistema de Logística Reversa",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "projeto-implantacao-e-controle-do-sistema-de-logistica-reversa"
+  },
+  {
+   "nome": "Projetos Comunitários",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "projetos-comunitarios"
+  },
+  {
+   "nome": "Regimes de Previdência Social",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "regimes-de-previdencia-social"
+  },
+  {
+   "nome": "Relacionamentos Positivos: Comunicação Não Violenta",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "relacionamentos-positivos-comunicacao-nao-violenta"
+  },
+  {
+   "nome": "Relacionamentos Positivos: Conexões Humanas",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "relacionamentos-positivos-conexoes-humanas"
+  },
+  {
+   "nome": "Relações Públicas: Atuação e Dimensões Práticas",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "relacoes-publicas-atuacao-e-dimensoes-praticas"
+  },
+  {
+   "nome": "Relações Públicas: Resgate Histórico",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "relacoes-publicas-resgate-historico"
+  },
+  {
+   "nome": "Sistema de Apoio Financeiro e Gerencial Aos Novos Negócios",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "sistema-de-apoio-financeiro-e-gerencial-aos-novos-negocios"
+  },
+  {
+   "nome": "Solução e Gerenciamento de Conflitos no Ambiente Corporativo",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "solucao-e-gerenciamento-de-conflitos-no-ambiente-corporativo"
+  },
+  {
+   "nome": "Startups: Modelos de Novos Negócios",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "startups-modelos-de-novos-negocios"
+  },
+  {
+   "nome": "Startups: Operações de Novos Negócios",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "startups-operacoes-de-novos-negocios"
+  },
+  {
+   "nome": "Sustentabilidade e a Gestão Empresarial",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "sustentabilidade-e-a-gestao-empresarial"
+  },
+  {
+   "nome": "Sustentabilidade Empresarial: Indicadores",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "sustentabilidade-empresarial-indicadores"
+  },
+  {
+   "nome": "Sustentabilidade Empresarial: Perspectivas",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "sustentabilidade-empresarial-perspectivas"
+  },
+  {
+   "nome": "Tecnologias de Análise, Monitoramento e Controle de Projetos",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "tecnologias-de-analise-monitoramento-e-controle-de-projetos"
+  },
+  {
+   "nome": "Tecnologias de Gerenciamento de Projetos",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "tecnologias-de-gerenciamento-de-projetos"
+  },
+  {
+   "nome": "Teoria de Preços",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "teoria-de-precos"
+  },
+  {
+   "nome": "Teorias Sobre o Movimento dos Preços no Mercado",
+   "area": "Gestão e negócios",
+   "meses": [
+    3
+   ],
+   "slug": "teorias-sobre-o-movimento-dos-precos-no-mercado"
+  },
+  {
+   "nome": "Vendas e Atendimento Automação Inteligente de Processos (Rpa + IA)",
+   "area": "Gestão e negócios",
+   "meses": [
+    2
+   ],
+   "slug": "vendas-e-atendimento-automacao-inteligente-de-processos-rpa-ia"
+  },
+  {
+   "nome": "Coberturas Especiais no Jornalismo Esportivo",
+   "area": "Humanas",
+   "meses": [
+    3
+   ],
+   "slug": "coberturas-especiais-no-jornalismo-esportivo"
+  },
+  {
+   "nome": "Felicidade e Ciência do Bem-Estar",
+   "area": "Humanas",
+   "meses": [
+    3
+   ],
+   "slug": "felicidade-e-ciencia-do-bem-estar"
+  },
+  {
+   "nome": "História das Grandes Religiões Africanas",
+   "area": "Humanas",
+   "meses": [
+    3
+   ],
+   "slug": "historia-das-grandes-religioes-africanas"
+  },
+  {
+   "nome": "Recursos de Comunicação na Interpretação Libras Português Libras",
+   "area": "Humanas",
+   "meses": [
+    3
+   ],
+   "slug": "recursos-de-comunicacao-na-interpretacao-libras-portugues-libras"
+  },
+  {
+   "nome": "Relacionamentos Positivos - Comunicação e Conexões Humanas",
+   "area": "Humanas",
+   "meses": [
+    3
+   ],
+   "slug": "relacionamentos-positivos-comunicacao-e-conexoes-humanas"
+  },
+  {
+   "nome": "A Prática do Yoga",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "a-pratica-do-yoga"
+  },
+  {
+   "nome": "Alimentação no Primeiro Ano de Vida: Alimentação Complementar",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "alimentacao-no-primeiro-ano-de-vida-alimentacao-complementar"
+  },
+  {
+   "nome": "Alimentação Vegetariana",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "alimentacao-vegetariana"
+  },
+  {
+   "nome": "Anamnese para Tricopigmentação",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "anamnese-para-tricopigmentacao"
+  },
+  {
+   "nome": "Antroposofia na Saúde",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "antroposofia-na-saude"
+  },
+  {
+   "nome": "Aromaterapia Básica",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "aromaterapia-basica"
+  },
+  {
+   "nome": "Assistência de Enfermagem à Mulher",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "assistencia-de-enfermagem-a-mulher"
+  },
+  {
+   "nome": "Assistência de Enfermagem ao Paciente em Tratamento por Quimioterapia e/Ou Radioterapia",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "assistencia-de-enfermagem-ao-paciente-em-tratamento-por-quimioterapia-e-ou-radioterapia"
+  },
+  {
+   "nome": "Assistência de Enfermagem às Doenças Ocupacionais",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "assistencia-de-enfermagem-as-doencas-ocupacionais"
+  },
+  {
+   "nome": "Assistência de Enfermagem em Gerontologia",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "assistencia-de-enfermagem-em-gerontologia"
+  },
+  {
+   "nome": "Assistência de Enfermagem em Terapia Renal Substitutiva",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "assistencia-de-enfermagem-em-terapia-renal-substitutiva"
+  },
+  {
+   "nome": "Assistência e Atenção Farmacêutica",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "assistencia-e-atencao-farmaceutica"
+  },
+  {
+   "nome": "Atuacao de Enfermagem nas Emergencias",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "atuacao-de-enfermagem-nas-emergencias"
+  },
+  {
+   "nome": "Auditoria em Enfermagem",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "auditoria-em-enfermagem"
+  },
+  {
+   "nome": "Auriculoterapia: Escola Chinesa",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "auriculoterapia-escola-chinesa"
+  },
+  {
+   "nome": "Avaliação e Manejo Psicoterapêutico da Terapia Cognitivo-Comportamental Frente ao Risco de Suicídio",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "avaliacao-e-manejo-psicoterapeutico-da-terapia-cognitivo-comportamental-frente-ao-risco-de-suicidio"
+  },
+  {
+   "nome": "Avaliação Fisioterapêutica de Pacientes na Unidade de Terapia Intensiva",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "avaliacao-fisioterapeutica-de-pacientes-na-unidade-de-terapia-intensiva"
+  },
+  {
+   "nome": "Bambuterapia",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "bambuterapia"
+  },
+  {
+   "nome": "Bases da Apiterapia",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "bases-da-apiterapia"
+  },
+  {
+   "nome": "Bases da Medicina Tradicional Chinesa",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "bases-da-medicina-tradicional-chinesa"
+  },
+  {
+   "nome": "Bases da Meditação",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "bases-da-meditacao"
+  },
+  {
+   "nome": "Bases da Naturopatia",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "bases-da-naturopatia"
+  },
+  {
+   "nome": "Bases das Constelações Familiares e Sistêmicas",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "bases-das-constelacoes-familiares-e-sistemicas"
+  },
+  {
+   "nome": "Bioética e Biodireito",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "bioetica-e-biodireito"
+  },
+  {
+   "nome": "Bioinformática",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "bioinformatica"
+  },
+  {
+   "nome": "Biomecânica Aplicada ao Pilates Clínico",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "biomecanica-aplicada-ao-pilates-clinico"
+  },
+  {
+   "nome": "Bioquímica Básica e Metabolismo",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "bioquimica-basica-e-metabolismo"
+  },
+  {
+   "nome": "Casos Clínicos em Bacteriologia Clínica",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "casos-clinicos-em-bacteriologia-clinica"
+  },
+  {
+   "nome": "Casos Clínicos em Hematologia",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "casos-clinicos-em-hematologia"
+  },
+  {
+   "nome": "Conceitos Básicos de Farmacologia",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "conceitos-basicos-de-farmacologia"
+  },
+  {
+   "nome": "Concessionários de Serviço de Alimentação e Nutrição",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "concessionarios-de-servico-de-alimentacao-e-nutricao"
+  },
+  {
+   "nome": "Constelações Organizacionais",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "constelacoes-organizacionais"
+  },
+  {
+   "nome": "Cristaloterapia Aplicada",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "cristaloterapia-aplicada"
+  },
+  {
+   "nome": "Cuidado Centrado na Pessoa na Atenção Primária à Saúde",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "cuidado-centrado-na-pessoa-na-atencao-primaria-a-saude"
+  },
+  {
+   "nome": "Cuidados Paliativos",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "cuidados-paliativos"
+  },
+  {
+   "nome": "Cultura e Clima Organizacional",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "cultura-e-clima-organizacional"
+  },
+  {
+   "nome": "Design de Sobrancelha",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "design-de-sobrancelha"
+  },
+  {
+   "nome": "Diagnóstico Citogenética, Citoquímico e Molecular em Hematologia",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "diagnostico-citogenetica-citoquimico-e-molecular-em-hematologia"
+  },
+  {
+   "nome": "Dietas Hospitalares: Modificações de Consistência da Dieta, Químicas e Físicas",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "dietas-hospitalares-modificacoes-de-consistencia-da-dieta-quimicas-e-fisicas"
+  },
+  {
+   "nome": "Drenagem Linfática",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "drenagem-linfatica"
+  },
+  {
+   "nome": "Educação em Saúde",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "educacao-em-saude"
+  },
+  {
+   "nome": "Enfermagem em Oncologia Ginecológica",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "enfermagem-em-oncologia-ginecologica"
+  },
+  {
+   "nome": "Enfermagem em Pediatria e Neonatal",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "enfermagem-em-pediatria-e-neonatal"
+  },
+  {
+   "nome": "Espiritualidade e Cuidados Paliativos",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "espiritualidade-e-cuidados-paliativos"
+  },
+  {
+   "nome": "Exercício Corpo-Mente da Medicina Chinesa",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "exercicio-corpo-mente-da-medicina-chinesa"
+  },
+  {
+   "nome": "Farmácia Hospitalar",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "farmacia-hospitalar"
+  },
+  {
+   "nome": "Farmacologia na Geriatria",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "farmacologia-na-geriatria"
+  },
+  {
+   "nome": "Farmacoterapia Aplicada à Pessoa em Estado Crítico",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "farmacoterapia-aplicada-a-pessoa-em-estado-critico"
+  },
+  {
+   "nome": "Fisiologia Cardiorespiratória e a Semiologia Aplicada na UTI",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "fisiologia-cardiorespiratoria-e-a-semiologia-aplicada-na-uti"
+  },
+  {
+   "nome": "Fisiologia do Exercício",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "fisiologia-do-exercicio"
+  },
+  {
+   "nome": "Fisioterapia Aplicada ao Câncer de Mama",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "fisioterapia-aplicada-ao-cancer-de-mama"
+  },
+  {
+   "nome": "Fisioterapia Aplicada no Puerpério",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "fisioterapia-aplicada-no-puerperio"
+  },
+  {
+   "nome": "Fisioterapia Aquática nas Afecções Traumato-Ortopédicas, Reumatológicas e do Esporte",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "fisioterapia-aquatica-nas-afeccoes-traumato-ortopedicas-reumatologicas-e-do-esporte"
+  },
+  {
+   "nome": "Fisioterapia Dermatofuncional nas Disfunções do Tecido Adiposo",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "fisioterapia-dermatofuncional-nas-disfuncoes-do-tecido-adiposo"
+  },
+  {
+   "nome": "Fitoterapia Aplicada à Nutrição",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "fitoterapia-aplicada-a-nutricao"
+  },
+  {
+   "nome": "Fotografia Gastronômica",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "fotografia-gastronomica"
+  },
+  {
+   "nome": "Fototerapia Aplicada à Estética",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "fototerapia-aplicada-a-estetica"
+  },
+  {
+   "nome": "Fundamentos da Alimentação da Medicina Tradicional Chinesa",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "fundamentos-da-alimentacao-da-medicina-tradicional-chinesa"
+  },
+  {
+   "nome": "Fundamentos e Manobras da Massagem Clássica",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "fundamentos-e-manobras-da-massagem-classica"
+  },
+  {
+   "nome": "Gastronomia Básica Aplicada à Nutrição",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "gastronomia-basica-aplicada-a-nutricao"
+  },
+  {
+   "nome": "Geoterapia Aplicada",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "geoterapia-aplicada"
+  },
+  {
+   "nome": "Gestão de Resídios Sólidos de Saúde",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-de-residios-solidos-de-saude"
+  },
+  {
+   "nome": "Gestão de Residuos e Meio Ambiente",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-de-residuos-e-meio-ambiente"
+  },
+  {
+   "nome": "Gestão de Riscos Ocupacionais Aplicada à Enfermagem do Trabalho",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-de-riscos-ocupacionais-aplicada-a-enfermagem-do-trabalho"
+  },
+  {
+   "nome": "Gestão e Administração de Enfermagem",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-e-administracao-de-enfermagem"
+  },
+  {
+   "nome": "Gestão e Políticas Públicas em Terapias Integrativas",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-e-politicas-publicas-em-terapias-integrativas"
+  },
+  {
+   "nome": "Gestão e Prática da Gastronomia Contemporânea",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-e-pratica-da-gastronomia-contemporanea"
+  },
+  {
+   "nome": "Gestão em Enfermagem na Atenção Básica",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "gestao-em-enfermagem-na-atencao-basica"
+  },
+  {
+   "nome": "Ginástica Laboral na Prática",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "ginastica-laboral-na-pratica"
+  },
+  {
+   "nome": "História e Conceito da Depilação e Epilação",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "historia-e-conceito-da-depilacao-e-epilacao"
+  },
+  {
+   "nome": "Imagem Pessoal e Consultoria em Visagismo",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "imagem-pessoal-e-consultoria-em-visagismo"
+  },
+  {
+   "nome": "Injetáveis Aplicados à Estética Facial",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "injetaveis-aplicados-a-estetica-facial"
+  },
+  {
+   "nome": "Interpretação e Confiabilidade de Modelos de Saúde",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "interpretacao-e-confiabilidade-de-modelos-de-saude"
+  },
+  {
+   "nome": "Intervenções de Psicologia Positiva na Saúde",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "intervencoes-de-psicologia-positiva-na-saude"
+  },
+  {
+   "nome": "Intradermoterapia Aplicada à Estética",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "intradermoterapia-aplicada-a-estetica"
+  },
+  {
+   "nome": "Introdução Aos Métodos e Técnicas de Avaliação Estética",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "introducao-aos-metodos-e-tecnicas-de-avaliacao-estetica"
+  },
+  {
+   "nome": "Judicialização da Saúde",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "judicializacao-da-saude"
+  },
+  {
+   "nome": "Legislação Sanitária e Profissional Farmacêutica",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "legislacao-sanitaria-e-profissional-farmaceutica"
+  },
+  {
+   "nome": "Lei Lucas – Curso de Primeiros Socorros e Prevenção de Acidentes na Infância (P)",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "lei-lucas-curso-de-primeiros-socorros-e-prevencao-de-acidentes-na-infancia-p"
+  },
+  {
+   "nome": "Lideranças Positivas nos Serviços de Saúde",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "liderancas-positivas-nos-servicos-de-saude"
+  },
+  {
+   "nome": "Maquiagem Artística",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "maquiagem-artistica"
+  },
+  {
+   "nome": "Massagem Craniana",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "massagem-craniana"
+  },
+  {
+   "nome": "Massagem Facial",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "massagem-facial"
+  },
+  {
+   "nome": "Massoterapia Estética e Relaxante",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "massoterapia-estetica-e-relaxante"
+  },
+  {
+   "nome": "Medidas de Prevenção Contra Incêndios (P)",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "medidas-de-prevencao-contra-incendios-p"
+  },
+  {
+   "nome": "Micropigmentação e Design de Sobrancelhas",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "micropigmentacao-e-design-de-sobrancelhas"
+  },
+  {
+   "nome": "Mindfulness, Flow e Bem-Estar",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "mindfulness-flow-e-bem-estar"
+  },
+  {
+   "nome": "Mindfulness no Ambiente de Trabalho",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "mindfulness-no-ambiente-de-trabalho"
+  },
+  {
+   "nome": "Músculo Estriado Esquelético",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "musculo-estriado-esqueletico"
+  },
+  {
+   "nome": "Naturopatia com Ênfase em Aromaterapia e Cromoterapia",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "naturopatia-com-enfase-em-aromaterapia-e-cromoterapia"
+  },
+  {
+   "nome": "Neurofarmacologia: Antidepressivos",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "neurofarmacologia-antidepressivos"
+  },
+  {
+   "nome": "Neurofarmacologia: Transtornos de Ansiedade",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "neurofarmacologia-transtornos-de-ansiedade"
+  },
+  {
+   "nome": "Noções de Cosmetologia",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "nocoes-de-cosmetologia"
+  },
+  {
+   "nome": "Novas Tecnologias em Estética",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "novas-tecnologias-em-estetica"
+  },
+  {
+   "nome": "Nutrição Clínica: Fundamentos e Tipos de Dietas",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "nutricao-clinica-fundamentos-e-tipos-de-dietas"
+  },
+  {
+   "nome": "Nutrição Clínica nos Ciclos da Vida",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "nutricao-clinica-nos-ciclos-da-vida"
+  },
+  {
+   "nome": "Nutrição Esportiva Contemporânea",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "nutricao-esportiva-contemporanea"
+  },
+  {
+   "nome": "Nutrição Ideal para o Exercício Físico",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "nutricao-ideal-para-o-exercicio-fisico"
+  },
+  {
+   "nome": "O Líder Coach",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "o-lider-coach"
+  },
+  {
+   "nome": "Oncologia Integrativa",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "oncologia-integrativa"
+  },
+  {
+   "nome": "Orientação para Uma Alimentação Saudável",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "orientacao-para-uma-alimentacao-saudavel"
+  },
+  {
+   "nome": "Patologias Frequentes e Abordagem da Fisioterapia Intensiva",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "patologias-frequentes-e-abordagem-da-fisioterapia-intensiva"
+  },
+  {
+   "nome": "Pedagogia Sistêmica em Constelação Familiar",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "pedagogia-sistemica-em-constelacao-familiar"
+  },
+  {
+   "nome": "Planejamento do Treinamento e Preparação de Atletas",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "planejamento-do-treinamento-e-preparacao-de-atletas"
+  },
+  {
+   "nome": "Planejamento e Gestão da Atenção Primária",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "planejamento-e-gestao-da-atencao-primaria"
+  },
+  {
+   "nome": "Políticas Farmacêuticas e de Saúde Pública",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "politicas-farmaceuticas-e-de-saude-publica"
+  },
+  {
+   "nome": "Prática Corporal da Medicina Chinesa I",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "pratica-corporal-da-medicina-chinesa-i"
+  },
+  {
+   "nome": "Prática Corporal da Medicina Chinesa II",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "pratica-corporal-da-medicina-chinesa-ii"
+  },
+  {
+   "nome": "Práticas de Coaching e Mentoring para o Desenvolvimento Pessoal e Profissional",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "praticas-de-coaching-e-mentoring-para-o-desenvolvimento-pessoal-e-profissional"
+  },
+  {
+   "nome": "Prescrição de Home Care Aplicada à Estética",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "prescricao-de-home-care-aplicada-a-estetica"
+  },
+  {
+   "nome": "Prescrição de Nutracêuticos e Nutricosméticos Aplicado à Estética",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "prescricao-de-nutraceuticos-e-nutricosmeticos-aplicado-a-estetica"
+  },
+  {
+   "nome": "Prescrição de Suplementos Nutricionais",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "prescricao-de-suplementos-nutricionais"
+  },
+  {
+   "nome": "Princípios de Podologia",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "principios-de-podologia"
+  },
+  {
+   "nome": "Processo de Cuidar com Feridas e Queimaduras",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "processo-de-cuidar-com-feridas-e-queimaduras"
+  },
+  {
+   "nome": "Processo de Cuidar em Drenos, Tubos e Cateteres",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "processo-de-cuidar-em-drenos-tubos-e-cateteres"
+  },
+  {
+   "nome": "Processo de Cuidar nas Estomias e Fistulas",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "processo-de-cuidar-nas-estomias-e-fistulas"
+  },
+  {
+   "nome": "Processo de Cuidar nas Incontinências Urinárias e Anais",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "processo-de-cuidar-nas-incontinencias-urinarias-e-anais"
+  },
+  {
+   "nome": "Produção de Cerveja Artesanal: Técnicas e Combinações",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "producao-de-cerveja-artesanal-tecnicas-e-combinacoes"
+  },
+  {
+   "nome": "Produtos Apiterápicos",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "produtos-apiterapicos"
+  },
+  {
+   "nome": "Psicanálise para Jacques Lacan e Wilfred Bion",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "psicanalise-para-jacques-lacan-e-wilfred-bion"
+  },
+  {
+   "nome": "Psicoaromaterapia e Aromaterapia Contemplativa",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "psicoaromaterapia-e-aromaterapia-contemplativa"
+  },
+  {
+   "nome": "Psicodiagnóstico",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "psicodiagnostico"
+  },
+  {
+   "nome": "Psicologia Aplicada no Sistema de Justiça",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "psicologia-aplicada-no-sistema-de-justica"
+  },
+  {
+   "nome": "Psicopatologia e Setting Psicanalítico",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "psicopatologia-e-setting-psicanalitico"
+  },
+  {
+   "nome": "Recursos Avançados Aplicados à Estética",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "recursos-avancados-aplicados-a-estetica"
+  },
+  {
+   "nome": "Recursos Eletroterápicos Aplicados à Estética",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "recursos-eletroterapicos-aplicados-a-estetica"
+  },
+  {
+   "nome": "Rede de Atenção à Saúde com Ênfase na Atenção Primária",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "rede-de-atencao-a-saude-com-enfase-na-atencao-primaria"
+  },
+  {
+   "nome": "Regulação, Ética e Conformidade em IA Clínica",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "regulacao-etica-e-conformidade-em-ia-clinica"
+  },
+  {
+   "nome": "Reiki Como Alternativa Terapêutica",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "reiki-como-alternativa-terapeutica"
+  },
+  {
+   "nome": "Responsabilidade Civil do Profissional da Área da Saúde",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "responsabilidade-civil-do-profissional-da-area-da-saude"
+  },
+  {
+   "nome": "Rodas e Dinâmicas da Dança Circular Sagrada",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "rodas-e-dinamicas-da-danca-circular-sagrada"
+  },
+  {
+   "nome": "Saúde Pública com Ênfase na Saúde da Família",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "saude-publica-com-enfase-na-saude-da-familia"
+  },
+  {
+   "nome": "Semiologia e Prescrição Farmacêutica",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "semiologia-e-prescricao-farmaceutica"
+  },
+  {
+   "nome": "Semiologia e Tratamento Neurofuncional do Paciente Neurocrítico",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "semiologia-e-tratamento-neurofuncional-do-paciente-neurocritico"
+  },
+  {
+   "nome": "Serviços Farmacêuticos",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "servicos-farmaceuticos"
+  },
+  {
+   "nome": "Shiatsu e Sua Relação com a Medicina Tradicional Chinesa",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "shiatsu-e-sua-relacao-com-a-medicina-tradicional-chinesa"
+  },
+  {
+   "nome": "Sistematização da Assistência em Enfermagem",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "sistematizacao-da-assistencia-em-enfermagem"
+  },
+  {
+   "nome": "Técnicas Alternativas de Massagem",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "tecnicas-alternativas-de-massagem"
+  },
+  {
+   "nome": "Técnicas Não Invasivas na Medicina Chinesa",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "tecnicas-nao-invasivas-na-medicina-chinesa"
+  },
+  {
+   "nome": "Teleconsulta Integrada à Saúde Integrativa",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "teleconsulta-integrada-a-saude-integrativa"
+  },
+  {
+   "nome": "Telessaúde e Telemedicina",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "telessaude-e-telemedicina"
+  },
+  {
+   "nome": "Teorias da Personalidade e do Temperamento em Abordagens Psicodinâmicas",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "teorias-da-personalidade-e-do-temperamento-em-abordagens-psicodinamicas"
+  },
+  {
+   "nome": "Terapia Cognitivo Comportamental para Crianças e Adolescentes, Adulto e Isodos",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "terapia-cognitivo-comportamental-para-criancas-e-adolescentes-adulto-e-isodos"
+  },
+  {
+   "nome": "Terapia com Veneno das Abelhas",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "terapia-com-veneno-das-abelhas"
+  },
+  {
+   "nome": "Terapia das Pedras Quentes",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "terapia-das-pedras-quentes"
+  },
+  {
+   "nome": "Terapia de Floral Bach",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "terapia-de-floral-bach"
+  },
+  {
+   "nome": "Terapia de Floral de Minas",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "terapia-de-floral-de-minas"
+  },
+  {
+   "nome": "Terapia de Floral Saint Germain",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "terapia-de-floral-saint-germain"
+  },
+  {
+   "nome": "Terapia e Estética Capilar",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "terapia-e-estetica-capilar"
+  },
+  {
+   "nome": "Termalismo Social",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "termalismo-social"
+  },
+  {
+   "nome": "Transtornos Mentais e Protocolos de Atendimento em Tcc",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    3
+   ],
+   "slug": "transtornos-mentais-e-protocolos-de-atendimento-em-tcc"
+  },
+  {
+   "nome": "Tricologia e Estética Capilar",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "tricologia-e-estetica-capilar"
+  },
+  {
+   "nome": "Trofoterapia e Alimentação Terapêutica",
+   "area": "Saúde e bem-estar",
+   "meses": [
+    2
+   ],
+   "slug": "trofoterapia-e-alimentacao-terapeutica"
+  },
+  {
+   "nome": "Agilidade Aplicada ao Desenvolvimento de Software",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "agilidade-aplicada-ao-desenvolvimento-de-software"
+  },
+  {
+   "nome": "Algoritmos para Análise de Dados",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "algoritmos-para-analise-de-dados"
+  },
+  {
+   "nome": "Análise de Componentes Principais Aplicada ao Aprendizado de Máquina",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "analise-de-componentes-principais-aplicada-ao-aprendizado-de-maquina"
+  },
+  {
+   "nome": "Animação Digital",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "animacao-digital"
+  },
+  {
+   "nome": "Aplicações de Internet das Coisas",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "aplicacoes-de-internet-das-coisas"
+  },
+  {
+   "nome": "Aprendizado de Máquina",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "aprendizado-de-maquina"
+  },
+  {
+   "nome": "Arquitetura de Interiores Comerciais",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "arquitetura-de-interiores-comerciais"
+  },
+  {
+   "nome": "Arquitetura de Interiores Residenciais",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "arquitetura-de-interiores-residenciais"
+  },
+  {
+   "nome": "Automação de Testes de Software",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "automacao-de-testes-de-software"
+  },
+  {
+   "nome": "Big Data e Internet das Coisas - Iot",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "big-data-e-internet-das-coisas-iot"
+  },
+  {
+   "nome": "Business Intelligence (BI)",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "business-intelligence-bi"
+  },
+  {
+   "nome": "Chatbots: Fundamentos",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "chatbots-fundamentos"
+  },
+  {
+   "nome": "Chatbots: IA Aplicada",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "chatbots-ia-aplicada"
+  },
+  {
+   "nome": "Cloud Computing",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "cloud-computing"
+  },
+  {
+   "nome": "Design Thinking: Inovação de Impacto",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "design-thinking-inovacao-de-impacto"
+  },
+  {
+   "nome": "Dominando Métricas e Análise de Resultados",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "dominando-metricas-e-analise-de-resultados"
+  },
+  {
+   "nome": "Empreendedorismo e Inovação em TI",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "empreendedorismo-e-inovacao-em-ti"
+  },
+  {
+   "nome": "Engenharia de Requisitos - Fundamentos",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "engenharia-de-requisitos-fundamentos"
+  },
+  {
+   "nome": "Engenharia de Software e Qualidade em Sistemas",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "engenharia-de-software-e-qualidade-em-sistemas"
+  },
+  {
+   "nome": "Engenharia de Software - Fundamentos",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "engenharia-de-software-fundamentos"
+  },
+  {
+   "nome": "Especificação e Análise de Requisitos",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "especificacao-e-analise-de-requisitos"
+  },
+  {
+   "nome": "Estatística Aplicada a Análise de Dados em Ciência de Dados",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "estatistica-aplicada-a-analise-de-dados-em-ciencia-de-dados"
+  },
+  {
+   "nome": "Ética em IA e Mitigação de Vieses Algorítmicos",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "etica-em-ia-e-mitigacao-de-vieses-algoritmicos"
+  },
+  {
+   "nome": "Fundamentos de Gerenciamento de Software",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "fundamentos-de-gerenciamento-de-software"
+  },
+  {
+   "nome": "Fundamentos de Redes de Telecomunicações",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "fundamentos-de-redes-de-telecomunicacoes"
+  },
+  {
+   "nome": "Fundamentos para Robótica",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "fundamentos-para-robotica"
+  },
+  {
+   "nome": "Gerenciamento de Dados Estratégicos",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "gerenciamento-de-dados-estrategicos"
+  },
+  {
+   "nome": "Gestâo de Projetos e Portfólio de IA",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "gestao-de-projetos-e-portfolio-de-ia"
+  },
+  {
+   "nome": "Hacker Ético e Guerra Cibernética",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "hacker-etico-e-guerra-cibernetica"
+  },
+  {
+   "nome": "História, Cultura e Política Relacionadas a Jogos Digitais",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "historia-cultura-e-politica-relacionadas-a-jogos-digitais"
+  },
+  {
+   "nome": "IA Aplicada a Transformação Digital e Inovação Contínua",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "ia-aplicada-a-transformacao-digital-e-inovacao-continua"
+  },
+  {
+   "nome": "Inovação em Negócios e Tecnologias Disruptivas",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "inovacao-em-negocios-e-tecnologias-disruptivas"
+  },
+  {
+   "nome": "Inteligência Artificial",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "inteligencia-artificial"
+  },
+  {
+   "nome": "Inteligência Artificial e Chatbot",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "inteligencia-artificial-e-chatbot"
+  },
+  {
+   "nome": "Inteligência de Dados e Recuperação da Informação",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "inteligencia-de-dados-e-recuperacao-da-informacao"
+  },
+  {
+   "nome": "Inteligência de Negócios",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "inteligencia-de-negocios"
+  },
+  {
+   "nome": "Internet das Coisas e Aplicações",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "internet-das-coisas-e-aplicacoes"
+  },
+  {
+   "nome": "Introdução à Internet das Coisas",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "introducao-a-internet-das-coisas"
+  },
+  {
+   "nome": "IoT - Internet das Coisas",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "iot-internet-das-coisas"
+  },
+  {
+   "nome": "IoT - Internet das Coisas: Segurança da Informação",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "iot-internet-das-coisas-seguranca-da-informacao"
+  },
+  {
+   "nome": "Jogos para Dispositivos Móveis",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "jogos-para-dispositivos-moveis"
+  },
+  {
+   "nome": "Machine Learning",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "machine-learning"
+  },
+  {
+   "nome": "Modelagem de Dados para Análise Multidimensional",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "modelagem-de-dados-para-analise-multidimensional"
+  },
+  {
+   "nome": "Modelagem de Processos de Negócio",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "modelagem-de-processos-de-negocio"
+  },
+  {
+   "nome": "Normas de Cabeamento Estruturado",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "normas-de-cabeamento-estruturado"
+  },
+  {
+   "nome": "Operações Python: Um Guia Passo a Passo",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "operacoes-python-um-guia-passo-a-passo"
+  },
+  {
+   "nome": "Perícia Forense Computacional",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "pericia-forense-computacional"
+  },
+  {
+   "nome": "Planejamento Visual e Gráfico",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "planejamento-visual-e-grafico"
+  },
+  {
+   "nome": "Programando Powershell em Ambientes de Redes",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "programando-powershell-em-ambientes-de-redes"
+  },
+  {
+   "nome": "Programando Shell Script Linux em Ambientes de Redes",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "programando-shell-script-linux-em-ambientes-de-redes"
+  },
+  {
+   "nome": "Projetos Ágeis com Scrum",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "projetos-ageis-com-scrum"
+  },
+  {
+   "nome": "Python: Dominando Estrutura de Dados",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "python-dominando-estrutura-de-dados"
+  },
+  {
+   "nome": "Python: Dominando Fundamentos",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "python-dominando-fundamentos"
+  },
+  {
+   "nome": "Qualidade de Software",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "qualidade-de-software"
+  },
+  {
+   "nome": "Redes Neurais Artificiais em Tecnologia",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "redes-neurais-artificiais-em-tecnologia"
+  },
+  {
+   "nome": "Redes Neurais Artificiais: Técnicas e Aplicação",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "redes-neurais-artificiais-tecnicas-e-aplicacao"
+  },
+  {
+   "nome": "Redes Neurais Convolucionais: Liberte o Poder da IA",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "redes-neurais-convolucionais-liberte-o-poder-da-ia"
+  },
+  {
+   "nome": "Requisitos de Softwares - Definições e Tipos",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "requisitos-de-softwares-definicoes-e-tipos"
+  },
+  {
+   "nome": "Robótica para Iniciantes",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "robotica-para-iniciantes"
+  },
+  {
+   "nome": "Scrum Aplicado à Engenharia de Requisitos",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "scrum-aplicado-a-engenharia-de-requisitos"
+  },
+  {
+   "nome": "Scrum Descomplicado",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "scrum-descomplicado"
+  },
+  {
+   "nome": "Scrum: Gestão e Planejamento",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "scrum-gestao-e-planejamento"
+  },
+  {
+   "nome": "Segurança de Redes de Computadores",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "seguranca-de-redes-de-computadores"
+  },
+  {
+   "nome": "Startups - Empreendedorismo e Inovação em Novos Negócios",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "startups-empreendedorismo-e-inovacao-em-novos-negocios"
+  },
+  {
+   "nome": "Técnicas de Data Mining",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "tecnicas-de-data-mining"
+  },
+  {
+   "nome": "Tecnicas para Converter Dados em Conhecimento",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "tecnicas-para-converter-dados-em-conhecimento"
+  },
+  {
+   "nome": "Tecnologias de Redes: Banda Larga e Computadores",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "tecnologias-de-redes-banda-larga-e-computadores"
+  },
+  {
+   "nome": "Telecomunicações: Tecnologia e Infraestrutura",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "telecomunicacoes-tecnologia-e-infraestrutura"
+  },
+  {
+   "nome": "Teste de Software: Automação",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "teste-de-software-automacao"
+  },
+  {
+   "nome": "Teste de Software: Técnicas",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "teste-de-software-tecnicas"
+  },
+  {
+   "nome": "Tipos de Redes Neurais Artificiais",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "tipos-de-redes-neurais-artificiais"
+  },
+  {
+   "nome": "Tópicos Especiais em Privacidade de Dados e Hacker Ético",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "topicos-especiais-em-privacidade-de-dados-e-hacker-etico"
+  },
+  {
+   "nome": "Transformação Digital nas Organizações",
+   "area": "Tecnologia",
+   "meses": [
+    3
+   ],
+   "slug": "transformacao-digital-nas-organizacoes"
+  },
+  {
+   "nome": "Visualização de Dados",
+   "area": "Tecnologia",
+   "meses": [
+    2
+   ],
+   "slug": "visualizacao-de-dados"
   }
  ]
 }

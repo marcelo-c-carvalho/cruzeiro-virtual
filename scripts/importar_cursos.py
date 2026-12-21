@@ -47,7 +47,7 @@ ACENTOS = {
     "tributario": "tributário", "urgencia": "urgência", "vigilancia": "vigilância", "visao": "visão",
     "economia": "economia", "oculares": "oculares", "esportiva": "esportiva", "mercado": "mercado",
 }
-MINUSCULAS = {"a", "ao", "com", "da", "das", "de", "do", "dos", "e", "em", "na", "no", "para", "o", "as", "os"}
+MINUSCULAS = {"à", "às", "nas", "nos", "por", "pelo", "pela", "a", "ao", "com", "da", "das", "de", "do", "dos", "e", "em", "na", "no", "para", "o", "as", "os"}
 SIGLAS = {"mba", "ia", "tea", "eja", "esg", "bi", "cio", "cdo", "dpo", "devops", "ux", "ui", "lgpd", "ti", "gpi"}
 
 
@@ -89,6 +89,13 @@ AREA_GRAD = [
 AREA_POS = {
     "DIREITO": "Direito", "DIRETO": "Direito", "NEGÓCIOS, MARKETING E TECNOLOGIA": "Gestão e negócios", "EDUCAÇÃO": "Educação", "ENGENHARIA": "Engenharia",
     "GESTÃO E NEGÓCIOS": "Gestão e negócios", "SAÚDE E BEM-ESTAR": "Saúde e bem-estar", "TECNOLOGIA": "Tecnologia",
+}
+
+AREA_CURTA = {
+    "saúde": "Saúde e bem-estar", "saúde e bem-estar": "Saúde e bem-estar", "arquitetura e engenharia": "Engenharia e arquitetura",
+    "engenharia": "Engenharia e arquitetura", "engenharia e meio ambiente": "Engenharia e arquitetura",
+    "tecnologia e gestão": "Tecnologia", "gestão em empresas e negócios": "Gestão e negócios", "direto": "Direito",
+    "negócios, marketing e tecnologia": "Gestão e negócios", "gestão e negócios": "Gestão e negócios",
 }
 
 
@@ -172,15 +179,37 @@ def main():
         item["meses"].sort()
     pos.sort(key=lambda i: (i["area"], slug(i["nome"])))
 
-    prof = [{"nome": titulo(re.sub(r"^PROFISSIONALIZANTE DE ", "", l[0])), "slug": slug(l[0])}
-            for l in abas["Profissionalizantes"] if l and l[0]]
+    # Depois das pós vêm aperfeiçoamentos, cursos curtos (2 a 3 meses) e profissionalizantes.
+    curta = {"aperfeicoamento": {}, "curtos": {}, "profissionalizantes": {}}
+    for linha in abas["Pós-Graduação"][len(linhas_pos):]:
+        bruto, area_bruta, prazo = (list(linha) + ["", "", ""])[:3]
+        bruto = re.sub(r"\s+", " ", bruto).strip().rstrip(".")
+        if not bruto:
+            continue
+        if re.match(r"(?i)aperfeiçoamento em ", bruto):
+            grupo, base = "aperfeicoamento", re.sub(r"(?i)^aperfeiçoamento em ", "", bruto)
+        elif re.match(r"(?i)profissionalizante (de|em) ", bruto):
+            grupo, base = "profissionalizantes", re.sub(r"(?i)^profissionalizante (de|em) ", "", bruto)
+        else:
+            grupo, base = "curtos", bruto
+        nome = titulo(base.lower()).replace(" Ia ", " IA ").replace(" Ead", " EAD").replace(" Uti", " UTI").replace("Iot ", "IoT ").replace(" Bncc ", " BNCC ").replace("(Bi)", "(BI)").replace("Linkedin", "LinkedIn").replace(" Ii", " II").replace(" Iii", " III")
+        chave = slug(nome)
+        meses = semestres(prazo.split()[0]) if prazo else None
+        item = curta[grupo].setdefault(chave, {"nome": nome, "area": AREA_CURTA.get(area_bruta.strip().lower(), titulo(area_bruta.strip().lower())),
+                                               "meses": [], "slug": chave})
+        if meses and meses not in item["meses"]:
+            item["meses"].append(meses)
+    curta = {g: sorted(({**i, "meses": sorted(i["meses"])} for i in v.values()), key=lambda i: (i["area"], slug(i["nome"])))
+             for g, v in curta.items()}
+    prof = curta["profissionalizantes"]
 
     destino = RAIZ / "data/cursos.json"
     destino.write_text(json.dumps({
         "fonte": "Planilha 'Cursos Cruzeiro Jaguariuna' (Google Drive), importada em " + __import__("datetime").date.today().strftime("%d/%m/%Y"),
         "graduacao": grad, "formacao_pedagogica": sorted(formacao_ped), "pos": pos, "profissionalizantes": prof,
+        "aperfeicoamento": curta["aperfeicoamento"], "cursos_curtos": curta["curtos"],
     }, ensure_ascii=False, indent=1))
-    print(len(grad), "graduações,", len(pos), "pós,", len(prof), "profissionalizantes,", len(formacao_ped), "formações pedagógicas")
+    print(len(grad), "graduações,", len(pos), "pós,", len(prof), "profissionalizantes,", len(curta["aperfeicoamento"]), "aperfeiçoamentos,", len(curta["curtos"]), "cursos curtos,", len(formacao_ped), "formações pedagógicas")
 
 
 if __name__ == "__main__":

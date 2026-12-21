@@ -87,7 +87,7 @@ AREA_GRAD = [
     ("Gestão e negócios", r"."),
 ]
 AREA_POS = {
-    "DIREITO": "Direito", "EDUCAÇÃO": "Educação", "ENGENHARIA": "Engenharia",
+    "DIREITO": "Direito", "DIRETO": "Direito", "NEGÓCIOS, MARKETING E TECNOLOGIA": "Gestão e negócios", "EDUCAÇÃO": "Educação", "ENGENHARIA": "Engenharia",
     "GESTÃO E NEGÓCIOS": "Gestão e negócios", "SAÚDE E BEM-ESTAR": "Saúde e bem-estar", "TECNOLOGIA": "Tecnologia",
 }
 
@@ -142,20 +142,34 @@ def main():
     for g in grad:
         g["versao_2_0"].sort()
 
-    pos, vistos = [], set()
+    # A aba traz, em sequência: pós-graduações, aperfeiçoamentos, cursos curtos e profissionalizantes.
+    # Só o primeiro bloco é pós; ele termina na primeira linha "Aperfeiçoamento em ...".
+    linhas_pos = []
     for linha in abas["Pós-Graduação"]:
-        area_bruta, bruto = (list(linha) + ["", ""])[:2]
+        if linha and linha[0].lower().startswith(("aperfeiçoamento", "profissionalizante")):
+            break
+        linhas_pos.append(linha)
+    pos, por_chave = [], {}
+    for linha in linhas_pos:
+        bruto, area_bruta, prazo = (list(linha) + ["", "", ""])[:3]
         bruto = bruto.rstrip(".")
         if not bruto:
             continue
         nome = titulo(bruto)
-        nome = re.sub(r"^MBA Em ", "MBA em ", nome).replace("MBA em Executivo", "MBA Executivo").replace("(T&d)", "(T&D)").replace("IOT", "IoT")
+        nome = re.sub(r"^MBA Em ", "MBA em ", nome).replace("MBA em Executivo", "MBA Executivo").replace("(T&d)", "(T&D)").replace("(Ted)", "(T&D)").replace("(Pmo)", "(PMO)").replace("IOT", "IoT").replace(" Esg ", " ESG ").replace(" Sst,", " SST,")
         chave = slug(nome)
-        if chave in vistos:
+        meses = semestres(prazo.split()[0]) if prazo else None
+        if chave in por_chave:
+            if meses and meses not in por_chave[chave]["meses"]:
+                por_chave[chave]["meses"].append(meses)
             continue
-        vistos.add(chave)
-        pos.append({"nome": nome, "area": AREA_POS.get(area_bruta.upper(), titulo(area_bruta)),
-                    "tipo": "MBA" if nome.upper().startswith("MBA") else "Especialização", "slug": chave})
+        area = AREA_POS.get(area_bruta.upper(), titulo(area_bruta))
+        item = {"nome": nome, "area": area, "tipo": "MBA" if nome.upper().startswith("MBA") else "Especialização",
+                "meses": [meses] if meses else [], "slug": chave}
+        por_chave[chave] = item
+        pos.append(item)
+    for item in pos:
+        item["meses"].sort()
     pos.sort(key=lambda i: (i["area"], slug(i["nome"])))
 
     prof = [{"nome": titulo(re.sub(r"^PROFISSIONALIZANTE DE ", "", l[0])), "slug": slug(l[0])}

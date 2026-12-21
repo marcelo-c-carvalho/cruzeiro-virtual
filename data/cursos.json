@@ -1291,1752 +1291,3133 @@
    "nome": "Auditoria e Controladoria Governamental",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "auditoria-e-controladoria-governamental"
   },
   {
    "nome": "Ciências Jurídicas",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6
+   ],
    "slug": "ciencias-juridicas"
   },
   {
    "nome": "Compliance, Governança Corporativa e Auditoria",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "compliance-governanca-corporativa-e-auditoria"
   },
   {
    "nome": "Conciliação, Mediação e Arbitragem",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "conciliacao-mediacao-e-arbitragem"
   },
   {
    "nome": "Defesa Civil: Gestão de Riscos e Desastres",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6
+   ],
    "slug": "defesa-civil-gestao-de-riscos-e-desastres"
   },
   {
    "nome": "Direito Administrativo",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-administrativo"
   },
   {
    "nome": "Direito Administrativo e Gestão Pública",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-administrativo-e-gestao-publica"
   },
   {
    "nome": "Direito Ambiental",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-ambiental"
   },
   {
    "nome": "Direito com Ênfase em IA",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-com-enfase-em-ia"
   },
   {
    "nome": "Direito Constitucional",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-constitucional"
   },
   {
    "nome": "Direito Contratual para Gestão de Negócios",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-contratual-para-gestao-de-negocios"
   },
   {
    "nome": "Direito de Família e Sucessões",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-de-familia-e-sucessoes"
   },
   {
    "nome": "Direito Digital",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-digital"
   },
   {
    "nome": "Direito Digital e Lei Geral de Proteção de Dados",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-digital-e-lei-geral-de-protecao-de-dados"
   },
   {
    "nome": "Direito do Trabalho",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-do-trabalho"
+  },
+  {
+   "nome": "Direito do Trabalho Estratégico e Gestão de Passivos Trabalhistas",
+   "area": "Direito",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "direito-do-trabalho-estrategico-e-gestao-de-passivos-trabalhistas"
   },
   {
    "nome": "Direito e Processo Penal",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-e-processo-penal"
   },
   {
    "nome": "Direito Empresarial",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-empresarial"
   },
   {
    "nome": "Direito Imobiliário e Condominial",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-imobiliario-e-condominial"
   },
   {
    "nome": "Direito Internacional",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-internacional"
   },
   {
    "nome": "Direito Médico e Hospitalar",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-medico-e-hospitalar"
   },
   {
    "nome": "Direito Militar",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6
+   ],
    "slug": "direito-militar"
   },
   {
    "nome": "Direito Penal",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-penal"
   },
   {
    "nome": "Direito Previdenciário",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-previdenciario"
   },
   {
    "nome": "Direito Processual Civil",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-processual-civil"
   },
   {
    "nome": "Direito Público",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-publico"
   },
   {
    "nome": "Direito Tributário",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "direito-tributario"
+  },
+  {
+   "nome": "Especialização Militar em Competências Jurídicas",
+   "area": "Direito",
+   "tipo": "Especialização",
+   "meses": [
+    12
+   ],
+   "slug": "especializacao-militar-em-competencias-juridicas"
   },
   {
    "nome": "Ética, Cidadania e Direitos Humanos",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "etica-cidadania-e-direitos-humanos"
   },
   {
    "nome": "Ética Digital e Direito Aplicado",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "etica-digital-e-direito-aplicado"
+  },
+  {
+   "nome": "Governança, Controle e Transparência na Gestão Pública Contemporânea",
+   "area": "Direito",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "governanca-controle-e-transparencia-na-gestao-publica-contemporanea"
   },
   {
    "nome": "Governança Jurídica no Ciberespaço",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "governanca-juridica-no-ciberespaco"
+  },
+  {
+   "nome": "Integridade Corporativa, ESG e Governança de Riscos",
+   "area": "Direito",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "integridade-corporativa-esg-e-governanca-de-riscos"
   },
   {
    "nome": "MBA em Direito com Ênfase em Gestão de Finanças e IA",
    "area": "Direito",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-direito-com-enfase-em-gestao-de-financas-e-ia"
   },
   {
    "nome": "Segurança Pública e Cidadania",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "seguranca-publica-e-cidadania"
   },
   {
    "nome": "Segurança Pública e Criminologia",
    "area": "Direito",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "seguranca-publica-e-criminologia"
   },
   {
    "nome": "Alfabetização e Letramento",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "alfabetizacao-e-letramento"
+  },
+  {
+   "nome": "Alfabetização, Letramento e Linguagem na Infância",
+   "area": "Educação",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "alfabetizacao-letramento-e-linguagem-na-infancia"
   },
   {
    "nome": "Atendimento Educacional Especializado",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "atendimento-educacional-especializado"
   },
   {
    "nome": "Ciências da Educação",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "ciencias-da-educacao"
   },
   {
    "nome": "Coordenação Pedagógica",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "coordenacao-pedagogica"
+  },
+  {
+   "nome": "Desenvolvimento Infantil, Família e Escola",
+   "area": "Educação",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "desenvolvimento-infantil-familia-e-escola"
   },
   {
    "nome": "Design Instrucional e Pedagogia do e-Learning",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "design-instrucional-e-pedagogia-do-e-learning"
   },
   {
    "nome": "Docência no Ensino Superior",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "docencia-no-ensino-superior"
   },
   {
-   "nome": "Educação a Distância e Ambientes Virtuais",
+   "nome": "Educação À Distância e Ambientes Virtuais",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-a-distancia-e-ambientes-virtuais"
   },
   {
    "nome": "Educação a Distância: Elaboração Material",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-a-distancia-elaboracao-material"
   },
   {
    "nome": "Educação Ambiental",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-ambiental"
   },
   {
    "nome": "Educação Bilíngue",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-bilingue"
   },
   {
    "nome": "Educação com Ênfase em Inteligência Artificial",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-com-enfase-em-inteligencia-artificial"
   },
   {
    "nome": "Educação Especial com Ênfase em Braille",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-especial-com-enfase-em-braille"
   },
   {
    "nome": "Educação Especial com Ênfase em Deficiência Auditiva e Surdo-Cegueira",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6
+   ],
    "slug": "educacao-especial-com-enfase-em-deficiencia-auditiva-e-surdo-cegueira"
+  },
+  {
+   "nome": "Educação Especial com Ênfase em Deficiência Auditiva e Surdocegueira",
+   "area": "Educação",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "educacao-especial-com-enfase-em-deficiencia-auditiva-e-surdocegueira"
   },
   {
    "nome": "Educação Especial com Ênfase em Deficiência Física",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-especial-com-enfase-em-deficiencia-fisica"
   },
   {
    "nome": "Educação Especial com Ênfase em Deficiência Intelectual",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-especial-com-enfase-em-deficiencia-intelectual"
   },
   {
    "nome": "Educação Especial com Ênfase em Deficiência Visual, Orientação e Mobilidade",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-especial-com-enfase-em-deficiencia-visual-orientacao-e-mobilidade"
   },
   {
    "nome": "Educação Especial com Ênfase em Dislexia e Distúrbios de Linguagem e Escrita",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-especial-com-enfase-em-dislexia-e-disturbios-de-linguagem-e-escrita"
   },
   {
    "nome": "Educação Especial com Ênfase em Educação Física Adaptada",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-especial-com-enfase-em-educacao-fisica-adaptada"
   },
   {
    "nome": "Educação Especial com Ênfase em TEA (Transtorno do Espectro Autista)",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-especial-com-enfase-em-tea-transtorno-do-espectro-autista"
   },
   {
    "nome": "Educação Financeira",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-financeira"
   },
   {
    "nome": "Educação Física Escolar",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-fisica-escolar"
   },
   {
    "nome": "Educação Inclusiva",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-inclusiva"
   },
   {
    "nome": "Educação Inclusiva e Saúde com Ênfase em Tecnologia",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-inclusiva-e-saude-com-enfase-em-tecnologia"
+  },
+  {
+   "nome": "Educação Inclusiva, Neurodiversidade e Altas Habilidades",
+   "area": "Educação",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "educacao-inclusiva-neurodiversidade-e-altas-habilidades"
   },
   {
    "nome": "Educação Infantil",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-infantil"
   },
   {
    "nome": "Educação na Saúde",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "educacao-na-saude"
   },
   {
    "nome": "EJA - Educação de Jovens e Adultos",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "eja-educacao-de-jovens-e-adultos"
   },
   {
    "nome": "Ensino Lúdico",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "ensino-ludico"
   },
   {
    "nome": "Gamificação na Educação",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gamificacao-na-educacao"
   },
   {
    "nome": "Gestão da Educação a Distância",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-da-educacao-a-distancia"
   },
   {
    "nome": "Gestão do Ensino Superior",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-do-ensino-superior"
   },
   {
    "nome": "Gestão Escolar",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-escolar"
   },
   {
    "nome": "Língua Brasileira de Sinais - Libras",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "lingua-brasileira-de-sinais-libras"
   },
   {
    "nome": "Literatura Infantil",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "literatura-infantil"
   },
   {
    "nome": "Metodologia do Ensino de Artes",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologia-do-ensino-de-artes"
   },
   {
    "nome": "Metodologia do Ensino de Astronomia",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologia-do-ensino-de-astronomia"
   },
   {
    "nome": "Metodologia do Ensino de Biologia",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologia-do-ensino-de-biologia"
   },
   {
    "nome": "Metodologia do Ensino de Educação Física",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologia-do-ensino-de-educacao-fisica"
   },
   {
    "nome": "Metodologia do Ensino de Filosofia",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologia-do-ensino-de-filosofia"
   },
   {
    "nome": "Metodologia do Ensino de Física",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologia-do-ensino-de-fisica"
   },
   {
    "nome": "Metodologia do Ensino de Geografia",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologia-do-ensino-de-geografia"
   },
   {
    "nome": "Metodologia do Ensino de História",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologia-do-ensino-de-historia"
   },
   {
    "nome": "Metodologia do Ensino de Língua Inglesa",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologia-do-ensino-de-lingua-inglesa"
   },
   {
    "nome": "Metodologia do Ensino de Língua Portuguesa",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologia-do-ensino-de-lingua-portuguesa"
   },
   {
    "nome": "Metodologia do Ensino de Matemática",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologia-do-ensino-de-matematica"
   },
   {
    "nome": "Metodologia do Ensino de Química",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologia-do-ensino-de-quimica"
   },
   {
    "nome": "Metodologia do Ensino de Sociologia",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologia-do-ensino-de-sociologia"
   },
   {
    "nome": "Metodologia do Ensino Religioso",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologia-do-ensino-religioso"
   },
   {
    "nome": "Metodologias Ativas e Práticas Educacionais",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "metodologias-ativas-e-praticas-educacionais"
   },
   {
    "nome": "Motricidade e Desenvolvimento Motor na Educação Infantil",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "motricidade-e-desenvolvimento-motor-na-educacao-infantil"
   },
   {
-   "nome": "Neurociências Aplicada a Educação",
+   "nome": "Neuroaprendizagem e Neuropsicologia Aplicada À Educação",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "neuroaprendizagem-e-neuropsicologia-aplicada-a-educacao"
+  },
+  {
+   "nome": "Neurociências Aplicada À Educação",
+   "area": "Educação",
+   "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "neurociencias-aplicada-a-educacao"
   },
   {
    "nome": "Neuropsicopedagogia",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "neuropsicopedagogia"
   },
   {
    "nome": "Pedagogia Empresarial e Educação Corporativa",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "pedagogia-empresarial-e-educacao-corporativa"
+  },
+  {
+   "nome": "Psicanálise, Psicopatologia e Clínica Contemporânea",
+   "area": "Educação",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "psicanalise-psicopatologia-e-clinica-contemporanea"
   },
   {
    "nome": "Psicologia Educacional",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "psicologia-educacional"
   },
   {
    "nome": "Psicomotricidade",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "psicomotricidade"
   },
   {
    "nome": "Psicomotricidade na Educação Infantil",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "psicomotricidade-na-educacao-infantil"
   },
   {
    "nome": "Psicopedagogia",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "psicopedagogia"
   },
   {
    "nome": "Psicopedagogia com Ênfase em Educação Especial",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "psicopedagogia-com-enfase-em-educacao-especial"
+  },
+  {
+   "nome": "Psicopedagogia: Diagnóstico e Intervenção em Aprendizagem",
+   "area": "Educação",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "psicopedagogia-diagnostico-e-intervencao-em-aprendizagem"
   },
   {
    "nome": "Secretariado Escolar",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "secretariado-escolar"
   },
   {
    "nome": "Supervisão e Orientação Educacional",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "supervisao-e-orientacao-educacional"
   },
   {
    "nome": "Tecnologias Digitais e Inovação na Educação",
    "area": "Educação",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "tecnologias-digitais-e-inovacao-na-educacao"
   },
   {
    "nome": "Arquitetura, Sustentabilidade e Meio Ambiente",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "arquitetura-sustentabilidade-e-meio-ambiente"
   },
   {
    "nome": "Design de Interiores",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    12
+   ],
    "slug": "design-de-interiores"
   },
   {
    "nome": "Engenharia Ambiental e Saneamento Básico",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    12
+   ],
    "slug": "engenharia-ambiental-e-saneamento-basico"
   },
   {
    "nome": "Engenharia de Produção",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    12
+   ],
    "slug": "engenharia-de-producao"
   },
   {
    "nome": "Engenharia de Segurança do Trabalho",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    12
+   ],
    "slug": "engenharia-de-seguranca-do-trabalho"
   },
   {
    "nome": "Engenharia de Soldagem",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "engenharia-de-soldagem"
   },
   {
    "nome": "Engenharia e Arquitetura Sustentável",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "engenharia-e-arquitetura-sustentavel"
   },
   {
    "nome": "Engenharia Econômica e Finanças Corporativas",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "engenharia-economica-e-financas-corporativas"
   },
   {
    "nome": "Geoprocessamento e Energias Renováveis em Engenharia",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "geoprocessamento-e-energias-renovaveis-em-engenharia"
   },
   {
    "nome": "Gestão Ambiental",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-ambiental"
   },
   {
    "nome": "Gestão de Serviços 5.0",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-de-servicos-5-0"
   },
   {
    "nome": "Gestão e Tecnologias em Energia",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-e-tecnologias-em-energia"
   },
   {
    "nome": "Indústria 5.0",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "industria-5-0"
   },
   {
    "nome": "Saúde e Segurança do Trabalho",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "saude-e-seguranca-do-trabalho"
+  },
+  {
+   "nome": "Segurança Industrial e Gestão de Riscos Ocupacionais",
+   "area": "Engenharia",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "seguranca-industrial-e-gestao-de-riscos-ocupacionais"
   },
   {
    "nome": "Sistemas de Gestão Integrados em Qualidade, Segurança do Trabalho e Meio Ambiente",
    "area": "Engenharia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "sistemas-de-gestao-integrados-em-qualidade-seguranca-do-trabalho-e-meio-ambiente"
   },
   {
    "nome": "Administração de Recursos Humanos",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "administracao-de-recursos-humanos"
   },
   {
    "nome": "Administração e Gestão de Projetos Sociais",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "administracao-e-gestao-de-projetos-sociais"
   },
   {
    "nome": "Administração Hospitalar",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "administracao-hospitalar"
   },
   {
    "nome": "Administração para Engenheiros",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "administracao-para-engenheiros"
   },
   {
    "nome": "Administração Patrimonial em Organizações Públicas",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "administracao-patrimonial-em-organizacoes-publicas"
   },
   {
    "nome": "Administração Pública",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "administracao-publica"
   },
   {
    "nome": "Agromarketing, Tecnologia e Inovação",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "agromarketing-tecnologia-e-inovacao"
   },
   {
    "nome": "Auditoria, Compliance e Gestão de Riscos",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "auditoria-compliance-e-gestao-de-riscos"
   },
   {
    "nome": "Comércio Exterior e Relações Internacionais",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "comercio-exterior-e-relacoes-internacionais"
   },
   {
    "nome": "Comunicação Corporativa",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "comunicacao-corporativa"
   },
   {
    "nome": "Contabilidade, Auditoria e Controladoria",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "contabilidade-auditoria-e-controladoria"
   },
   {
    "nome": "Contabilidade Pública",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "contabilidade-publica"
   },
   {
    "nome": "Departamento de Pessoal e Legislação Trabalhista",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "departamento-de-pessoal-e-legislacao-trabalhista"
   },
   {
    "nome": "Desenvolvimento e Sustentabilidade",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "desenvolvimento-e-sustentabilidade"
   },
   {
    "nome": "Economia Criativa, Cultura e Inovação",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "economia-criativa-cultura-e-inovacao"
   },
   {
    "nome": "Economia e Gestão em Saúde",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "economia-e-gestao-em-saude"
+  },
+  {
+   "nome": "Finanças Corporativas, Mercado de Capitais e Análise de Cenários",
+   "area": "Gestão e negócios",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "financas-corporativas-mercado-de-capitais-e-analise-de-cenarios"
   },
   {
    "nome": "Gerenciamento de Crises",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gerenciamento-de-crises"
   },
   {
    "nome": "Gestão de Comunicação na Saúde Pública",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-de-comunicacao-na-saude-publica"
   },
   {
    "nome": "Gestão de Contratos",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-de-contratos"
   },
   {
    "nome": "Gestão de Cooperativas",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-de-cooperativas"
   },
   {
    "nome": "Gestão de Custos e Formação de Preços",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-de-custos-e-formacao-de-precos"
   },
   {
    "nome": "Gestão de Investimentos",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-de-investimentos"
   },
   {
    "nome": "Gestão de Negócios Audiovisuais e Transmídias",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-de-negocios-audiovisuais-e-transmidias"
   },
   {
    "nome": "Gestão de Projetos Sociais com Famílias",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-de-projetos-sociais-com-familias"
   },
   {
    "nome": "Gestão do Agronegócio",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-do-agronegocio"
   },
   {
    "nome": "Gestão e Inovação em Serviços de Saúde",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-e-inovacao-em-servicos-de-saude"
   },
   {
    "nome": "Gestão e Lideranças em Saúde",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-e-liderancas-em-saude"
+  },
+  {
+   "nome": "Gestão Educacional, Inovação e Docência no Ensino Superior",
+   "area": "Gestão e negócios",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "gestao-educacional-inovacao-e-docencia-no-ensino-superior"
   },
   {
    "nome": "Gestão em Saúde com Ênfase em Governança e Tecnologias",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-em-saude-com-enfase-em-governanca-e-tecnologias"
+  },
+  {
+   "nome": "Gestão Estratégica de Pessoas, Cultura e Alta Performance",
+   "area": "Gestão e negócios",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "gestao-estrategica-de-pessoas-cultura-e-alta-performance"
+  },
+  {
+   "nome": "Gestão Estratégica de Projetos e Escritório de Projetos (PMO)",
+   "area": "Gestão e negócios",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "gestao-estrategica-de-projetos-e-escritorio-de-projetos-pmo"
+  },
+  {
+   "nome": "Gestão Estratégica e Governança Pública Militar",
+   "area": "Gestão e negócios",
+   "tipo": "Especialização",
+   "meses": [
+    6
+   ],
+   "slug": "gestao-estrategica-e-governanca-publica-militar"
   },
   {
    "nome": "Gestão Estratégica em Tecnologia e Inovação",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-estrategica-em-tecnologia-e-inovacao"
   },
   {
    "nome": "Gestão Financeira e Orçamentária em Organizações Públicas",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-financeira-e-orcamentaria-em-organizacoes-publicas"
   },
   {
    "nome": "Jornalismo de Dados",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "jornalismo-de-dados"
   },
   {
    "nome": "Jornalismo Digital",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "jornalismo-digital"
   },
   {
    "nome": "Jornalismo Esportivo",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "jornalismo-esportivo"
   },
   {
    "nome": "Marketing Digital",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "marketing-digital"
   },
   {
    "nome": "Marketing Digital em Saúde",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "marketing-digital-em-saude"
   },
   {
    "nome": "Marketing e Gestão de Clientes",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "marketing-e-gestao-de-clientes"
   },
   {
-   "nome": "Marketing e Inovação para Pequenas e Medias Empresas",
+   "nome": "Marketing e Inovação para Pequenas e Médias Empresas",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "marketing-e-inovacao-para-pequenas-e-medias-empresas"
   },
   {
    "nome": "Marketing e Varejo",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "marketing-e-varejo"
+  },
+  {
+   "nome": "Marketing Estratégico, Branding e Expansão de Negócios",
+   "area": "Gestão e negócios",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "marketing-estrategico-branding-e-expansao-de-negocios"
   },
   {
    "nome": "Matemática Financeira e Estatística",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "matematica-financeira-e-estatistica"
   },
   {
    "nome": "MBA em Auditoria e Finanças",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-auditoria-e-financas"
   },
   {
    "nome": "MBA em Comércio Exterior",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-comercio-exterior"
   },
   {
    "nome": "MBA em Comunicação e Marketing",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-comunicacao-e-marketing"
   },
   {
    "nome": "MBA em Controladoria e Finanças",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-controladoria-e-financas"
   },
   {
    "nome": "MBA em Educação Corporativa, Desenvolvimento e Gestão da Aprendizagem",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-educacao-corporativa-desenvolvimento-e-gestao-da-aprendizagem"
   },
   {
    "nome": "MBA em Empreendedorismo e Inovação",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-empreendedorismo-e-inovacao"
   },
   {
    "nome": "MBA em ESG, Diversidade e Inclusão",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-esg-diversidade-e-inclusao"
   },
   {
    "nome": "MBA em ESG e Gestão de Práticas Empresariais Sustentáveis",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-esg-e-gestao-de-praticas-empresariais-sustentaveis"
   },
   {
    "nome": "MBA em Finanças Corporativas",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-financas-corporativas"
   },
   {
    "nome": "MBA em Gerenciamento de Projetos",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-gerenciamento-de-projetos"
   },
   {
-   "nome": "MBA em Gestão Comercial de Prod e Serv. de Inst. Financeiras",
+   "nome": "MBA em Gestão Comercial de Prod. e Serv. de Inst. Financeiras",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6
+   ],
    "slug": "mba-em-gestao-comercial-de-prod-e-serv-de-inst-financeiras"
+  },
+  {
+   "nome": "MBA em Gestão Comercial de Produtos e Serviços de Instituições Financeiras",
+   "area": "Gestão e negócios",
+   "tipo": "MBA",
+   "meses": [
+    9
+   ],
+   "slug": "mba-em-gestao-comercial-de-produtos-e-servicos-de-instituicoes-financeiras"
   },
   {
    "nome": "MBA em Gestão Comercial e Vendas",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-gestao-comercial-e-vendas"
   },
   {
    "nome": "MBA em Gestão da Inovação em Multicanais de Vendas",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-gestao-da-inovacao-em-multicanais-de-vendas"
   },
   {
    "nome": "MBA em Gestão da Qualidade",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-gestao-da-qualidade"
   },
   {
    "nome": "MBA em Gestão de Processos",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-gestao-de-processos"
   },
   {
    "nome": "MBA em Gestão Empresarial",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-gestao-empresarial"
   },
   {
    "nome": "MBA em Gestão Estratégica de Compras",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-gestao-estrategica-de-compras"
   },
   {
    "nome": "MBA em Gestão Estratégica de Pessoas",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-gestao-estrategica-de-pessoas"
   },
   {
    "nome": "MBA em Gestão Estratégica de Pessoas com People Analytics",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-gestao-estrategica-de-pessoas-com-people-analytics"
   },
   {
    "nome": "MBA em Gestão Financeira",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-gestao-financeira"
   },
   {
    "nome": "MBA em Gestão Pública",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-gestao-publica"
+  },
+  {
+   "nome": "MBA em Growth Hacking",
+   "area": "Gestão e negócios",
+   "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
+   "slug": "mba-em-growth-hacking"
   },
   {
    "nome": "MBA em Inteligência Financeira",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-inteligencia-financeira"
   },
   {
    "nome": "MBA em Liderança e Coaching",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-lideranca-e-coaching"
   },
   {
    "nome": "MBA em Negócios Digitais",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-negocios-digitais"
   },
   {
    "nome": "MBA em Relações Internacionais",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-relacoes-internacionais"
   },
   {
    "nome": "MBA em Supply Chain e Logística Integrada",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-supply-chain-e-logistica-integrada"
   },
   {
    "nome": "MBA em Sustentabilidade Empresarial e Governança Corporativa",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-sustentabilidade-empresarial-e-governanca-corporativa"
   },
   {
    "nome": "MBA Executivo",
    "area": "Gestão e negócios",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-executivo"
   },
   {
    "nome": "Perícia Contábil",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "pericia-contabil"
   },
   {
    "nome": "Políticas e Gestão de Segurança Pública",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "politicas-e-gestao-de-seguranca-publica"
   },
   {
    "nome": "Práticas de Metodologias Ágeis",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "praticas-de-metodologias-ageis"
   },
   {
    "nome": "Produção e Criação Audiovisual e Transmídia",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "producao-e-criacao-audiovisual-e-transmidia"
   },
   {
    "nome": "Psicologia Organizacional",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "psicologia-organizacional"
   },
   {
    "nome": "Recursos Humanos - Rotinas e Cálculos Trabalhistas",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "recursos-humanos-rotinas-e-calculos-trabalhistas"
   },
   {
    "nome": "Secretariado Executivo",
    "area": "Gestão e negócios",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "secretariado-executivo"
+  },
+  {
+   "nome": "Sistema de Gestão Integrada de SST, Meio Ambiente e Ergonomia",
+   "area": "Gestão e negócios",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "sistema-de-gestao-integrada-de-sst-meio-ambiente-e-ergonomia"
   },
   {
    "nome": "Análise e Interpretação de Exames Complementares Oculares",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6
+   ],
    "slug": "analise-e-interpretacao-de-exames-complementares-oculares"
   },
   {
    "nome": "Análises Clínicas e Toxicológicas",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "analises-clinicas-e-toxicologicas"
   },
   {
    "nome": "Aromaterapia Clínica",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "aromaterapia-clinica"
   },
   {
    "nome": "Aspectos Clínicos e Fisiopatológicos da Dor",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "aspectos-clinicos-e-fisiopatologicos-da-dor"
+  },
+  {
+   "nome": "Assistência Farmacêutica, Políticas de Saúde e Judicialização",
+   "area": "Saúde e bem-estar",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "assistencia-farmaceutica-politicas-de-saude-e-judicializacao"
   },
   {
    "nome": "Assistência Social e Saúde Pública",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "assistencia-social-e-saude-publica"
   },
   {
    "nome": "Avaliação Clínica da Visão Binocular",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    12
+   ],
    "slug": "avaliacao-clinica-da-visao-binocular"
   },
   {
    "nome": "Biomecânica e Cinesiologia Aplicada ao Movimento Humano",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "biomecanica-e-cinesiologia-aplicada-ao-movimento-humano"
   },
   {
    "nome": "Contatologia Avançada",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    12
+   ],
    "slug": "contatologia-avancada"
   },
   {
    "nome": "Cuidados Paliativos",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "cuidados-paliativos"
   },
   {
    "nome": "Docência no Ensino Superior com Ênfase em Optometria",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6
+   ],
    "slug": "docencia-no-ensino-superior-com-enfase-em-optometria"
   },
   {
    "nome": "Enfermagem do Trabalho",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "enfermagem-do-trabalho"
   },
   {
    "nome": "Enfermagem em Centro Cirúrgico e Central de Materiais",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "enfermagem-em-centro-cirurgico-e-central-de-materiais"
   },
   {
    "nome": "Enfermagem em Estomaterapia",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "enfermagem-em-estomaterapia"
   },
   {
    "nome": "Enfermagem em Nefrologia",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "enfermagem-em-nefrologia"
   },
   {
    "nome": "Enfermagem em Oncologia",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "enfermagem-em-oncologia"
   },
   {
    "nome": "Enfermagem em Pediatria e Neonatologia",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "enfermagem-em-pediatria-e-neonatologia"
   },
   {
    "nome": "Enfermagem em Saúde da Família",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "enfermagem-em-saude-da-familia"
   },
   {
    "nome": "Enfermagem em Unidade de Terapia Intensiva",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "enfermagem-em-unidade-de-terapia-intensiva"
   },
   {
    "nome": "Enfermagem em Urgência e Emergência",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "enfermagem-em-urgencia-e-emergencia"
+  },
+  {
+   "nome": "Enfermagem em Urgência, Emergência e Cuidados Críticos",
+   "area": "Saúde e bem-estar",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "enfermagem-em-urgencia-emergencia-e-cuidados-criticos"
   },
   {
    "nome": "Enfermagem Ginecológica",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "enfermagem-ginecologica"
   },
   {
    "nome": "Estudos em Ortopedia e Traumatologia",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "estudos-em-ortopedia-e-traumatologia"
   },
   {
    "nome": "Farmácia Clínica",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "farmacia-clinica"
   },
   {
    "nome": "Farmácia Homeopática",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "farmacia-homeopatica"
   },
   {
    "nome": "Farmácia Hospitalar",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "farmacia-hospitalar"
   },
   {
    "nome": "Fisiologia do Exercício",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "fisiologia-do-exercicio"
   },
   {
    "nome": "Fisioterapia Dermatofuncional e Cosmetologia",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "fisioterapia-dermatofuncional-e-cosmetologia"
   },
   {
    "nome": "Fisioterapia do Trabalho e Ergonomia",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "fisioterapia-do-trabalho-e-ergonomia"
   },
   {
    "nome": "Fisioterapia em Terapia Intensiva",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "fisioterapia-em-terapia-intensiva"
   },
   {
    "nome": "Gestão de Laboratório de Análises Clínicas",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-de-laboratorio-de-analises-clinicas"
   },
   {
    "nome": "Gestão e Marketing em Esporte e Lazer",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-e-marketing-em-esporte-e-lazer"
   },
   {
    "nome": "Gestão em Enfermagem",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-em-enfermagem"
   },
   {
    "nome": "Gestão Farmacêutica",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-farmaceutica"
   },
   {
    "nome": "Gestão Industrial Farmacêutica",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-industrial-farmaceutica"
   },
   {
    "nome": "Marketing do Varejo Farmacêutico",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "marketing-do-varejo-farmaceutico"
   },
   {
    "nome": "Marketing e Gestão de Negócios para Ópticas e Consultórios Optométricos",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6
+   ],
    "slug": "marketing-e-gestao-de-negocios-para-opticas-e-consultorios-optometricos"
   },
   {
    "nome": "MBA em Gestão em Saúde",
    "area": "Saúde e bem-estar",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-gestao-em-saude"
   },
   {
    "nome": "MBA Executivo em Gestão de Farmácias e Drogarias",
    "area": "Saúde e bem-estar",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-executivo-em-gestao-de-farmacias-e-drogarias"
   },
   {
    "nome": "Naturopatia",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "naturopatia"
   },
   {
    "nome": "Neuropsicologia",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "neuropsicologia"
   },
   {
-   "nome": "Nutrição Aplicada a Estética",
+   "nome": "Nutrição Aplicada À Estética",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "nutricao-aplicada-a-estetica"
   },
   {
    "nome": "Nutrição Esportiva",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "nutricao-esportiva"
   },
   {
    "nome": "Práticas Integrativas e Complementares em Saúde",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "praticas-integrativas-e-complementares-em-saude"
   },
   {
    "nome": "Prótese Ocular",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    12
+   ],
    "slug": "protese-ocular"
   },
   {
    "nome": "Psicanálise",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "psicanalise"
   },
   {
    "nome": "Psicologia Hospitalar",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "psicologia-hospitalar"
   },
   {
    "nome": "Psicologia Positiva",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "psicologia-positiva"
   },
   {
    "nome": "Saúde Coletiva na Gestão de Serviços",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "saude-coletiva-na-gestao-de-servicos"
+  },
+  {
+   "nome": "Saúde Coletiva, Saúde Mental e Qualidade de Vida",
+   "area": "Saúde e bem-estar",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "saude-coletiva-saude-mental-e-qualidade-de-vida"
   },
   {
    "nome": "Saúde Pública",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "saude-publica"
   },
   {
    "nome": "Saúde Pública com Ênfase em Saúde da Família",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "saude-publica-com-enfase-em-saude-da-familia"
   },
   {
    "nome": "Serviço Social e Assistência Social na Saúde",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "servico-social-e-assistencia-social-na-saude"
   },
   {
    "nome": "Serviços de Saúde com Ênfase em Direito",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "servicos-de-saude-com-enfase-em-direito"
   },
   {
    "nome": "Terapia Cognitivo-Comportamental",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "terapia-cognitivo-comportamental"
   },
   {
    "nome": "Treinamento Funcional para a Saúde e Condicionamento",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "treinamento-funcional-para-a-saude-e-condicionamento"
   },
   {
    "nome": "Vigilância Sanitária e Qualidade de Alimentos",
    "area": "Saúde e bem-estar",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "vigilancia-sanitaria-e-qualidade-de-alimentos"
   },
   {
    "nome": "Aprendizado de Máquina (Machine Learning)",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "aprendizado-de-maquina-machine-learning"
   },
   {
    "nome": "Aprendizagem Criativa e Pensamento Computacional",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "aprendizagem-criativa-e-pensamento-computacional"
   },
   {
    "nome": "Automação Residencial",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "automacao-residencial"
   },
   {
    "nome": "Banco de Dados e Business Intelligence",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "banco-de-dados-e-business-intelligence"
   },
   {
    "nome": "Ciência de Dados",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "ciencia-de-dados"
   },
   {
    "nome": "Ciência de Dados e Big Data Analytics",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "ciencia-de-dados-e-big-data-analytics"
   },
   {
    "nome": "Ciência de Dados e Saúde Digital",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "ciencia-de-dados-e-saude-digital"
   },
   {
    "nome": "Cybersecurity",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "cybersecurity"
   },
   {
    "nome": "Data Mastery",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "data-mastery"
   },
   {
    "nome": "Data Warehouse e Business Intelligence",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "data-warehouse-e-business-intelligence"
   },
   {
    "nome": "Desenvolvimento de Software com Práticas DevOps",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "desenvolvimento-de-software-com-praticas-devops"
   },
   {
    "nome": "Digital Mastery: Gestão da Tecnologia em Negócios",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "digital-mastery-gestao-da-tecnologia-em-negocios"
   },
   {
    "nome": "Engenharia de Inteligência Artificial",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "engenharia-de-inteligencia-artificial"
   },
   {
    "nome": "Engenharia de Redes de Computadores",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "engenharia-de-redes-de-computadores"
   },
   {
    "nome": "Engenharia de Requisitos de Software",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "engenharia-de-requisitos-de-software"
   },
   {
    "nome": "Engenharia de Software",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "engenharia-de-software"
   },
   {
    "nome": "Engenharia de Software com Métodos Ágeis",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "engenharia-de-software-com-metodos-ageis"
   },
   {
    "nome": "Game Design",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "game-design"
   },
   {
    "nome": "Gestão da Tecnologia da Informação",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-da-tecnologia-da-informacao"
   },
   {
    "nome": "Gestão de Computação em Nuvem, Cibersegurança e Redes",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-de-computacao-em-nuvem-ciberseguranca-e-redes"
   },
   {
    "nome": "Gestão de Novas Tecnologias, Transformação Digital e Agilidade",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-de-novas-tecnologias-transformacao-digital-e-agilidade"
   },
   {
    "nome": "Gestão de Produtos e Growth Hacking",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-de-produtos-e-growth-hacking"
   },
   {
    "nome": "Gestão de Tecnologia da Informação e Transformação Digital",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "gestao-de-tecnologia-da-informacao-e-transformacao-digital"
   },
   {
    "nome": "Governança de Dados",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "governanca-de-dados"
   },
   {
    "nome": "Governança em Tecnologia da Informação",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "governanca-em-tecnologia-da-informacao"
   },
   {
    "nome": "Inovação em Negócios e Desenvolvimento de Iot",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "inovacao-em-negocios-e-desenvolvimento-de-iot"
   },
   {
-   "nome": "Inteligência Aplicada a Educação e Gestão do Conhecimento",
+   "nome": "Inteligência Aplicada À Educação e Gestão do Conhecimento",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "inteligencia-aplicada-a-educacao-e-gestao-do-conhecimento"
   },
   {
    "nome": "Inteligência Artificial e Machine Learning",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "inteligencia-artificial-e-machine-learning"
   },
   {
    "nome": "Inteligência Artificial, Processamento em Linguagem Natural e Blockchain",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "inteligencia-artificial-processamento-em-linguagem-natural-e-blockchain"
   },
   {
    "nome": "Inteligência para Treinamento e Desenvolvimento (T&D) Corporativo",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "inteligencia-para-treinamento-e-desenvolvimento-t-d-corporativo"
   },
   {
    "nome": "Marketing Digital e Transformação Empresarial",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "marketing-digital-e-transformacao-empresarial"
   },
   {
    "nome": "MBA em Análise de Dados com BI e Big Data",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-analise-de-dados-com-bi-e-big-data"
   },
   {
    "nome": "MBA em Chief Data Officer (CDO)",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-chief-data-officer-cdo"
   },
   {
    "nome": "MBA em Chief Information Officer (CIO)",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-chief-information-officer-cio"
   },
   {
    "nome": "MBA em Ciência de Dados para Tomada de Decisões",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-ciencia-de-dados-para-tomada-de-decisoes"
   },
   {
    "nome": "MBA em Data Protection Officer (DPO)",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-data-protection-officer-dpo"
   },
   {
    "nome": "MBA em Empreendedorismo e Negócios Digitais",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-empreendedorismo-e-negocios-digitais"
   },
   {
    "nome": "MBA em Estratégias de Negócios com Big Data",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-estrategias-de-negocios-com-big-data"
   },
   {
    "nome": "MBA em Gestão Avançada de Projetos e Agilidade",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-gestao-avancada-de-projetos-e-agilidade"
   },
   {
    "nome": "MBA em Gestão da Inovação e Transformação Digital",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-gestao-da-inovacao-e-transformacao-digital"
   },
   {
    "nome": "MBA em Inteligência Artificial e Analytics",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-inteligencia-artificial-e-analytics"
   },
   {
    "nome": "MBA em Inteligência Artificial para Automação de Processos",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-inteligencia-artificial-para-automacao-de-processos"
   },
   {
    "nome": "MBA em Inteligência Digital e de Mercado",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-inteligencia-digital-e-de-mercado"
   },
   {
    "nome": "MBA em Inteligência e Gestão Ágil de Projetos",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-inteligencia-e-gestao-agil-de-projetos"
   },
   {
    "nome": "MBA em Marketing, Branding e Growth",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-marketing-branding-e-growth"
   },
   {
    "nome": "MBA em Projetos de Redes e Computação em Nuvem",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-projetos-de-redes-e-computacao-em-nuvem"
   },
   {
    "nome": "MBA em Segurança da Informação",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-seguranca-da-informacao"
   },
   {
    "nome": "MBA em Tecnologia da Informação",
    "area": "Tecnologia",
    "tipo": "MBA",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "mba-em-tecnologia-da-informacao"
   },
   {
    "nome": "Perícia Forense Computacional",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "pericia-forense-computacional"
   },
   {
    "nome": "Projeto e Desenvolvimento de Jogos Digitais",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "projeto-e-desenvolvimento-de-jogos-digitais"
   },
   {
    "nome": "Segurança da Informação",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "seguranca-da-informacao"
   },
   {
    "nome": "Tecnologias e Desenvolvimento Web e Mobile",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "tecnologias-e-desenvolvimento-web-e-mobile"
   },
   {
    "nome": "Tecnologias Educacionais para Ensino Digital",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "tecnologias-educacionais-para-ensino-digital"
   },
   {
    "nome": "Tecnologias Emergentes na Educação",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "tecnologias-emergentes-na-educacao"
   },
   {
-   "nome": "Telecomunicações com Ênfase em Redes - Sistemas de Informação - Internet das Coisas",
+   "nome": "Telecomunicações com Ênfase em Redes, Sistemas de Informação e Internet das Coisas",
    "area": "Tecnologia",
    "tipo": "Especialização",
-   "slug": "telecomunicacoes-com-enfase-em-redes-sistemas-de-informacao-internet-das-coisas"
+   "meses": [
+    6,
+    9
+   ],
+   "slug": "telecomunicacoes-com-enfase-em-redes-sistemas-de-informacao-e-internet-das-coisas"
   },
   {
    "nome": "Testes de Software",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "testes-de-software"
+  },
+  {
+   "nome": "Transformação Digital, Inovação e Dados Nos Negócios",
+   "area": "Tecnologia",
+   "tipo": "Especialização",
+   "meses": [
+    9
+   ],
+   "slug": "transformacao-digital-inovacao-e-dados-nos-negocios"
   },
   {
    "nome": "Transformação Digital para Negócios",
    "area": "Tecnologia",
    "tipo": "Especialização",
+   "meses": [
+    6,
+    9
+   ],
    "slug": "transformacao-digital-para-negocios"
   }
  ],

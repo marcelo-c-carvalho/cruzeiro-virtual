@@ -94,7 +94,7 @@ def montar_cursos():
                           conteudo=CONT["graduacao"].get(c["slug"]), versao_2_0=c.get("versao_2_0", [])))
     for c in CURSOS["pos"]:
         lista.append(dict(nome=c["nome"], nivel="pos", formacao=c["tipo"], area=area_chave(c["area"], "pos"), ead=True,
-                          duracao=None,
+                          duracao=None, meses=c.get("meses", []),
                           url=f"/pos-graduacao/{slug(c['nome'])}/", chave=c["slug"], conteudo=CONT["pos"].get(c["slug"]), versao_2_0=[]))
     urls = collections.Counter(c["url"] for c in lista)
     repetidas = [u for u, n in urls.items() if n > 1]
@@ -130,8 +130,13 @@ def semestres(n):
     return f"{n} semestres ({anos})"
 
 
+def prazo_meses(c):
+    m = c.get("meses") or []
+    return (" ou ".join(str(n) for n in m) + " meses") if m else ""
+
+
 def duracao(c):
-    return semestres(c["duracao"]) or "Informada na consulta"
+    return semestres(c["duracao"]) or prazo_meses(c) or "Informada na consulta"
 
 
 def presencial(c):
@@ -881,7 +886,9 @@ def pagina_curso(c):
     rel_html = "".join(f'<li><a href="{o["url"]}">{e(o["nome"])}</a><span>{e(o["formacao"])}</span></li>' for o in relacionados[:8])
     perguntas, ld_faq = faq([
         (f"Quanto custa o curso de {c['nome']}?", FAQ["valor"][1]),
-        (f"Quanto tempo dura {c['nome']}?", (f"A duração prevista é de {semestres(c['duracao'])}. " if c["duracao"] else "A duração depende da matriz vigente. ")
+        (f"Quanto tempo dura {c['nome']}?", (f"A duração prevista é de {semestres(c['duracao'])}. " if c["duracao"] else
+                                              f"O curso tem duas opções de prazo: {prazo_meses(c)}. A equipe explica a diferença entre elas. " if len(c.get("meses") or []) > 1 else
+                                              f"A duração prevista é de {prazo_meses(c)}. " if c.get("meses") else "A duração depende da matriz vigente. ")
          + ("O catálogo também tem a versão 2.0 do curso. " if c["versao_2_0"] else "")
          + "Com aproveitamento de disciplinas, o tempo pode mudar: a equipe confirma no seu caso."),
         (f"{c['nome']} tem atividades presenciais?", presencial(c)),

@@ -1,1454 +1,1290 @@
 {
- "fonte": "Planilha 'Cursos Cruzeiro Jaguariuna' (Google Drive), importada em 16/12/2026",
+ "fonte": "Planilha 'Cursos Cruzeiro Jaguariuna' (Google Drive), importada em 21/12/2026",
  "graduacao": [
   {
    "nome": "Administração",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Digital",
+   "slug": "administracao-bacharelado",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [
-    "Bacharéis para Egresso Cont Gest Gti Str",
-    "Bacharéis para Egresso Contab Gestão Gti Seg Tr"
-   ],
-   "slug": "administracao-bacharelado"
+   "versao_2_0": [
+    4
+   ]
   },
   {
    "nome": "Administração Pública",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Digital",
+   "slug": "administracao-publica-bacharelado",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "administracao-publica-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Agronomia",
    "grau": "Bacharelado",
+   "duracao": 10,
+   "modalidade": "Semipresencial",
+   "slug": "agronomia-bacharelado",
    "area": "Engenharia e exatas",
    "ead": false,
-   "categoria_planilha": [
-    "SEDES"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "agronomia-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Análise de Dados de Alta Performance",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "analise-de-dados-de-alta-performance-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "analise-de-dados-de-alta-performance-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Análise e Desenvolvimento de Sistemas",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "analise-e-desenvolvimento-de-sistemas-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "analise-e-desenvolvimento-de-sistemas-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Arquitetura e Urbanismo",
    "grau": "Bacharelado",
+   "duracao": 10,
+   "modalidade": "Semipresencial",
+   "slug": "arquitetura-e-urbanismo-bacharelado",
    "area": "Engenharia e exatas",
    "ead": false,
-   "categoria_planilha": [
-    "MAKER"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "arquitetura-e-urbanismo-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Artes Visuais",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "artes-visuais-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [
-    "Licenciados em Filosofia"
-   ],
-   "slug": "artes-visuais-licenciatura"
+   "versao_2_0": []
   },
   {
    "nome": "Banco de Dados",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "banco-de-dados-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "banco-de-dados-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Biomedicina",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "biomedicina-bacharelado",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "SAÚDE, BIOQUÍMICA E NUTRIÇÃO"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "biomedicina-bacharelado"
-  },
-  {
-   "nome": "Cibersegurança",
-   "grau": "Tecnólogo",
-   "area": "Tecnologia",
-   "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "ciberseguranca-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Ciência da Computação",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Digital",
+   "slug": "ciencia-da-computacao-bacharelado",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "ciencia-da-computacao-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Ciência de Dados",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "ciencia-de-dados-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "ciencia-de-dados-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Ciência Política",
    "grau": "Bacharelado",
+   "duracao": 6,
+   "modalidade": "Digital",
+   "slug": "ciencia-politica-bacharelado",
    "area": "Direito e segurança",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "ciencia-politica-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Ciências Biológicas",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "ciencias-biologicas-bacharelado",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "SAÚDE, BIOQUÍMICA E NUTRIÇÃO"
-   ],
-   "trilhas_diplomados": [
-    "Lic. em Física e Química",
-    "Licenciados em Física e Química"
-   ],
-   "slug": "ciencias-biologicas-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Ciências Biológicas",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "ciencias-biologicas-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "ciencias-biologicas-licenciatura"
+   "versao_2_0": [
+    3
+   ]
   },
   {
    "nome": "Ciências Contábeis",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Digital",
+   "slug": "ciencias-contabeis-bacharelado",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [
-    "Para Bacharéis Adm, Econ, Atuariais"
-   ],
-   "slug": "ciencias-contabeis-bacharelado"
+   "versao_2_0": [
+    2
+   ]
   },
   {
    "nome": "Ciências Econômicas",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Digital",
+   "slug": "ciencias-economicas-bacharelado",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [
-    "Para Egresso Administração"
-   ],
-   "slug": "ciencias-economicas-bacharelado"
+   "versao_2_0": [
+    4,
+    8
+   ]
   },
   {
    "nome": "Ciências Sociais",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "ciencias-sociais-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [
-    "Lic. em Geo, Filos e Hist",
-    "Licenciados em Geo, Filos e Hist"
-   ],
-   "slug": "ciencias-sociais-licenciatura"
+   "versao_2_0": [
+    3
+   ]
   },
   {
    "nome": "Coaching e Mentoring",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "coaching-e-mentoring-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "coaching-e-mentoring-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Coding",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "coding-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "coding-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Comércio Exterior",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "comercio-exterior-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "comercio-exterior-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Computação em Nuvem",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "computacao-em-nuvem-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "computacao-em-nuvem-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Conciliação, Mediação e Arbitragem",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "conciliacao-mediacao-e-arbitragem-tecnologo",
    "area": "Direito e segurança",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "conciliacao-mediacao-e-arbitragem-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Criminologia",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "criminologia-tecnologo",
    "area": "Direito e segurança",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "criminologia-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Desenvolvimento Back-End",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "desenvolvimento-back-end-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "desenvolvimento-back-end-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Desenvolvimento Full Stack",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "desenvolvimento-full-stack-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "desenvolvimento-full-stack-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Desenvolvimento Mobile",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "desenvolvimento-mobile-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "desenvolvimento-mobile-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Design de Animação",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "design-de-animacao-tecnologo",
    "area": "Comunicação, design e artes",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "design-de-animacao-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Design de Experiência",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "design-de-experiencia-tecnologo",
    "area": "Comunicação, design e artes",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "design-de-experiencia-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Design de Interiores",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "design-de-interiores-tecnologo",
    "area": "Comunicação, design e artes",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "design-de-interiores-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Design de Moda",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "design-de-moda-tecnologo",
    "area": "Comunicação, design e artes",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "design-de-moda-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Design de Produto",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "design-de-produto-tecnologo",
    "area": "Comunicação, design e artes",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "design-de-produto-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Design Gráfico",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "design-grafico-tecnologo",
    "area": "Comunicação, design e artes",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "design-grafico-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Educação Especial",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "educacao-especial-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "educacao-especial-licenciatura"
-  },
-  {
-   "nome": "Educação Física",
-   "grau": "Área básica de ingresso",
-   "area": "Educação e licenciaturas",
-   "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [
-    "Para Egresso Educação Física Lic"
-   ],
-   "slug": "educacao-fisica-area-basica-de-ingresso"
+   "versao_2_0": []
   },
   {
    "nome": "Educação Física",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "educacao-fisica-bacharelado",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [
-    "Para Egresso Ed Física Lic"
-   ],
-   "slug": "educacao-fisica-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Educação Física",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "educacao-fisica-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "educacao-fisica-licenciatura"
+   "versao_2_0": [
+    4
+   ]
   },
   {
    "nome": "Empreendedorismo",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "empreendedorismo-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "empreendedorismo-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Engenharia Ambiental",
    "grau": "Bacharelado",
+   "duracao": 10,
+   "modalidade": "Semipresencial",
+   "slug": "engenharia-ambiental-bacharelado",
    "area": "Engenharia e exatas",
    "ead": false,
-   "categoria_planilha": [
-    "MAKER"
-   ],
-   "trilhas_diplomados": [
-    "Para Egresso Eng Civil",
-    "Para Egresso Eng Prod Elétrica Mecãnica",
-    "Para Egresso de Gestão Ambiental"
-   ],
-   "slug": "engenharia-ambiental-bacharelado"
+   "versao_2_0": [
+    5,
+    6,
+    10
+   ]
   },
   {
    "nome": "Engenharia Civil",
    "grau": "Bacharelado",
+   "duracao": 10,
+   "modalidade": "Semipresencial",
+   "slug": "engenharia-civil-bacharelado",
    "area": "Engenharia e exatas",
    "ead": false,
-   "categoria_planilha": [
-    "MAKER"
-   ],
-   "trilhas_diplomados": [
-    "Para Oficiais Bombeiros"
-   ],
-   "slug": "engenharia-civil-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Engenharia de Computação",
    "grau": "Bacharelado",
+   "duracao": 10,
+   "modalidade": "Semipresencial",
+   "slug": "engenharia-de-computacao-bacharelado",
    "area": "Tecnologia",
    "ead": false,
-   "categoria_planilha": [
-    "MAKER"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "engenharia-de-computacao-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Engenharia de Produção",
    "grau": "Bacharelado",
+   "duracao": 10,
+   "modalidade": "Semipresencial",
+   "slug": "engenharia-de-producao-bacharelado",
    "area": "Engenharia e exatas",
    "ead": false,
-   "categoria_planilha": [
-    "MAKER"
-   ],
-   "trilhas_diplomados": [
-    "Para Egresso Civil, Elétrica Mecânica",
-    "Para Egresso Cst em GPI",
-    "Para Egresso Eng Ambiental"
-   ],
-   "slug": "engenharia-de-producao-bacharelado"
+   "versao_2_0": [
+    10
+   ]
   },
   {
    "nome": "Engenharia de Software",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Digital",
+   "slug": "engenharia-de-software-bacharelado",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "engenharia-de-software-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Engenharia Elétrica",
    "grau": "Bacharelado",
+   "duracao": 10,
+   "modalidade": "Semipresencial",
+   "slug": "engenharia-eletrica-bacharelado",
    "area": "Engenharia e exatas",
    "ead": false,
-   "categoria_planilha": [
-    "MAKER"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "engenharia-eletrica-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Engenharia Mecânica",
    "grau": "Bacharelado",
+   "duracao": 10,
+   "modalidade": "Semipresencial",
+   "slug": "engenharia-mecanica-bacharelado",
    "area": "Engenharia e exatas",
    "ead": false,
-   "categoria_planilha": [
-    "MAKER"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "engenharia-mecanica-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Engenharia Mecatrônica",
    "grau": "Bacharelado",
+   "duracao": 10,
+   "modalidade": "Semipresencial",
+   "slug": "engenharia-mecatronica-bacharelado",
    "area": "Tecnologia",
    "ead": false,
-   "categoria_planilha": [
-    "MAKER"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "engenharia-mecatronica-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Estética e Cosmética",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Semipresencial",
+   "slug": "estetica-e-cosmetica-tecnologo",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "SAÚDE E BEM-ESTAR"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "estetica-e-cosmetica-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Estudos Teóricos Psicanalíticos e Sociais",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Digital",
+   "slug": "estudos-teoricos-psicanaliticos-e-sociais-bacharelado",
    "area": "Humanidades",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "estudos-teoricos-psicanaliticos-e-sociais-bacharelado"
-  },
-  {
-   "nome": "Eventos",
-   "grau": "Tecnólogo",
-   "area": "Comunicação, design e artes",
-   "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "eventos-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Farmácia",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "farmacia-bacharelado",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "SAÚDE, BIOQUÍMICA E NUTRIÇÃO"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "farmacia-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Filosofia",
    "grau": "Bacharelado",
+   "duracao": 6,
+   "modalidade": "Digital",
+   "slug": "filosofia-bacharelado",
    "area": "Humanidades",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [
-    "Lic. em His, Geo, Sociais e Artes",
-    "Licenciados em His, Geo, Sociais e Artes"
-   ],
-   "slug": "filosofia-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Filosofia",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "filosofia-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "filosofia-licenciatura"
+   "versao_2_0": [
+    3
+   ]
   },
   {
    "nome": "Física",
    "grau": "Bacharelado",
+   "duracao": 6,
+   "modalidade": "Semipresencial",
+   "slug": "fisica-bacharelado",
    "area": "Engenharia e exatas",
    "ead": false,
-   "categoria_planilha": [
-    "MAKER"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "fisica-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Física",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "fisica-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "fisica-licenciatura"
+   "versao_2_0": []
   },
   {
    "nome": "Fisioterapia",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "fisioterapia-bacharelado",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "SAÚDE E BEM-ESTAR"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "fisioterapia-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Fonoaudiologia",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "fonoaudiologia-bacharelado",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "SEDES"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "fonoaudiologia-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Fotografia",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "fotografia-tecnologo",
    "area": "Comunicação, design e artes",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "fotografia-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gastronomia",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gastronomia-tecnologo",
    "area": "Comunicação, design e artes",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gastronomia-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Geografia",
    "grau": "Bacharelado",
+   "duracao": 6,
+   "modalidade": "Digital",
+   "slug": "geografia-bacharelado",
    "area": "Humanidades",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [
-    "Lic. em Hist, Filos e Sociais",
-    "Licenciados em Hist, Filos e Sociais"
-   ],
-   "slug": "geografia-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Geografia",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "geografia-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "geografia-licenciatura"
+   "versao_2_0": [
+    3
+   ]
   },
   {
    "nome": "Gerontologia",
    "grau": "Tecnólogo",
+   "duracao": 6,
+   "modalidade": "Semipresencial",
+   "slug": "gerontologia-tecnologo",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "SAÚDE E BEM-ESTAR"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gerontologia-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão Ambiental",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Semipresencial",
+   "slug": "gestao-ambiental-tecnologo",
    "area": "Engenharia e exatas",
    "ead": false,
-   "categoria_planilha": [
-    "MAKER"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-ambiental-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão Comercial",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gestao-comercial-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-comercial-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão da Produção Industrial",
    "grau": "Tecnólogo",
+   "duracao": 6,
+   "modalidade": "Digital",
+   "slug": "gestao-da-producao-industrial-tecnologo",
    "area": "Engenharia e exatas",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-da-producao-industrial-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão da Qualidade",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gestao-da-qualidade-tecnologo",
    "area": "Engenharia e exatas",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-da-qualidade-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão da Saúde Pública",
    "grau": "Tecnólogo",
+   "duracao": 6,
+   "modalidade": "Digital",
+   "slug": "gestao-da-saude-publica-tecnologo",
    "area": "Saúde e bem-estar",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-da-saude-publica-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão da Tecnologia da Informação",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gestao-da-tecnologia-da-informacao-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-da-tecnologia-da-informacao-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão das Organizações do Terceiro Setor",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gestao-das-organizacoes-do-terceiro-setor-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-das-organizacoes-do-terceiro-setor-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão de Cooperativas",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gestao-de-cooperativas-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-de-cooperativas-tecnologo"
+   "versao_2_0": []
+  },
+  {
+   "nome": "Gestão de Eventos",
+   "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gestao-de-eventos-tecnologo",
+   "area": "Comunicação, design e artes",
+   "ead": true,
+   "versao_2_0": []
   },
   {
    "nome": "Gestão de Negócios Imobiliários",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gestao-de-negocios-imobiliarios-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-de-negocios-imobiliarios-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão de Recursos Humanos",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gestao-de-recursos-humanos-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-de-recursos-humanos-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão de Segurança Privada",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gestao-de-seguranca-privada-tecnologo",
    "area": "Direito e segurança",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-de-seguranca-privada-tecnologo"
+   "versao_2_0": []
+  },
+  {
+   "nome": "Gestão de Serviços Judiciais e Notariais",
+   "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gestao-de-servicos-judiciais-e-notariais-tecnologo",
+   "area": "Direito e segurança",
+   "ead": true,
+   "versao_2_0": []
   },
   {
    "nome": "Gestão de Turismo",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gestao-de-turismo-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-de-turismo-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão Desportiva e de Lazer",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gestao-desportiva-e-de-lazer-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-desportiva-e-de-lazer-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão do Agronegócio",
    "grau": "Tecnólogo",
+   "duracao": 6,
+   "modalidade": "Digital",
+   "slug": "gestao-do-agronegocio-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-do-agronegocio-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão Financeira",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gestao-financeira-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-financeira-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão Hospitalar",
    "grau": "Tecnólogo",
+   "duracao": 6,
+   "modalidade": "Semipresencial",
+   "slug": "gestao-hospitalar-tecnologo",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "SAÚDE, BIOQUÍMICA E NUTRIÇÃO"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-hospitalar-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Gestão Pública",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "gestao-publica-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "gestao-publica-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "História",
    "grau": "Bacharelado",
+   "duracao": 6,
+   "modalidade": "Digital",
+   "slug": "historia-bacharelado",
    "area": "Humanidades",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [
-    "Licenciados em Geo, Filos e Sociais"
-   ],
-   "slug": "historia-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "História",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "historia-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "historia-licenciatura"
+   "versao_2_0": [
+    3
+   ]
   },
   {
    "nome": "Influenciador Digital",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "influenciador-digital-tecnologo",
    "area": "Comunicação, design e artes",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "influenciador-digital-tecnologo"
+   "versao_2_0": []
+  },
+  {
+   "nome": "Inteligência Artificial",
+   "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "inteligencia-artificial-tecnologo",
+   "area": "Tecnologia",
+   "ead": true,
+   "versao_2_0": []
   },
   {
    "nome": "Interdisciplinar em Humanidades",
    "grau": "Bacharelado",
+   "duracao": 6,
+   "modalidade": "Digital",
+   "slug": "interdisciplinar-em-humanidades-bacharelado",
    "area": "Humanidades",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "interdisciplinar-em-humanidades-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Internet das Coisas",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "internet-das-coisas-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "internet-das-coisas-tecnologo"
+   "versao_2_0": []
+  },
+  {
+   "nome": "Investigação e Perícia Judicial",
+   "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "investigacao-e-pericia-judicial-tecnologo",
+   "area": "Direito e segurança",
+   "ead": true,
+   "versao_2_0": []
   },
   {
    "nome": "Jogos Digitais",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "jogos-digitais-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "jogos-digitais-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Jornalismo",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Digital",
+   "slug": "jornalismo-bacharelado",
    "area": "Comunicação, design e artes",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "jornalismo-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Letras - Libras",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "letras-libras-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "letras-libras-licenciatura"
-  },
-  {
-   "nome": "Letras - Português",
-   "grau": "Licenciatura",
-   "area": "Educação e licenciaturas",
-   "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "letras-portugues-licenciatura"
+   "versao_2_0": []
   },
   {
    "nome": "Letras - Português e Espanhol",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "letras-portugues-e-espanhol-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [
-    "Lic. em Inglês",
-    "Licenciados em Inglês"
-   ],
-   "slug": "letras-portugues-e-espanhol-licenciatura"
+   "versao_2_0": []
   },
   {
    "nome": "Letras - Português e Inglês",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "letras-portugues-e-ingles-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [
-    "Lic. em Espanhol",
-    "Licenciados em Espanhol"
-   ],
-   "slug": "letras-portugues-e-ingles-licenciatura"
+   "versao_2_0": [
+    3
+   ]
   },
   {
    "nome": "Letras - Português e Japonês",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "letras-portugues-e-japones-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "letras-portugues-e-japones-licenciatura"
+   "versao_2_0": []
   },
   {
    "nome": "Logística",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "logistica-tecnologo",
    "area": "Engenharia e exatas",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "logistica-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Marketing",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "marketing-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "marketing-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Marketing Digital",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "marketing-digital-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "marketing-digital-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Matemática",
    "grau": "Bacharelado",
+   "duracao": 6,
+   "modalidade": "Semipresencial",
+   "slug": "matematica-bacharelado",
    "area": "Engenharia e exatas",
    "ead": false,
-   "categoria_planilha": [
-    "MAKER"
-   ],
-   "trilhas_diplomados": [
-    "Lic. em Física e Química",
-    "Licenciados em Física e Química"
-   ],
-   "slug": "matematica-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Matemática",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "matematica-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "matematica-licenciatura"
+   "versao_2_0": []
   },
   {
    "nome": "Naturologia",
    "grau": "Bacharelado",
+   "duracao": 6,
+   "modalidade": "Semipresencial",
+   "slug": "naturologia-bacharelado",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "SAÚDE E BEM-ESTAR"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "naturologia-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Nutrição",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "nutricao-bacharelado",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "SAÚDE, BIOQUÍMICA E NUTRIÇÃO"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "nutricao-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Óptica e Optometria",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "optica-e-optometria-bacharelado",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "OPTOMETRIA"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "optica-e-optometria-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Pedagogia",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "pedagogia-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "pedagogia-licenciatura"
-  },
-  {
-   "nome": "Pedagogia para Licenciados",
-   "grau": "Licenciatura",
-   "area": "Educação e licenciaturas",
-   "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "pedagogia-para-licenciados-licenciatura"
-  },
-  {
-   "nome": "Perícia Judicial e Extrajudicial",
-   "grau": "Tecnólogo",
-   "area": "Direito e segurança",
-   "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "pericia-judicial-e-extrajudicial-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Podologia",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Semipresencial",
+   "slug": "podologia-tecnologo",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "SAÚDE E BEM-ESTAR"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "podologia-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Processos Gerenciais",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "processos-gerenciais-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "processos-gerenciais-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Produção Audiovisual",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "producao-audiovisual-tecnologo",
    "area": "Comunicação, design e artes",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "producao-audiovisual-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Produção Cultural",
    "grau": "Tecnólogo",
+   "duracao": 6,
+   "modalidade": "Digital",
+   "slug": "producao-cultural-tecnologo",
    "area": "Comunicação, design e artes",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "producao-cultural-tecnologo"
+   "versao_2_0": []
   },
   {
-   "nome": "Produção Midiática",
+   "nome": "Produção Multimídia",
    "grau": "Tecnólogo",
-   "area": "Comunicação, design e artes",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "producao-multimidia-tecnologo",
+   "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "producao-midiatica-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Psicopedagogia",
    "grau": "Bacharelado",
+   "duracao": 6,
+   "modalidade": "Semipresencial",
+   "slug": "psicopedagogia-bacharelado",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "psicopedagogia-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Publicidade e Propaganda",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Digital",
+   "slug": "publicidade-e-propaganda-bacharelado",
    "area": "Comunicação, design e artes",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "publicidade-e-propaganda-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Química",
    "grau": "Bacharelado",
+   "duracao": 6,
+   "modalidade": "Semipresencial",
+   "slug": "quimica-bacharelado",
    "area": "Engenharia e exatas",
    "ead": false,
-   "categoria_planilha": [
-    "SAÚDE, BIOQUÍMICA E NUTRIÇÃO"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "quimica-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Química",
    "grau": "Licenciatura",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "quimica-licenciatura",
    "area": "Educação e licenciaturas",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "quimica-licenciatura"
+   "versao_2_0": []
+  },
+  {
+   "nome": "Radiologia",
+   "grau": "Tecnólogo",
+   "duracao": 6,
+   "modalidade": "Semipresencial",
+   "slug": "radiologia-tecnologo",
+   "area": "Saúde e bem-estar",
+   "ead": false,
+   "versao_2_0": []
   },
   {
    "nome": "Redes de Computadores",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "redes-de-computadores-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "redes-de-computadores-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Relações Internacionais",
    "grau": "Bacharelado",
+   "duracao": 6,
+   "modalidade": "Digital",
+   "slug": "relacoes-internacionais-bacharelado",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "relacoes-internacionais-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Relações Públicas",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Digital",
+   "slug": "relacoes-publicas-bacharelado",
    "area": "Comunicação, design e artes",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "relacoes-publicas-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Secretariado",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "secretariado-tecnologo",
    "area": "Gestão e negócios",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "secretariado-tecnologo"
+   "versao_2_0": []
+  },
+  {
+   "nome": "Segurança Cibernética",
+   "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "seguranca-cibernetica-tecnologo",
+   "area": "Tecnologia",
+   "ead": true,
+   "versao_2_0": []
   },
   {
    "nome": "Segurança da Informação",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "seguranca-da-informacao-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "seguranca-da-informacao-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Segurança no Trabalho",
    "grau": "Tecnólogo",
+   "duracao": 6,
+   "modalidade": "Digital",
+   "slug": "seguranca-no-trabalho-tecnologo",
    "area": "Engenharia e exatas",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "seguranca-no-trabalho-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Segurança no Trânsito",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "seguranca-no-transito-tecnologo",
    "area": "Direito e segurança",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "seguranca-no-transito-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Segurança Pública",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "seguranca-publica-tecnologo",
    "area": "Direito e segurança",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "seguranca-publica-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Serviço Social",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "servico-social-bacharelado",
    "area": "Gestão e negócios",
    "ead": false,
-   "categoria_planilha": [
-    "LICENCIATURAS"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "servico-social-bacharelado"
-  },
-  {
-   "nome": "Serviços Jurídicos e Notariais",
-   "grau": "Tecnólogo",
-   "area": "Direito e segurança",
-   "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "servicos-juridicos-e-notariais-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Serviços Penais",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "servicos-penais-tecnologo",
    "area": "Direito e segurança",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "servicos-penais-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Sistemas de Informação",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Digital",
+   "slug": "sistemas-de-informacao-bacharelado",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "sistemas-de-informacao-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Sistemas para Internet",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Digital",
+   "slug": "sistemas-para-internet-tecnologo",
    "area": "Tecnologia",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "sistemas-para-internet-tecnologo"
+   "versao_2_0": []
   },
   {
    "nome": "Teologia",
    "grau": "Bacharelado",
+   "duracao": 6,
+   "modalidade": "Digital",
+   "slug": "teologia-bacharelado",
    "area": "Humanidades",
    "ead": true,
-   "categoria_planilha": [
-    "EAD"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "teologia-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Terapia Ocupacional",
    "grau": "Bacharelado",
+   "duracao": 8,
+   "modalidade": "Semipresencial",
+   "slug": "terapia-ocupacional-bacharelado",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "SAÚDE E BEM-ESTAR"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "terapia-ocupacional-bacharelado"
+   "versao_2_0": []
   },
   {
    "nome": "Terapias Integrativas e Complementares",
    "grau": "Tecnólogo",
+   "duracao": 4,
+   "modalidade": "Semipresencial",
+   "slug": "terapias-integrativas-e-complementares-tecnologo",
    "area": "Saúde e bem-estar",
    "ead": false,
-   "categoria_planilha": [
-    "SAÚDE E BEM-ESTAR"
-   ],
-   "trilhas_diplomados": [],
-   "slug": "terapias-integrativas-e-complementares-tecnologo"
+   "versao_2_0": []
   }
  ],
  "formacao_pedagogica": [
-  "Artes Visuais",
   "Biologia",
-  "Espanhol",
   "Filosofia",
-  "Física",
   "Geografia",
   "História",
-  "Letras Port e Ing",
-  "Licenciatura",
-  "Matemática",
-  "Português",
-  "Português e Espanhol",
-  "Português e Inglês",
-  "Química"
+  "Letras Português e Inglês"
  ],
  "pos": [
   {

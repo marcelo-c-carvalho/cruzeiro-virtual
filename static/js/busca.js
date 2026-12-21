@@ -152,14 +152,14 @@
       if (estado.area && c.a !== estado.area) return false;
       if (estado.formacao && c._f !== estado.formacao) return false;
       if (estado.modalidade === "ead" && !c.m) return false;
-      if (estado.modalidade === "confirmar" && c.m) return false;
+      if (estado.modalidade === "semi" && c.m) return false;
       return true;
     }
     function item(c, areas) {
       var li = document.createElement("li"); li.className = "item-curso";
       var a = document.createElement("a"); a.className = "item-nome"; a.href = c.u; a.textContent = c.n;
       var tags = document.createElement("span"); tags.className = "item-tags";
-      [[c.f, ""], [c.m ? "EAD" : "Formato a confirmar", c.m ? "tag-ead" : "tag-confirmar"], [areas[c.a], "tag-area"]].forEach(function (t) {
+      [[c.f, ""], [c.m ? "EAD" : "Semipresencial", c.m ? "tag-ead" : "tag-semi"], [areas[c.a], "tag-area"]].forEach(function (t) {
         var s = document.createElement("span"); s.className = "tag " + t[1]; s.textContent = t[0]; tags.appendChild(s);
       });
       var b = document.createElement("button"); b.type = "button"; b.className = "item-consultar"; b.textContent = "Consultar mensalidade";

@@ -183,7 +183,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .item-tags{display:flex;flex-wrap:wrap;gap:6px}
 .tag{display:inline-block;font-size:.78rem;font-weight:600;padding:3px 9px;border-radius:999px;background:#fff;border:1px solid var(--linha);color:var(--tinta-2)}
 .tag-ead{background:#e3f5fd;border-color:#b5e3f7;color:#00577e}
-.tag-confirmar{background:#fff7dc;border-color:#f0dc92;color:#6b5300}
+.tag-semi{background:#eef0ff;border-color:#c9cdf5;color:#33398f}
 .item-consultar{justify-self:start;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--marca);background:transparent;color:var(--marca);font-weight:700;cursor:pointer;transition:background-color .2s,color .2s}
 .item-consultar:hover{background:var(--marca);color:#fff}
 @media (min-width:860px){.item-curso{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto}.item-consultar{justify-self:end}}

@@ -1,4 +1,4 @@
-"""Converte fonte/planilha-cursos.json (exportada da planilha "Cursos Cruzeiro Jaguariuna")
+"""Converte fonte/cursos-cruzeiro-jaguariuna.xlsx (exportada da planilha "Cursos Cruzeiro Jaguariuna")
 em data/cursos.json, com nomes legíveis e áreas para o catálogo e o blog.
 
 Uso: python3 scripts/importar_cursos.py
@@ -76,29 +76,6 @@ def titulo(texto):
     return "".join(saida).replace("Surdo-cegueira", "Surdocegueira")
 
 
-def grau_e_nome(bruto):
-    """Separa o grau e o público ('para quem já tem diploma de...') do nome do curso."""
-    nome = bruto.strip()
-    publico = None
-    grau = None
-    if nome.startswith("CST EM "):
-        grau = "Tecnólogo"
-        nome = nome[7:]
-    partes = re.findall(r"\(([^)]*)\)?", nome)
-    nome_base = re.sub(r"\s*\([^)]*\)?", "", nome).strip()
-    for p in partes:
-        pu = p.upper()
-        if "P/ EGRESSO" in pu or "PARA BACH" in pu or "P/ BACH" in pu or "LICENCIADOS" in pu or "LIC. EM" in pu or "PARA OFICIAIS" in pu or "EGRESSO" in pu:
-            publico = p
-        elif "BACH" in pu:
-            grau = "Bacharelado"
-        elif "LICENCIATURA" in pu:
-            grau = "Licenciatura"
-        elif "ÁREA BÁSICA" in pu:
-            grau = "Área básica de ingresso"
-    return grau, nome_base, publico
-
-
 AREA_GRAD = [
     ("Tecnologia", r"COMPUTA|SISTEMAS|SOFTWARE|DADOS|CIBER|NUVEM|REDES|CODING|DESENVOLVIMENTO|INTERNET|JOGOS|SEGURANÇA DA INFORMAÇÃO|TECNOLOGIA DA INFORMAÇÃO|BANCO DE DADOS|MECATR|INTELIG"),
     ("Saúde e bem-estar", r"NATUROLOGIA|ENFERMAGEM|FARMÁCIA|BIOMEDICINA|NUTRIÇÃO|FISIOTERAPIA|ESTÉTICA|GERONTOLOGIA|PODOLOGIA|TERAPIA|HOSPITALAR|SAÚDE|RADIOLOGIA|OPTOMETRIA|PSICOLOGIA|FONO|BIOLÓGICAS \(BACH|EDUCAÇÃO FÍSICA \(BACH|VETERIN|ODONTO|ANÁLISES CLÍNICAS|ESTÉTICA"),
@@ -115,52 +92,60 @@ AREA_POS = {
 }
 
 
+def ler_planilha():
+    """Lê fonte/cursos-cruzeiro-jaguariuna.xlsx (exportada do Google Drive)."""
+    import openpyxl
+    wb = openpyxl.load_workbook(RAIZ / "fonte/cursos-cruzeiro-jaguariuna.xlsx", read_only=True, data_only=True)
+    abas = {}
+    for ws in wb:
+        abas[ws.title] = [tuple("" if v is None else str(v).strip() for v in linha) for linha in ws.iter_rows(min_row=2, values_only=True)]
+    return abas
+
+
+def semestres(v):
+    try:
+        return int(float(v))
+    except ValueError:
+        return None
+
+
 def main():
-    d = json.loads((RAIZ / "fonte/planilha-cursos.json").read_text())
-    graduacao = {}
-    for linha in d["Graduação"][1:]:
-        bruto = (linha.get("A") or "").strip()
+    abas = ler_planilha()
+    graduacao, versoes, formacao_ped = {}, [], set()
+    for linha in abas["Graduação"]:
+        bruto, dur, grau, modal = (list(linha) + ["", "", "", ""])[:4]
         if not bruto:
             continue
-        grau, base, publico = grau_e_nome(bruto)
-        nome = titulo(base)
-        chave = slug(nome + " " + (grau or ""))
-        area = next(a for a, rx in AREA_GRAD if re.search(rx, bruto))
-        item = graduacao.setdefault(chave, {
-            "nome": nome, "grau": grau or "Graduação", "area": area,
-            "ead": False, "categoria_planilha": set(), "trilhas_diplomados": set(), "slug": chave,
-        })
-        cat = (linha.get("B") or "").strip()
-        item["categoria_planilha"].add(cat)
-        if cat == "EAD":
-            item["ead"] = True
-        if publico:
-            item["trilhas_diplomados"].add(titulo(publico.replace("P/", "para").replace("BACH", "bacharéis")))
-    # Programas de formação pedagógica viram um grupo só; trilhas para diplomados entram no curso principal.
-    formacao_ped = []
-    principais = {}
-    for chave, item in list(graduacao.items()):
-        if re.match(r"(?i)form\.? ?ped|prog\.esp|formação pedagógica", item["nome"]):
-            disc = re.split(r"\s+-\s*|-(?=[A-ZÁ-Ú])|Licenciados -|em ", item["nome"])[-1].strip(" -")
-            formacao_ped.append(disc)
-            del graduacao[chave]
-    for chave, item in list(graduacao.items()):
-        if item["grau"] == "Graduação" and item["trilhas_diplomados"]:
-            alvo = next((o for o in graduacao.values() if o is not item and o["nome"] == item["nome"]), None)
-            if alvo:
-                alvo["trilhas_diplomados"] = set(alvo["trilhas_diplomados"]) | set(item["trilhas_diplomados"])
-                del graduacao[chave]
-    grad = []
-    for item in graduacao.values():
-        item["categoria_planilha"] = sorted(item["categoria_planilha"])
-        item["trilhas_diplomados"] = sorted(item["trilhas_diplomados"])
-        grad.append(item)
-    grad.sort(key=lambda i: slug(i["nome"]))
+        if re.match(r"(?i)form(\.|ação|acao)? ?ped", bruto):
+            formacao_ped.add(titulo(re.split(r"\s+-\s+", bruto)[-1].replace("port.", "português").replace("ing", "inglês") if bruto.lower().endswith(" ing") else re.split(r"\s+-\s+", bruto)[-1]))
+            continue
+        nome = titulo(re.sub(r"\s*2\.0$", "", bruto))
+        item = {"nome": nome, "grau": grau or "Graduação", "duracao": semestres(dur), "modalidade": modal or "",
+                "slug": slug(nome + " " + (grau or ""))}
+        if re.search(r"2\.0$", bruto):
+            versoes.append(item)
+            continue
+        if item["slug"] in graduacao:
+            continue
+        item["area"] = next(a for a, rx in AREA_GRAD if re.search(rx, f"{bruto.upper()} ({(grau or '').upper()})"))
+        item["ead"] = item["modalidade"] == "Digital"
+        item["versao_2_0"] = []
+        graduacao[item["slug"]] = item
+    # "2.0": versões mais curtas do mesmo curso; ficam junto do curso principal.
+    for v in versoes:
+        alvo = graduacao.get(v["slug"]) or next((g for g in graduacao.values() if slug(g["nome"]) == slug(v["nome"])), None)
+        if alvo and v["duracao"] and v["duracao"] not in alvo["versao_2_0"]:
+            alvo["versao_2_0"].append(v["duracao"])
+        elif not alvo:
+            print("aviso: versão 2.0 sem curso principal:", v["nome"], v["grau"])
+    grad = sorted(graduacao.values(), key=lambda i: slug(i["nome"]))
+    for g in grad:
+        g["versao_2_0"].sort()
 
-    pos = []
-    vistos = set()
-    for linha in d["Pós-Graduação"][1:]:
-        bruto = (linha.get("B") or "").strip().rstrip(".")
+    pos, vistos = [], set()
+    for linha in abas["Pós-Graduação"]:
+        area_bruta, bruto = (list(linha) + ["", ""])[:2]
+        bruto = bruto.rstrip(".")
         if not bruto:
             continue
         nome = titulo(bruto)
@@ -169,22 +154,19 @@ def main():
         if chave in vistos:
             continue
         vistos.add(chave)
-        pos.append({
-            "nome": nome, "area": AREA_POS.get(linha.get("A", "").strip(), titulo(linha.get("A", ""))),
-            "tipo": "MBA" if nome.upper().startswith("MBA") else "Especialização", "slug": chave,
-        })
+        pos.append({"nome": nome, "area": AREA_POS.get(area_bruta.upper(), titulo(area_bruta)),
+                    "tipo": "MBA" if nome.upper().startswith("MBA") else "Especialização", "slug": chave})
     pos.sort(key=lambda i: (i["area"], slug(i["nome"])))
 
-    prof = [{"nome": titulo(re.sub(r"^PROFISSIONALIZANTE DE ", "", (l.get("A") or "").strip())), "slug": slug(l.get("A", ""))}
-            for l in d["Profissionalizantes"][1:] if (l.get("A") or "").strip()]
+    prof = [{"nome": titulo(re.sub(r"^PROFISSIONALIZANTE DE ", "", l[0])), "slug": slug(l[0])}
+            for l in abas["Profissionalizantes"] if l and l[0]]
 
     destino = RAIZ / "data/cursos.json"
-    destino.parent.mkdir(exist_ok=True)
     destino.write_text(json.dumps({
-        "fonte": "Planilha 'Cursos Cruzeiro Jaguariuna' (Google Drive), importada em 16/12/2026",
-        "graduacao": grad, "formacao_pedagogica": sorted(set(formacao_ped)), "pos": pos, "profissionalizantes": prof,
+        "fonte": "Planilha 'Cursos Cruzeiro Jaguariuna' (Google Drive), importada em " + __import__("datetime").date.today().strftime("%d/%m/%Y"),
+        "graduacao": grad, "formacao_pedagogica": sorted(formacao_ped), "pos": pos, "profissionalizantes": prof,
     }, ensure_ascii=False, indent=1))
-    print(len(grad), "graduações,", len(pos), "pós,", len(prof), "profissionalizantes")
+    print(len(grad), "graduações,", len(pos), "pós,", len(prof), "profissionalizantes,", len(formacao_ped), "formações pedagógicas")
 
 
 if __name__ == "__main__":

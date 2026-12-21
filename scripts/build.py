@@ -90,11 +90,12 @@ def montar_cursos():
     for c in CURSOS["graduacao"]:
         s = slug(c["nome"]) if nomes[c["nome"]] == 1 else slug(c["nome"] + " " + c["grau"])
         lista.append(dict(nome=c["nome"], nivel="graduacao", formacao=c["grau"], area=area_chave(c["area"], "graduacao"),
-                          ead=bool(c.get("ead")), url=f"/graduacao/{s}/", chave=c["slug"],
-                          conteudo=CONT["graduacao"].get(c["slug"]), trilhas=c.get("trilhas_diplomados", [])))
+                          ead=c.get("modalidade") != "Semipresencial", duracao=c.get("duracao"), url=f"/graduacao/{s}/", chave=c["slug"],
+                          conteudo=CONT["graduacao"].get(c["slug"]), versao_2_0=c.get("versao_2_0", [])))
     for c in CURSOS["pos"]:
         lista.append(dict(nome=c["nome"], nivel="pos", formacao=c["tipo"], area=area_chave(c["area"], "pos"), ead=True,
-                          url=f"/pos-graduacao/{slug(c['nome'])}/", chave=c["slug"], conteudo=CONT["pos"].get(c["slug"]), trilhas=[]))
+                          duracao=None,
+                          url=f"/pos-graduacao/{slug(c['nome'])}/", chave=c["slug"], conteudo=CONT["pos"].get(c["slug"]), versao_2_0=[]))
     urls = collections.Counter(c["url"] for c in lista)
     repetidas = [u for u, n in urls.items() if n > 1]
     if repetidas:
@@ -115,13 +116,30 @@ DESTAQUES = [c for c in TODOS if c["conteudo"]]
 
 
 def modalidade(c):
-    return "EAD" if c["ead"] else "Formato a confirmar"
+    return "EAD" if c["ead"] else "Semipresencial"
+
+
+def mod_chave(c):
+    return "ead" if c["ead"] else "semi"
+
+
+def semestres(n):
+    if not n:
+        return ""
+    anos = {1: "meio ano", 2: "1 ano", 3: "1 ano e meio"}.get(n) or (f"{n // 2} anos" + (" e meio" if n % 2 else ""))
+    return f"{n} semestres ({anos})"
+
+
+def duracao(c):
+    return semestres(c["duracao"]) or "Informada na consulta"
 
 
 def presencial(c):
+    if c["nivel"] == "graduacao" and c["ead"]:
+        return "Curso EAD, com aulas e atividades no ambiente virtual. Se a matriz tiver estágio ou avaliação presencial, a equipe informa onde e quando acontecem antes da matrícula."
     if c["ead"]:
-        return "Curso na modalidade EAD. Se a matriz tiver estágio, prática ou avaliação presencial, a equipe informa onde e quando acontecem antes da matrícula."
-    return "Este curso não está na categoria EAD do catálogo do polo e pode ter atividades presenciais obrigatórias. A equipe confirma o formato e o local antes da matrícula."
+        return "Curso na modalidade EAD. Se houver alguma atividade presencial, a equipe informa onde e quando acontece antes da matrícula."
+    return "Curso semipresencial: parte das atividades acontece presencialmente, no polo ou em locais indicados pela instituição. A equipe informa a frequência e o local antes da matrícula."
 
 
 # ---------------------------------------------------------------- arte gerada (SVG)
@@ -437,10 +455,10 @@ def secao_form(curso="", nivel="", intencao="", titulo="Quanto custa o seu próx
 def item_curso(c, mostrar_area=True):
     area = AREAS[c["area"]]["nome"]
     busca = f'{c["nome"]} {area} {c["formacao"]}'
-    tags = f'<span class="tag">{e(c["formacao"])}</span><span class="tag tag-{"ead" if c["ead"] else "confirmar"}">{e(modalidade(c))}</span>'
+    tags = f'<span class="tag">{e(c["formacao"])}</span><span class="tag tag-{mod_chave(c)}">{e(modalidade(c))}</span>'
     if mostrar_area:
         tags += f'<span class="tag tag-area">{e(area)}</span>'
-    return (f'<li class="item-curso" data-area="{c["area"]}" data-formacao="{slug(c["formacao"])}" data-modalidade="{"ead" if c["ead"] else "confirmar"}" '
+    return (f'<li class="item-curso" data-area="{c["area"]}" data-formacao="{slug(c["formacao"])}" data-modalidade="{mod_chave(c)}" '
             f'data-nivel="{c["nivel"]}" data-busca="{e(busca)}"><a class="item-nome" href="{c["url"]}">{e(c["nome"])}</a>'
             f'<span class="item-tags">{tags}</span><button class="item-consultar" type="button" data-consultar="{e(c["nome"])}" data-nivel="{c["nivel"]}">Consultar mensalidade</button></li>')
 
@@ -458,7 +476,7 @@ def explorador(itens=None, nivel_fixo="", titulo_lista="Resultados", inicial_for
         <button type="button" data-nivel-filtro="mba" aria-pressed="false">MBA</button></div>"""
     modal = ""
     if nivel_fixo != "pos":
-        modal = '<div class="filtro"><label for="fx-mod">Modalidade</label><select id="fx-mod" data-filtro="modalidade"><option value="">Todas</option><option value="ead">EAD</option><option value="confirmar">Formato a confirmar</option></select></div>'
+        modal = '<div class="filtro"><label for="fx-mod">Modalidade</label><select id="fx-mod" data-filtro="modalidade"><option value="">Todas</option><option value="ead">EAD</option><option value="semi">Semipresencial</option></select></div>'
     lista = "".join(item_curso(c) for c in itens) if itens else ""
     fonte = "dom" if itens else "json"
     return f"""
@@ -853,8 +871,9 @@ def pagina_curso(c):
         chamada = f"{c['formacao']} em {area['nome'].lower()}."
     atuacao = "".join(f"<li>{e(a)}</li>" for a in area["atuacao"])
     trilhas = ""
-    if c["trilhas"]:
-        trilhas = '<div class="aviso-bloco"><h2>Para quem já tem diploma</h2><p>Este curso tem trilhas no catálogo para quem já é graduado, com possível aproveitamento de disciplinas. A equipe confirma qual trilha vale para a sua formação.</p></div>'
+    if c["versao_2_0"]:
+        durs = " ou ".join(semestres(n) for n in c["versao_2_0"])
+        trilhas = f'<div class="aviso-bloco"><h2>Versão 2.0 do curso</h2><p>O catálogo também tem a versão 2.0 de {e(c["nome"])}, com duração de {e(durs)}. A equipe explica quem pode fazer essa versão e o que muda em relação ao curso completo.</p></div>'
     vias = [INGRESSO[i] for i in ((0, 1, 2, 3) if c["nivel"] == "graduacao" else (4,))]
     vias_html = "".join(f"<li><h3>{e(t)}</h3><p>{e(q)} {e(d)}</p></li>" for t, q, d in vias)
     relacionados = [o for o in TODOS if o["area"] == c["area"] and o["nivel"] == c["nivel"] and o["url"] != c["url"]]
@@ -862,7 +881,9 @@ def pagina_curso(c):
     rel_html = "".join(f'<li><a href="{o["url"]}">{e(o["nome"])}</a><span>{e(o["formacao"])}</span></li>' for o in relacionados[:8])
     perguntas, ld_faq = faq([
         (f"Quanto custa o curso de {c['nome']}?", FAQ["valor"][1]),
-        (f"Quanto tempo dura {c['nome']}?", "A duração depende da matriz vigente e da forma de ingresso, e pode mudar com aproveitamento de disciplinas. A equipe informa a duração exata do seu caso na consulta."),
+        (f"Quanto tempo dura {c['nome']}?", (f"A duração prevista é de {semestres(c['duracao'])}. " if c["duracao"] else "A duração depende da matriz vigente. ")
+         + ("O catálogo também tem a versão 2.0 do curso. " if c["versao_2_0"] else "")
+         + "Com aproveitamento de disciplinas, o tempo pode mudar: a equipe confirma no seu caso."),
         (f"{c['nome']} tem atividades presenciais?", presencial(c)),
         FAQ["cidade"],
         FAQ["diploma"] if c["nivel"] == "graduacao" else ("Preciso ter graduação para fazer este curso?", "Sim. A pós-graduação lato sensu exige curso superior concluído. Alguns cursos pedem formação em áreas específicas: a equipe confirma no seu caso."),
@@ -870,8 +891,7 @@ def pagina_curso(c):
     curso_ld = {"@context": "https://schema.org", "@type": "Course", "name": c["nome"], "description": cont["resumo"] if cont else area["resumo"],
                 "url": CFG["dominio"] + c["url"], "educationalCredentialAwarded": c["formacao"], "inLanguage": "pt-BR",
                 "provider": {"@type": "CollegeOrUniversity", "name": "Cruzeiro do Sul Virtual", "sameAs": CFG["site_oficial"]}}
-    if c["ead"]:
-        curso_ld["hasCourseInstance"] = {"@type": "CourseInstance", "courseMode": "online"}
+    curso_ld["hasCourseInstance"] = {"@type": "CourseInstance", "courseMode": "online" if c["ead"] else "blended"}
     corpo = f"""
 <section class="curso-topo">
   <div class="curso-arte" aria-hidden="true">{arte_curso(c)}</div>
@@ -883,8 +903,8 @@ def pagina_curso(c):
     <dl class="curso-fatos">
       <div><dt>Formação</dt><dd>{e(c['formacao'])}</dd></div>
       <div><dt>Modalidade</dt><dd>{e(modalidade(c))}</dd></div>
-      <div><dt>Duração</dt><dd>Informada na consulta</dd></div>
-      <div><dt>Atividades presenciais</dt><dd>{'Conforme a matriz' if c['ead'] else 'Possíveis, a confirmar'}</dd></div>
+      <div><dt>Duração</dt><dd>{e(duracao(c))}</dd></div>
+      <div><dt>Atividades presenciais</dt><dd>{'Conforme a matriz' if c['ead'] else 'Sim, em parte do curso'}</dd></div>
     </dl>
     <div class="cabeca-acoes"><a class="btn btn-ceu" href="#consultar" data-consulta="curso-topo">Consultar mensalidade</a><a class="btn btn-vidro" {whats(msg, 'curso-topo')}>{SVG_WHATS}Perguntar no WhatsApp</a></div>
   </div>
@@ -916,7 +936,7 @@ def pagina_curso(c):
 </div>
 {secao_form(curso=c['nome'], nivel=c['nivel'], titulo=f"Quanto custa estudar {c['nome']}?", texto="Deixe seu nome e WhatsApp. A equipe envia mensalidade, formas de ingresso e condições disponíveis para este curso.")}
 """
-    titulo = f"{c['nome']} {'EAD' if c['ead'] else ''}: {c['formacao'].lower()} | Cruzeiro do Sul Virtual".replace("  ", " ")
+    titulo = f"{c['nome']} {modalidade(c)}: {c['formacao'].lower()} | Cruzeiro do Sul Virtual".replace("  ", " ")
     desc = f"{c['nome']} ({c['formacao'].lower()}) na Cruzeiro do Sul Virtual: formato, formas de ingresso e consulta de mensalidade para {ANO}, com atendimento para todo o Brasil."
     return pagina(c["url"], titulo, desc, corpo, ativo=cat_url, indexar=bool(cont), jsonld=[curso_ld, ld_faq], trilha=trilha, whats_msg=msg)
 
@@ -927,10 +947,8 @@ def pagina_jornada(tipo):
         lead = "Já tem diploma? Use a sua formação para entrar em um novo curso superior, com possibilidade de aproveitar disciplinas."
         titulo = "Segunda graduação EAD: como funciona o ingresso | Cruzeiro do Sul Virtual"
         desc = "Como fazer uma segunda graduação EAD na Cruzeiro do Sul Virtual: ingresso com diploma, trilhas para diplomados e aproveitamento de disciplinas."
-        cursos = [c for c in GRAD if c["trilhas"]]
         texto = f"""<h2>Como funciona</h2><p>Na segunda graduação o ingresso usa o diploma do seu primeiro curso superior. Dependendo do curso, existem trilhas específicas para diplomados e as disciplinas que você já cursou podem ser analisadas para aproveitamento, o que pode reduzir o caminho até o novo diploma.</p>
-<h2>Cursos com trilhas para diplomados</h2><p>Estes cursos aparecem no catálogo do polo com trilhas para quem já é graduado. Outros cursos também aceitam diplomados: a equipe confirma no seu caso.</p>
-<ul class="lista-links">{''.join(f'<li><a href="{c["url"]}">{e(c["nome"])}</a><span>{e(c["formacao"])}</span></li>' for c in cursos)}</ul>
+<h2>Quais cursos aceitam diplomados</h2><p>A equipe confirma, para o curso que você escolher, se há trilha para diplomados e quanto do seu histórico pode ser aproveitado. Veja os cursos no <a href="/graduacao/">catálogo de graduação</a>.</p>
 <h2>Formação pedagógica</h2><p>Para graduados que querem dar aulas, há programas de formação pedagógica em {e(', '.join(CURSOS['formacao_pedagogica'][:6]).lower())} e outras áreas.</p>
 <h2>Documentos</h2><p>Diploma e histórico do curso superior concluído, documento de identidade e os demais itens que a equipe indicar para o curso escolhido.</p>"""
         faq_itens = [("Posso aproveitar disciplinas da primeira graduação?", "Pode haver aproveitamento, conforme a análise do histórico e a matriz do novo curso. O resultado sai na análise da instituição, e a equipe acompanha o pedido."), FAQ["valor"], FAQ["diploma"], FAQ["cidade"]]
@@ -1077,7 +1095,7 @@ def escrever(caminho, conteudo):
 def dados_busca():
     return {"areas": {k: a["nome"] for k, a in AREAS.items()},
             "cursos": [{"n": c["nome"], "u": c["url"], "f": c["formacao"], "a": c["area"], "k": "g" if c["nivel"] == "graduacao" else "p",
-                        "m": 1 if c["ead"] else 0, "d": 1 if c["conteudo"] else 0} for c in TODOS]}
+                        "m": 1 if c["ead"] else 0, "s": c["duracao"] or 0, "d": 1 if c["conteudo"] else 0} for c in TODOS]}
 
 
 def main():

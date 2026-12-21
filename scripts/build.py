@@ -556,6 +556,7 @@ def jornadas_html():
         ("/pos-graduacao/mba/", "Quero fazer um MBA", f"{len(MBAS)} MBAs em gestão, tecnologia, finanças, pessoas e saúde.", "mba"),
         ("/segunda-graduacao/", "Quero uma segunda graduação", "Já tem diploma? Veja como funciona o ingresso e o aproveitamento.", "segunda"),
         ("/transferencia/", "Quero transferir minha faculdade", "Continue de onde parou, com análise do seu histórico.", "transferencia"),
+        ("/cursos-de-curta-duracao/", "Quero um curso rápido", "Profissionalizantes, aperfeiçoamento e cursos curtos, de 2 a 10 meses.", "curta"),
         ("/guia-de-cursos/", "Ainda não sei o que estudar", "Responda cinco perguntas e veja áreas e cursos que combinam com você.", "orientacao"),
     ]
     lis = "".join(f'<li><a class="jornada" href="{u}" data-jornada="{k}"><span class="jornada-no" aria-hidden="true"></span>'
@@ -702,7 +703,7 @@ def home(posts):
   <div class="wrap">
     <div class="cabeca cabeca-linha">
       <h2 id="explorar-titulo">Explore o catálogo.</h2>
-      <p>{len(TODOS)} cursos entre graduação, pós-graduação e MBA. Filtre por nível, área, formação e modalidade.</p>
+      <p>{len(TODOS)} cursos entre graduação, pós-graduação e MBA. Filtre por nível, área, formação e modalidade. Procura algo mais rápido? Veja os <a href="/cursos-de-curta-duracao/">cursos de curta duração</a>.</p>
     </div>
     {explorador()}
   </div>

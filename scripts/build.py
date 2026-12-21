@@ -537,7 +537,7 @@ def cartao_curso(c):
     <h3><a href="{c['url']}">{e(c['nome'])}</a></h3>
     <p class="cartao-chamada">{e(cont['chamada'])}</p>
     <dl class="fatos"><div><dt>Formação</dt><dd>{e(c['formacao'])}</dd></div><div><dt>Modalidade</dt><dd>{e(modalidade(c))}</dd></div>
-      <div><dt>Duração</dt><dd>Informada na consulta</dd></div><div><dt>Condições</dt><dd>Campanha {ANO}</dd></div></dl>
+      <div><dt>Duração</dt><dd>{e(duracao(c))}</dd></div><div><dt>Condições</dt><dd>Campanha {ANO}</dd></div></dl>
     <div class="cartao-acoes"><a class="btn btn-noite" href="{c['url']}">Conhecer curso</a><button class="btn btn-linha" type="button" data-consultar="{e(c['nome'])}" data-nivel="{c['nivel']}">Consultar mensalidade</button></div>
   </div>
 </li>"""

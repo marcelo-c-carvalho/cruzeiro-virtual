@@ -284,7 +284,7 @@ def matiz_post(p):
 
 
 # ---------------------------------------------------------------- layout
-NAV = [("/graduacao/", "Graduação"), ("/pos-graduacao/", "Pós e MBA"), ("/como-ingressar/", "Como ingressar"),
+NAV = [("/graduacao/", "Graduação"), ("/pos-graduacao/", "Pós e MBA"), ("/cursos-de-curta-duracao/", "Cursos curtos"), ("/como-ingressar/", "Como ingressar"),
        ("/guia-de-cursos/", "Guia de cursos"), ("/blog/", "Blog")]
 
 
@@ -918,7 +918,7 @@ def pagina_curta():
 """
     titulo = f"Cursos de curta duração: {total} cursos EAD | Cruzeiro do Sul Virtual"
     desc = f"{total} cursos de curta duração da Cruzeiro do Sul Virtual: profissionalizantes, aperfeiçoamento e cursos curtos de 2 a 10 meses. Consulte valores."
-    return pagina(CURTA_URL, titulo, desc, corpo, jsonld=[ld_faq], trilha=trilha, whats_msg=MSG["curta"])
+    return pagina(CURTA_URL, titulo, desc, corpo, ativo=CURTA_URL, jsonld=[ld_faq], trilha=trilha, whats_msg=MSG["curta"])
 
 
 def pagina_curso(c):

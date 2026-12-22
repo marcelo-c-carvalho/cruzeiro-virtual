@@ -566,3 +566,5 @@ button,input,select,textarea{font:inherit;color:inherit}
 .cc-area .cc-lista{border-top:0;margin-bottom:12px}
 .cc-vazio{padding:16px 0}
 @media (max-width:599px){.cc-lista li{flex-wrap:wrap}.cc-nome{flex:1 1 100%}}
+.menu a,.topo .topo-cta{white-space:nowrap}
+@media (min-width:1080px) and (max-width:1279px){.menu{gap:16px;font-size:.9rem}.topo .topo-cta{padding:10px 16px}}
